@@ -3,10 +3,8 @@
 Tổng khung: **5** văn bản. Mới hôm nay: **0**. Docs mới: **0**.
 Chế độ: gemini:gemini-flash-latest
 
-> Chưa ghi nhận văn bản quy phạm pháp luật và tiêu chuẩn xây dựng mới ban hành trong giai đoạn từ 2026-11-29 đến 2026-12-06; các dự án tiếp tục tuân thủ hệ thống pháp luật hiện hành.
-> - Chủ động rà soát tiến độ giải ngân vốn đầu tư công và nghiệm thu quyết toán cuối năm.
-- Tiếp tục áp dụng các quy chuẩn, tiêu chuẩn kỹ thuật hiện hành đối với hồ sơ thiết kế và dự toán đang triển khai.
-- Theo dõi các dự thảo văn bản quy phạm pháp luật liên quan đến Luật Xây dựng, Luật Đấu thầu để chuẩn bị kế hoạch chuyển tiếp.
+> Khoảng thời gian yêu cầu thuộc tương lai (29/11/2026 - 06/12/2026), chưa có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng chính thức nào được ban hành.
+> Theo dõi và cập nhật cơ sở dữ liệu văn bản quy phạm pháp luật tại thời điểm thực tế; tuyệt đối tuân thủ nguyên tắc không áp dụng văn bản dự kiến hoặc chưa ban hành; rà soát hệ thống văn bản hiện hành đang có hiệu lực để quản lý dự án.
 
 ---
 
