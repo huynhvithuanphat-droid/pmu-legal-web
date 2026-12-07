@@ -549,6 +549,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "419_2026_nd_cp",
+              "docCode": "419/2026/NĐ-CP",
+              "title": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -784,6 +793,15 @@
               "id": "73_2026_tt_bxd",
               "docCode": "Thông tư 73/2026/TT-BXD",
               "title": "Quy định về kiểm tra chuyên ngành trong lĩnh vực xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "77_2026_tt_bct",
+              "docCode": "77/2026/TT-BCT",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2017/TT-BCT của Bộ trưởng Bộ Công Thương quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
