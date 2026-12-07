@@ -1,9 +1,13 @@
 {
   "date": "2026-12-07",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không ghi nhận văn bản quy phạm pháp luật hoặc quy chuẩn, tiêu chuẩn kỹ thuật xây dựng mới được ban hành trong giai đoạn từ 2026-11-30 đến 2026-12-07.",
-    "luu_y_pmu": "- Tiếp tục thực hiện và tuân thủ các quy định pháp luật hiện hành về đầu tư công, đấu thầu, xây dựng, đất đai và bảo vệ môi trường.\n- Định kỳ rà soát cổng thông tin điện tử của Chính phủ và các Bộ chuyên ngành để kịp thời cập nhật các chính sách mới ban hành.\n- Chuẩn bị rà soát hồ sơ dự án, tiến độ giải ngân và quyết toán vốn theo kế hoạch năm."
+    "nguyen_tac_ap_dung": "Rà soát các văn bản QPPL và tiêu chuẩn kỹ thuật xây dựng ban hành từ ngày 30/11/2026 đến 07/12/2026, áp dụng nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi công đối với các gói thầu, dự án đầu tư công.",
+    "luu_y_pmu": [
+      "Kiểm tra ngay danh mục văn bản mới ban hành để cập nhật vào hồ sơ pháp lý dự án và các bước lập, thẩm định thiết kế, dự toán.",
+      "Rà soát các gói thầu chuẩn bị phát hành HSMT hoặc đang đàm phán hợp đồng để cập nhật điều khoản theo văn bản mới.",
+      "Đôn đốc các nhà thầu tư vấn, thi công cập nhật các TCVN, QCVN mới ban hành vào quy trình quản lý chất lượng công trình."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
