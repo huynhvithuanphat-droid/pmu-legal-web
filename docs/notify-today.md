@@ -3,10 +3,9 @@
 Tổng khung: **5** văn bản. Mới hôm nay: **0**. Docs mới: **0**.
 Chế độ: gemini:gemini-flash-latest
 
-> Không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới được ban hành chính thức trong khoảng thời gian từ 2026-11-30 đến 2026-12-07.
-> - Tiếp tục thực hiện theo các văn bản quy phạm pháp luật hiện hành và tiêu chuẩn kỹ thuật đã phê duyệt trong hồ sơ dự án.
-- Định kỳ rà soát văn bản mới từ các Bộ, ngành để kịp thời cập nhật cho công tác quản lý chi phí, đấu thầu và nghiệm thu.
-- Kiểm soát chặt chẽ điều khoản chuyển tiếp khi lập hồ sơ mời thầu và quản lý thực hiện hợp đồng.
+> Trong khoảng thời gian từ ngày 2026-11-30 đến 2026-12-07 không có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới nào được ghi nhận ban hành chính thức.
+> - Tiếp tục thực hiện và tuân thủ các quy định pháp luật, QCVN, TCVN hiện hành trong công tác quản lý dự án, đấu thầu, thiết kế và nghiệm thu.
+- Chủ động theo dõi, rà soát hệ thống văn bản QPPL mới để kịp thời cập nhật cho hồ sơ mời thầu và điều chỉnh dự toán, tổng mức đầu tư khi có thay đổi.
 
 ---
 
