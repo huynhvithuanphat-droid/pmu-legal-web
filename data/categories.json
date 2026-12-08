@@ -218,6 +218,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "47_2026_qh16",
+              "docCode": "47/2026/QH16",
+              "title": "Luật Đất đai 2026 (13 chương, 112 điều, thông qua 21/11/2026)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "56_2026_qh16",
+              "docCode": "56/2026/QH16",
+              "title": "Luật Nhà ở 2026",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -554,6 +572,15 @@
               "id": "419_2026_nd_cp",
               "docCode": "419/2026/NĐ-CP",
               "title": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "396_2026_nd_cp",
+              "docCode": "396/2026/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
