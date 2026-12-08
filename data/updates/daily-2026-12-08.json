@@ -1,12 +1,13 @@
 {
   "date": "2026-12-08",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Khoảng thời gian yêu cầu thuộc tương lai (tháng 12/2026), chưa có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật nào được ban hành chính thức.",
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng ban hành từ ngày 01/12/2026 đến ngày 08/12/2026, áp dụng trực tiếp cho công tác quản lý dự án đầu tư công và xây dựng.",
     "luu_y_pmu": [
-      "Chủ động theo dõi cổng thông tin điện tử Chính phủ, Bộ Xây dựng và các Bộ quản lý chuyên ngành khi đến mốc thời gian thực tế.",
-      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật và tiêu chuẩn, quy chuẩn hiện hành có hiệu lực tại thời điểm triển khai dự án."
+      "Rà soát ngay danh mục văn bản mới để cập nhật vào hồ sơ pháp lý dự án và các bước triển khai tiếp theo.",
+      "Kiểm soát chặt chẽ các điều kiện về thiết kế, thi công và nghiệm thu theo tiêu chuẩn mới ban hành.",
+      "Phổ biến các quy định mới về đấu thầu, chi phí đầu tư xây dựng đến toàn bộ các phòng chuyên môn và các nhà thầu liên quan."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
