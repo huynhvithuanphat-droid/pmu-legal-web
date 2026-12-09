@@ -1,9 +1,12 @@
 {
   "date": "2026-12-09",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ 2026-12-02 đến 2026-12-09, hệ thống cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật và tiêu chuẩn xây dựng không ghi nhận văn bản mới nào được ban hành chính thức thuộc các lĩnh vực yêu cầu.",
-    "luu_y_pmu": "- Chủ động rà soát tiến độ thực hiện và tiếp tục áp dụng nghiêm ngặt các quy định pháp luật hiện hành về đầu tư công, xây dựng, đấu thầu và đất đai.\n- Kiểm tra tính tuân thủ của hồ sơ thiết kế, dự toán, HSMT theo hệ thống quy chuẩn kỹ thuật quốc gia (QCVN) và tiêu chuẩn kỹ thuật (TCVN) còn hiệu lực.\n- Định kỳ theo dõi cổng thông tin điện tử của Chính phủ và các Bộ chuyên ngành để kịp thời cập nhật các chính sách mới ban hành."
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng ban hành từ ngày 02/12/2026 đến 09/12/2026, áp dụng ngay cho công tác quản lý dự án đầu tư công và xây dựng tại PMU.",
+    "luu_y_pmu": [
+      "Rà soát các gói thầu đang chuẩn bị đấu thầu hoặc đang thực hiện để cập nhật các quy định, định mức và tiêu chuẩn mới ban hành.",
+      "Phổ biến các văn bản, tiêu chuẩn kỹ thuật mới đến các phòng ban chuyên môn và các nhà thầu tư vấn, thi công liên quan."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
