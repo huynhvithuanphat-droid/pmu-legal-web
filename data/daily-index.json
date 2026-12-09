@@ -67,5 +67,12 @@
     "count": 5,
     "updated_at_vn": "18:02:01 8/12/2026",
     "nguon": "gemini-8h-auto100"
+  },
+  {
+    "date": "2026-12-09",
+    "file": "data/updates/daily-2026-12-09.json",
+    "count": 0,
+    "docs_created": 0,
+    "updated_at_vn": "08:11:13 9/12/2026"
   }
 ]
