@@ -3,10 +3,8 @@
 Tổng khung: **10** văn bản. Mới hôm nay: **0**. Docs mới: **0**.
 Chế độ: gemini:gemini-flash-latest
 
-> Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới nào được xác nhận ban hành trong khoảng thời gian tương lai từ 2026-12-05 đến 2026-12-12.
-> - Tiếp tục tuân thủ và cập nhật các văn bản QPPL hiện hành tại thời điểm thực hiện dự án.
-- Chủ động theo dõi Cổng thông tin điện tử Chính phủ, Bộ Xây dựng và các Bộ quản lý chuyên ngành để nắm bắt dự thảo văn bản mới.
-- Rà soát tính pháp lý định kỳ của các hồ sơ mời thầu, dự toán và tiêu chuẩn áp dụng cho dự án.
+> Không có văn bản quy phạm pháp luật hoặc quy chuẩn/tiêu chuẩn xây dựng mới nào được ban hành trong khoảng thời gian tương lai từ ngày 05/12/2026 đến ngày 12/12/2026.
+> Tiếp tục rà soát, áp dụng hệ thống văn bản quy phạm pháp luật hiện hành về đầu tư công, xây dựng, đấu thầu và đất đai; chủ động cập nhật cơ sở dữ liệu pháp luật theo đúng các mốc thời gian thực tế phát sinh.
 
 ---
 
