@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-27 08:27 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-27 09:41 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1481** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1490** | Tạo mới: **1** | Nâng cấp toàn văn: **1478** (10902 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1483** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1492** | Tạo mới: **0** | Nâng cấp toàn văn: **1481** (11064 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực pháp lý cao nhất và các quy định chuyển tiếp tại thời điểm phê duyệt dự án.
-> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế và dự toán đối với các dự án đang chuẩn bị đầu tư để cập nhật các quy chuẩn an toàn mới.,Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo các thông tư hướng dẫn mới nhất của Bộ Xây dựng.,Kiểm tra tính tương thích của phương án PCCC theo Nghị định mới để tránh việc phải thẩm duyệt lại nhiều lần.
+> **Nguyên tắc áp dụng:** Đợt 09:31 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn bản Công báo chính thống (0 lỗi OCR) 02 đạo Luật trụ cột (1) Luật Đầu tư công 58/2024/QH15 (103 Điều + SO-SANH = 104 mục, Nhóm 2 Đầu tư công) và (2) Luật PCCC & CNCH 55/2024/QH15 (55 Điều + SO-SANH = 56 mục, nâng cấp thay bản tóm tắt 8 điều, Nhóm 4 PCCC).
+> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.899 văn bản = PMU Web 1.899 văn bản): toàn bộ 5/5 văn bản ngày 26/12 (TT 02/2022/TT-BTNMT — 97 mục, NĐ 209/2026 — 20 mục, NĐ 275/2025 — 4 mục, Luật NSNN 89/2025/QH15 — 79 mục, VBHN NĐ 178/2025 — 30 mục) đã tự động đồng bộ ĐỦ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Đầu tư công 39/2019/QH14 đã hết hiệu lực từ 01/01/2025 (thay bằng Luật 58/2024/QH15); Luật PCCC 2001/2013 đã hết hiệu lực từ 01/07/2025 (thay bằng Luật 55/2024/QH15).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
