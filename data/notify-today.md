@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-27 09:41 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-27 15:44 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1483** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **1492** | Tạo mới: **0** | Nâng cấp toàn văn: **1481** (11064 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1485** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1494** | Tạo mới: **0** | Nâng cấp toàn văn: **1483** (11252 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:31 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn bản Công báo chính thống (0 lỗi OCR) 02 đạo Luật trụ cột (1) Luật Đầu tư công 58/2024/QH15 (103 Điều + SO-SANH = 104 mục, Nhóm 2 Đầu tư công) và (2) Luật PCCC & CNCH 55/2024/QH15 (55 Điều + SO-SANH = 56 mục, nâng cấp thay bản tóm tắt 8 điều, Nhóm 4 PCCC).
-> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.899 văn bản = PMU Web 1.899 văn bản): toàn bộ 5/5 văn bản ngày 26/12 (TT 02/2022/TT-BTNMT — 97 mục, NĐ 209/2026 — 20 mục, NĐ 275/2025 — 4 mục, Luật NSNN 89/2025/QH15 — 79 mục, VBHN NĐ 178/2025 — 30 mục) đã tự động đồng bộ ĐỦ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Đầu tư công 39/2019/QH14 đã hết hiệu lực từ 01/01/2025 (thay bằng Luật 58/2024/QH15); Luật PCCC 2001/2013 đã hết hiệu lực từ 01/07/2025 (thay bằng Luật 55/2024/QH15).
+> **Nguyên tắc áp dụng:** Đợt 11:39 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp dứt điểm bản tóm tắt 5 điều của Nghị định 140/2025/NĐ-CP (Phân định thẩm quyền chính quyền địa phương 02 cấp lĩnh vực Bộ Xây dựng) lên trọn vẹn 32 Điều nguyên văn + SO-SANH = 33 mục.
+> **Lưu ý PMU:** - Đối soát đợt 10:17 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đấu thầu 22/2023/QH15 (VBHN 74/VBHN-VPQH — 100 mục) và Luật Quy hoạch đô thị & nông thôn 47/2024/QH15 (60 mục) tại dòng 28 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng NĐ 140/2025 ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Các quy định phân định thẩm quyền cấp huyện cũ đã bãi bỏ từ 01/07/2025 theo NĐ 140/2025/NĐ-CP; riêng một số điều khoản xây dựng trong NĐ 140/2025 cần đối chiếu thêm với NĐ 217/2026/NĐ-CP và NĐ 207/2026/NĐ-CP áp dụng từ 01/07/2026.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

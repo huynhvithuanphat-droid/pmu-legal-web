@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-27 13:21 VN",
-  "total": 1492,
+  "updated_vn": "2026-12-27 15:44 VN (Gemini V5 Fulltext Auto)",
+  "total": 1494,
   "by_linh_vuc": {
     "xay-dung": [
       "128/2026/NĐ-CP — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -50,6 +50,7 @@
       "74/2025/QH15 — Luật Quy hoạch đô thị và nông thôn",
       "114/2025/QH15 — Luật Quy hoạch đô thị và nông thôn",
       "65/2025/QH15 — Luật Quy hoạch đô thị và nông thôn",
+      "140/2025/NĐ-CP — Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng (nâng cấp toàn văn 32 Điều thay bản tóm tắt 5 điều)",
       "35/2025/NĐ-CP — Nghị định quy định về quản lý dự án đầu tư xây dựng",
       "24/2025/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng",
       "36/2025/TT-BCA — Thông tư quy định về công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở, công trình xây dựng",
@@ -80,7 +81,6 @@
       "116/2025/QH15 — Luật số 116/2025/QH15 sửa đổi, bổ sung một số điều của Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu và Luật Quy hoạch",
       "133/2025/QH15 — Luật số 133/2025/QH15",
       "142/2025/QH15 — Luật số 142/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại)",
-      "140/2025/NĐ-CP — Nghị định quy định về một số nội dung quản lý đầu tư xây dựng (Giả định/Tra cứu theo mã PMU cung cấp)",
       "90/2025/QH15 — Luật số 90/2025/QH15",
       "84/2025/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu và Luật Đầu tư theo phương thức đối tác công tư",
       "78/2025/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Kinh doanh bất động sản và Luật Xây dựng (Luật số 78/2025/QH15)",
@@ -1460,6 +1460,7 @@
       "18/VBHN-BXD — Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (hợp nhất NĐ 178/2025/NĐ-CP và NĐ 34/2026/NĐ-CP)",
       "03/2026/TT-BXD — Thông tư hướng dẫn một số điều của Nghị định về phát triển đô thị thông minh",
       "178/2025/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP)",
+      "47/2024/QH15 — Luật Quy hoạch đô thị và nông thôn (toàn văn 59 Điều bản Công báo chính thống — thay thế Luật Quy hoạch đô thị 2009)",
       "QCVN 07:2016/BXD — Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)"
     ],
     "ha-tang": [
@@ -1501,7 +1502,8 @@
       "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
       "Nghị định 115/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
       "115/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
-      "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
+      "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "22/2023/QH15 — Luật Đấu thầu (VBHN 74/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024/QH15 & Luật 90/2025/QH15)"
     ],
     "nha-o": [
       "08/2026/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực nhà ở",
@@ -4517,6 +4519,40 @@
       "hasFullText": true
     },
     {
+      "id": "140_2025_nd_cp",
+      "so_hieu": "140/2025/NĐ-CP",
+      "ten": "Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Xây dựng (nâng cấp toàn văn 32 Điều thay bản tóm tắt 5 điều)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-06-12",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên văn 32 Điều (65.000+ ký tự) của Nghị định 140/2025/NĐ-CP ngày 12/06/2025 (hiệu lực 01/07/2025), quy định phân định thẩm quyền của chính quyền địa phương 02 cấp (tỉnh và xã) trong các lĩnh vực quản lý nhà nước của Bộ Xây dựng gồm hoạt động xây dựng, quy hoạch đô thị và nông thôn, nhà ở, kinh doanh bất động sản, hạ tầng kỹ thuật và giao thông vận tải.",
+      "diem_moi": [
+        "Phân định lại toàn bộ thẩm quyền của UBND cấp huyện trước đây về UBND cấp xã và UBND/Sở Xây dựng cấp tỉnh theo mô hình chính quyền địa phương 02 cấp.",
+        "Quy định rõ cơ chế chuyển tiếp hồ sơ thủ tục hành chính đang giải quyết trước ngày 01/07/2025 (Điều 32).",
+        "Chuẩn hóa thẩm quyền thu phí, lệ phí và trách nhiệm phối hợp giữa các cơ quan chuyên môn cấp tỉnh và cấp xã (Điều 3, Điều 31)."
+      ],
+      "anh_huong_pmu": "Văn bản căn cứ trực tiếp cho Ban QLDA khi xác định đúng cơ quan có thẩm quyền nộp hồ sơ thẩm định, cấp giấy phép xây dựng, thỏa thuận đấu nối hạ tầng kỹ thuật, kiểm tra công tác nghiệm thu và chấp thuận quy hoạch tại địa phương theo mô hình chính quyền 02 cấp (kết hợp đối chiếu NĐ 217/2026/NĐ-CP từ 01/07/2026).",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "144/2025/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "207/2026/NĐ-CP",
+        "212/2026/NĐ-CP",
+        "178/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=213913",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-27",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1BLgU62L24H",
+      "nguoi_ky": "Phó Thủ tướng Chính phủ",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/140nd.signed.pdf",
+      "articleCount": 33,
+      "hasFullText": true
+    },
+    {
       "id": "35_2025_nd-cp",
       "so_hieu": "35/2025/NĐ-CP",
       "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng",
@@ -5428,35 +5464,6 @@
       "anh_huong_pmu": "PMU Việt Nam lưu ý chưa áp dụng văn bản này cho đến khi có thông tin chính thức từ cơ quan nhà nước có thẩm quyền hoặc Công báo Chính phủ.",
       "van_ban_lien_quan": [
         "Các Luật liên quan trong lĩnh vực đầu tư công và xây dựng hiện hành"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-27",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "140_2025_nd-cp",
-      "so_hieu": "140/2025/NĐ-CP",
-      "ten": "Nghị định quy định về một số nội dung quản lý đầu tư xây dựng (Giả định/Tra cứu theo mã PMU cung cấp)",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-01-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản này hiện đang là đối tượng tra cứu tại khoản 3 Điều 29 theo cơ sở dữ liệu PMU. Cần lưu ý kiểm tra thực tế hệ thống văn bản quy phạm pháp luật do số năm 2025 có thể là văn bản dự thảo hoặc chưa được ban hành chính thức tại thời điểm hiện tại.",
-      "diem_moi": [
-        "Quy định chi tiết tại khoản 3 Điều 29 về trình tự thủ tục quản lý dự án.",
-        "Ràng buộc trách nhiệm của Chủ đầu tư/Ban QLDA trong việc thực hiện các mốc tiến độ.",
-        "Đồng bộ hóa với các quy định mới của Luật Xây dựng sửa đổi."
-      ],
-      "anh_huong_pmu": "PMU cần rà soát kỹ lưỡng khoản 3 Điều 29 để áp dụng đúng vào công tác lập, thẩm định và phê duyệt thiết kế, dự toán cũng như quản lý hợp đồng xây dựng.",
-      "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng",
-        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -6499,6 +6506,40 @@
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=17TpwVL4Nbt",
       "articleCount": 56,
+      "hasFullText": true
+    },
+    {
+      "id": "47_2024_qh15",
+      "so_hieu": "47/2024/QH15",
+      "ten": "Luật Quy hoạch đô thị và nông thôn (toàn văn 59 Điều bản Công báo chính thống — thay thế Luật Quy hoạch đô thị 2009)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-11-26",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Trần Thanh Mẫn",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 59 Điều từ Công báo chính thống của Luật Quy hoạch đô thị và nông thôn 47/2024/QH15 ngày 26/11/2024 (hiệu lực 01/07/2025), hợp nhất toàn bộ hệ thống quy hoạch đô thị và quy hoạch xây dựng nông thôn, quy định 03 cấp độ quy hoạch (chung, phân khu, chi tiết), quy hoạch tổng mặt bằng rút gọn và cơ chế xử lý mâu thuẫn quy hoạch.",
+      "diem_moi": [
+        "Hợp nhất và thay thế hoàn toàn Luật Quy hoạch đô thị 30/2009/QH12 cùng Chương II (Quy hoạch xây dựng) của Luật Xây dựng 50/2014/QH13.",
+        "Luật hóa quy trình lập quy hoạch chi tiết rút gọn (quy hoạch tổng mặt bằng) trong giai đoạn chuẩn bị dự án.",
+        "Thiết lập nguyên tắc rõ ràng xử lý mâu thuẫn giữa các cấp độ quy hoạch để tháo gỡ thủ tục đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "Luật gốc bắt buộc cho Ban QLDA khi rà soát sự phù hợp quy hoạch làm căn cứ lập Báo cáo nghiên cứu khả thi, lập/xin chấp thuận Quy hoạch tổng mặt bằng hoặc điều chỉnh cục bộ quy hoạch chi tiết 1/500 (đồng bộ với NĐ 178/2025 & NĐ 34/2026).",
+      "van_ban_lien_quan": [
+        "30/2009/QH12",
+        "144/2025/QH15",
+        "178/2025/NĐ-CP",
+        "34/2026/NĐ-CP",
+        "135/2025/QH15",
+        "217/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat47.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat47.pdf",
+      "ngay_cap_nhat": "2026-12-27",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1jx0XS2s0XD",
+      "articleCount": 60,
       "hasFullText": true
     },
     {
@@ -9980,6 +10021,40 @@
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "22_2023_qh15",
+      "so_hieu": "22/2023/QH15",
+      "ten": "Luật Đấu thầu (VBHN 74/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024/QH15 & Luật 90/2025/QH15)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-06-23",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN)",
+      "linh_vuc": "dau-thau",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 99 Điều của Luật Đấu thầu 22/2023/QH15 theo VBHN 74/VBHN-VPQH tháng 03/2026 (tích hợp đầy đủ Luật 57/2024/QH15 và Luật 90/2025/QH15 hiệu lực 01/07/2025), quy định toàn diện về kế hoạch lựa chọn nhà thầu, các hình thức lựa chọn nhà thầu, đấu thầu qua mạng, bảo đảm cạnh tranh, đánh giá HSDT, hợp đồng gói thầu và giải quyết kiến nghị trong đấu thầu.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ 02 đạo Luật sửa đổi mới nhất: Luật 57/2024/QH15 (hiệu lực 15/01/2025) và Luật 90/2025/QH15 (hiệu lực 01/07/2025).",
+        "Mở rộng quyền tự quyết mua sắm cho DNNN, đơn vị sự nghiệp công lập và mở rộng các trường hợp chỉ định thầu rút gọn, lựa chọn nhà thầu trong trường hợp đặc biệt.",
+        "Đẩy mạnh phân cấp trực tiếp cho Chủ đầu tư và đồng bộ hóa đấu thầu qua mạng trên Hệ thống mạng đấu thầu quốc gia."
+      ],
+      "anh_huong_pmu": "Luật xương sống hằng ngày cho Ban QLDA và Tổ chuyên gia đấu thầu khi lập/trình duyệt KHLCNT, soạn thảo HSMT/HSYC, tổ chức đấu thầu qua mạng, đánh giá HSDT, xử lý tình huống đấu thầu, giải quyết kiến nghị và quản lý sửa đổi hợp đồng gói thầu.",
+      "van_ban_lien_quan": [
+        "43/2013/QH13",
+        "57/2024/QH15",
+        "90/2025/QH15",
+        "214/2025/NĐ-CP",
+        "210/2026/NĐ-CP",
+        "58/2024/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf",
+      "ngay_cap_nhat": "2026-12-27",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1jx0XS2s0XD",
+      "articleCount": 100,
       "hasFullText": true
     },
     {
