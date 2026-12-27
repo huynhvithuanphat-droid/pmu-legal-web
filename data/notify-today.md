@@ -1,6 +1,6 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-27 15:44 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-27 17:31 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1485** (mới so với khung trước: **2**)
+- Tổng văn bản trong đợt gộp Gemini: **1485** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **1494** | Tạo mới: **0** | Nâng cấp toàn văn: **1483** (11252 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:39 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp dứt điểm bản tóm tắt 5 điều của Nghị định 140/2025/NĐ-CP (Phân định thẩm quyền chính quyền địa phương 02 cấp lĩnh vực Bộ Xây dựng) lên trọn vẹn 32 Điều nguyên văn + SO-SANH = 33 mục.
