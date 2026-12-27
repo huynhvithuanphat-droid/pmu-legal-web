@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-27 04:44 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-27 08:27 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1480** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1489** | Tạo mới: **0** | Nâng cấp toàn văn: **1478** (10899 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1481** (mới so với khung trước: **1**)
+- Tổng văn bản khung cập nhật: **1490** | Tạo mới: **1** | Nâng cấp toàn văn: **1478** (10902 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).
-> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ năm ngân sách 2026, Luật Ngân sách nhà nước 83/2015/QH13 hết hiệu lực hoàn toàn (thay bằng Luật 89/2025/QH15); đồng thời nâng cấp NĐ 178/2025/NĐ-CP lên bản hợp nhất 18/VBHN-BXD đã tích hợp NĐ 34/2026/NĐ-CP.
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực pháp lý cao nhất và các quy định chuyển tiếp tại thời điểm phê duyệt dự án.
+> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế và dự toán đối với các dự án đang chuẩn bị đầu tư để cập nhật các quy chuẩn an toàn mới.,Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo các thông tư hướng dẫn mới nhất của Bộ Xây dựng.,Kiểm tra tính tương thích của phương án PCCC theo Nghị định mới để tránh việc phải thẩm duyệt lại nhiều lần.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

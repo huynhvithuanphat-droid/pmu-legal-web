@@ -1,8 +1,12 @@
 {
   "date": "2026-12-27",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ năm ngân sách 2026, Luật Ngân sách nhà nước 83/2015/QH13 hết hiệu lực hoàn toàn (thay bằng Luật 89/2025/QH15); đồng thời nâng cấp NĐ 178/2025/NĐ-CP lên bản hợp nhất 18/VBHN-BXD đã tích hợp NĐ 34/2026/NĐ-CP."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực pháp lý cao nhất và các quy định chuyển tiếp tại thời điểm phê duyệt dự án.",
+    "luu_y_pmu": [
+      "Rà soát lại toàn bộ hồ sơ thiết kế và dự toán đối với các dự án đang chuẩn bị đầu tư để cập nhật các quy chuẩn an toàn mới.",
+      "Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo các thông tư hướng dẫn mới nhất của Bộ Xây dựng.",
+      "Kiểm tra tính tương thích của phương án PCCC theo Nghị định mới để tránh việc phải thẩm duyệt lại nhiều lần."
+    ]
   },
   "items": [
     {
@@ -6440,7 +6444,6 @@
       "hasFullText": true
     },
     {
-      "id": "50_2024_nd_cp",
       "so_hieu": "50/2024/NĐ-CP",
       "ten": "Nghị định quy định về cải cách thủ tục hành chính nội bộ trong hệ thống hành chính nhà nước",
       "loai": "Nghị định",
@@ -6459,6 +6462,7 @@
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "50_2024_nd_cp",
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
@@ -6546,6 +6550,32 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "33/2024/NĐ-CP",
+      "ten": "Nghị định quy định việc thực hiện nghĩa vụ ký quỹ cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-04-16",
+      "ngay_hieu_luc": "2024-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "khac",
+      "tom_tat": "Quy định mức ký quỹ, phương thức ký quỹ và quản lý tiền ký quỹ đối với các tổ chức, cá nhân khai thác khoáng sản, bao gồm cả khoáng sản làm vật liệu xây dựng thông thường.",
+      "diem_moi": [
+        "Điều chỉnh công thức tính tiền ký quỹ sát với thực tế chi phí phục hồi môi trường.",
+        "Quy định rõ thời hạn hoàn trả tiền ký quỹ sau khi hoàn thành cải tạo."
+      ],
+      "anh_huong_pmu": "Liên quan trực tiếp đến các dự án hạ tầng giao thông có khai thác mỏ đất, cát san lấp theo cơ chế đặc thù; PMU cần đôn đốc nhà thầu thực hiện đúng nghĩa vụ tài chính.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường 2020",
+        "Luật Khoáng sản"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210052",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-27",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "01_2024_tt_bxd",
@@ -6992,7 +7022,6 @@
       "hasFullText": true
     },
     {
-      "id": "04_2024_tt_bxd",
       "so_hieu": "04/2024/TT-BXD",
       "ten": "Thông tư quy định về việc phân cấp giải quyết khiếu nại trong ngành xây dựng hoặc quy định chi tiết một số nội dung về quản lý đầu tư xây dựng (hoặc tên chuẩn tùy theo thực tế ban hành năm 2024 của Bộ Xây dựng)",
       "loai": "Thông tư",
@@ -7015,6 +7044,7 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "04_2024_tt_bxd",
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,

@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-27 07:04 VN",
-  "total": 1489,
+  "updated_vn": "2026-12-27 08:27 VN (Gemini V5 Fulltext Auto)",
+  "total": 1490,
   "by_linh_vuc": {
     "xay-dung": [
       "128/2026/NĐ-CP — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -1529,6 +1529,9 @@
       "98/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư (VBHN 20/VBHN-BXD ngày 26/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
       "96/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản (VBHN 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
       "95/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở (Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)"
+    ],
+    "khac": [
+      "33/2024/NĐ-CP — Nghị định quy định việc thực hiện nghĩa vụ ký quỹ cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản"
     ],
     "bat-dong-san": [
       "29/2023/QH15 — Luật Kinh doanh bất động sản"
@@ -8184,7 +8187,6 @@
       "hasFullText": true
     },
     {
-      "id": "50_2024_nd_cp",
       "so_hieu": "50/2024/NĐ-CP",
       "ten": "Nghị định quy định về cải cách thủ tục hành chính nội bộ trong hệ thống hành chính nhà nước",
       "loai": "Nghị định",
@@ -8203,6 +8205,7 @@
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "50_2024_nd_cp",
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
@@ -8315,6 +8318,32 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "33/2024/NĐ-CP",
+      "ten": "Nghị định quy định việc thực hiện nghĩa vụ ký quỹ cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-04-16",
+      "ngay_hieu_luc": "2024-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "khac",
+      "tom_tat": "Quy định mức ký quỹ, phương thức ký quỹ và quản lý tiền ký quỹ đối với các tổ chức, cá nhân khai thác khoáng sản, bao gồm cả khoáng sản làm vật liệu xây dựng thông thường.",
+      "diem_moi": [
+        "Điều chỉnh công thức tính tiền ký quỹ sát với thực tế chi phí phục hồi môi trường.",
+        "Quy định rõ thời hạn hoàn trả tiền ký quỹ sau khi hoàn thành cải tạo."
+      ],
+      "anh_huong_pmu": "Liên quan trực tiếp đến các dự án hạ tầng giao thông có khai thác mỏ đất, cát san lấp theo cơ chế đặc thù; PMU cần đôn đốc nhà thầu thực hiện đúng nghĩa vụ tài chính.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường 2020",
+        "Luật Khoáng sản"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210052",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-27",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "01_2024_tt_bxd",
@@ -8678,7 +8707,6 @@
       "hasFullText": true
     },
     {
-      "id": "04_2024_tt_bxd",
       "so_hieu": "04/2024/TT-BXD",
       "ten": "Thông tư quy định về việc phân cấp giải quyết khiếu nại trong ngành xây dựng hoặc quy định chi tiết một số nội dung về quản lý đầu tư xây dựng (hoặc tên chuẩn tùy theo thực tế ban hành năm 2024 của Bộ Xây dựng)",
       "loai": "Thông tư",
@@ -8701,6 +8729,7 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "04_2024_tt_bxd",
       "ngay_cap_nhat": "2026-12-27",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
