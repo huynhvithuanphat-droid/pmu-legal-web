@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:22 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 bản tóm tắt Luật trọng yếu: (1) Luật PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH — 102 Điều + SO-SANH, thay bản tóm tắt 5 điều, Nhóm 2 Đầu tư công/PPP) và (2) Luật Bảo vệ môi trường 72/2020/QH14 (VBHN 181/VBHN-VPQH ngày 18/12/2026 — 174 Điều + SO-SANH, thay bản tóm tắt 8 điều, Nhóm 4 Môi trường).",
-    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.899 văn bản = PMU Web 1.899 văn bản): toàn bộ 5/5 văn bản ngày 27/12 (Luật Đầu tư công 58/2024 — 104 mục, Luật PCCC 55/2024 — 56 mục, VBHN Luật Đấu thầu 22/2023 — 100 mục, Luật Quy hoạch 47/2024 — 60 mục, NĐ 140/2025 — 33 mục) đã tự động đồng bộ ĐỦ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản sửa đổi/hợp nhất (Lớp 4): Thay thế hoàn toàn bản gốc 2020 và bản tóm tắt cũ trên web bằng VBHN 81/VBHN-VPQH (Luật PPP tích hợp 57/2024, 90/2025 & 133/2025) và VBHN 181/VBHN-VPQH (Luật BVMT tích hợp đến 146/2025)."
+    "nguyen_tac_ap_dung": "Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).",
+    "luu_y_pmu": "- Đối soát đợt 10:38 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đất đai 31/2024/QH15 (261 mục) tại dòng 31 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng đợt 11:00 ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Luật Nhà ở 65/2014/QH13 đã hết hiệu lực từ 01/08/2024 (thay bằng Luật 27/2023/QH15); NĐ 100/2015/NĐ-CP đã hết hiệu lực và bản NĐ 100/2024 gốc cần thay bằng VBHN 24/VBHN-BXD (đã cập nhật NĐ 261/2025 & NĐ 54/2026)."
   },
   "items": [
     {
@@ -5292,36 +5292,33 @@
     {
       "id": "100_2024_nd_cp",
       "so_hieu": "100/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội (VBHN 24/VBHN-BXD tháng 05/2026 tích hợp NĐ 261/2025 & NĐ 54/2026)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-26",
-      "ngay_hieu_luc": "2024-08-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "nha-o-xa-hoi",
-      "tom_tat": "Toàn văn nguyên văn 78 Điều của Nghị định 100/2024/NĐ-CP (hiệu lực 01/08/2024) hướng dẫn thi hành Luật Nhà ở 27/2023/QH15 về phát triển và quản lý nhà ở xã hội, nhà lưu trú công nhân trong khu công nghiệp và nhà ở cho lực lượng vũ trang nhân dân; thay thế NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP và một phần NĐ 35/2023/NĐ-CP.",
+      "ngay_hieu_luc": "2026-05-01",
+      "co_quan": "Chính phủ (Bộ Xây dựng xác thực VBHN)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 78 Điều của Nghị định 100/2024/NĐ-CP theo VBHN 24/VBHN-BXD tháng 05/2026 (đã tích hợp NĐ 261/2025/NĐ-CP và NĐ 54/2026/NĐ-CP), quy định chi tiết về quỹ đất phát triển NOXH, lựa chọn chủ đầu tư, xác định giá bán/giá thuê mua NOXH, đối tượng/điều kiện thu nhập và chính sách ưu đãi tín dụng phát triển NOXH.",
       "diem_moi": [
-        "Thay thế toàn bộ NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP, Điều 6 & khoản 4 Điều 16 NĐ 35/2023/NĐ-CP từ 01/08/2024 (Điều 77).",
-        "Cho phép thực hiện nghĩa vụ quỹ đất 20% nhà ở xã hội linh hoạt bằng 3 hình thức: trong dự án, quỹ đất vị trí khác hoặc đóng tiền tương đương (Điều 16–19).",
-        "Bỏ điều kiện cư trú và nâng ngưỡng thu nhập mua/thuê mua nhà ở xã hội lên 15 triệu đồng/tháng (độc thân) và 30 triệu đồng/tháng (vợ chồng) (Điều 29–30).",
-        "Quy định riêng cơ chế phát triển nhà lưu trú công nhân trong KCN và nhà ở cho lực lượng vũ trang nhân dân (Điều 55–68).",
-        "Làm rõ quy định chuyển tiếp đối với nghĩa vụ đóng tiền 20% quỹ đất của dự án thương mại dưới 10 ha và dự án BT (Điều 78)."
+        "Hợp nhất đầy đủ 02 Nghị định sửa đổi mới nhất: NĐ 261/2025/NĐ-CP và NĐ 54/2026/NĐ-CP.",
+        "Cập nhật thẩm quyền cấp tỉnh/cấp xã theo mô hình chính quyền địa phương 02 cấp trong quản lý, xét duyệt NOXH.",
+        "Hướng dẫn chi tiết phương pháp tính giá bán/thuê mua NOXH và nghĩa vụ đóng tiền tương đương quỹ đất 20% NOXH."
       ],
-      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư dự án khu đô thị, nhà ở thương mại, nhà ở xã hội và KCN áp dụng trực tiếp khi lập quy hoạch quỹ đất 20%, lựa chọn chủ đầu tư, tính toán giá bán/thuê mua, hạch toán lợi nhuận định mức 10% và xử lý chuyển tiếp nghĩa vụ nhà ở xã hội (Điều 78).",
+      "anh_huong_pmu": "Văn bản hướng dẫn trực tiếp cho Ban QLDA đầu tư xây dựng nhà ở xã hội, nhà lưu trú công nhân hoặc dự án khu đô thị có nghĩa vụ quỹ đất NOXH khi lập phương án tài chính, xác định giá bán/thuê mua và thực hiện thủ tục lựa chọn chủ đầu tư.",
       "van_ban_lien_quan": [
         "27/2023/QH15",
-        "95/2024/NĐ-CP",
+        "261/2025/NĐ-CP",
+        "54/2026/NĐ-CP",
         "100/2015/NĐ-CP",
-        "49/2021/NĐ-CP",
-        "35/2023/NĐ-CP",
         "31/2024/QH15"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210760",
-      "muc_do": "thay_the",
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/24-vbhn-bxd.pdf",
+      "muc_do": "hop_nhat",
       "ngay_cap_nhat": "2026-12-28",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1_1DAE0NGzT",
-      "nguoi_ky": "Trần Hồng Hà",
-      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/100-2024-cp.signed.pdf",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1o_GrkW0tdY",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN 24/VBHN-BXD)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/24-vbhn-bxd.pdf",
       "articleCount": 79,
       "hasFullText": true
     },
@@ -7042,6 +7039,42 @@
       "hasFullText": true
     },
     {
+      "id": "31_2024_qh15",
+      "so_hieu": "31/2024/QH15",
+      "ten": "Luật Đất đai (toàn văn 260 Điều bản Công báo chính thống — nâng cấp thay bản tóm tắt 8 điều, thay thế Luật Đất đai 45/2013/QH13)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-01-18",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Vương Đình Huệ",
+      "linh_vuc": "dat-dai",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 260 Điều (hơn 520.000 ký tự) từ Công báo chính thống của Luật Đất đai 31/2024/QH15 ngày 18/01/2024 (hiệu lực từ 01/08/2024 theo Luật 43/2024/QH15, thay thế Luật Đất đai 45/2013/QH13), quy định toàn diện về quy hoạch/kế hoạch sử dụng đất, thu hồi đất, bồi thường/hỗ trợ/tái định cư (GPMB), giao đất/cho thuê đất qua đấu giá & đấu thầu, tài chính đất đai, Bảng giá đất hằng năm từ 2026 và cấp Giấy chứng nhận.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Luật Đất đai 45/2013/QH13 từ 01/08/2024.",
+        "Bỏ khung giá đất; áp dụng Bảng giá đất xây dựng hằng năm theo nguyên tắc thị trường từ 01/01/2026 (Điều 158–159).",
+        "Quy định cụ thể 31 trường hợp thu hồi đất vì lợi ích quốc gia, công cộng (Điều 79) và bắt buộc hoàn thành bố trí tái định cư trước khi thu hồi đất.",
+        "Phân định rõ giao/cho thuê đất không đấu giá, đấu giá quyền sử dụng đất và đấu thầu dự án có sử dụng đất (Điều 124–126)."
+      ],
+      "anh_huong_pmu": "Luật gốc trụ cột của Nhóm 3 cho Ban QLDA khi thực hiện dự án GPMB độc lập, lập/phê duyệt phương án bồi thường - hỗ trợ - tái định cư, xác định giá đất cụ thể & nghĩa vụ tiền sử dụng đất/tiền thuê đất, xin giao đất/cho thuê đất và chuyển mục đích sử dụng đất lúa/đất rừng (đồng bộ với NĐ 88/2024, NĐ 71/2024, NĐ 102/2024, NĐ 103/2024).",
+      "van_ban_lien_quan": [
+        "45/2013/QH13",
+        "43/2024/QH15",
+        "88/2024/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "102/2024/NĐ-CP",
+        "103/2024/NĐ-CP",
+        "101/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_1.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_1.pdf",
+      "ngay_cap_nhat": "2026-12-28",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1QR9p7XLroN",
+      "articleCount": 261,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_14177_2",
       "so_hieu": "TCVN 14177-2:2024",
       "ten": "Tiêu chuẩn quốc gia TCVN 14177-2:2024 về Công trình đường sắt - Phần 2: Yêu cầu thiết kế",
@@ -7848,6 +7881,40 @@
       "ngay_cap_nhat": "2026-12-28",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "27_2023_qh15",
+      "so_hieu": "27/2023/QH15",
+      "ten": "Luật Nhà ở (toàn văn 198 Điều bản Công báo chính thống — thay thế Luật Nhà ở 65/2014/QH13)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Vương Đình Huệ",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 198 Điều (hơn 320.000 ký tự) từ Công báo chính thống của Luật Nhà ở 27/2023/QH15 ngày 27/11/2023 (hiệu lực từ 01/08/2024 theo Luật 43/2024/QH15, thay thế Luật Nhà ở 65/2014/QH13), quy định toàn diện về phát triển dự án đầu tư xây dựng nhà ở thương mại, nhà ở xã hội, nhà ở tái định cư, nhà ở công vụ, cải tạo xây dựng lại nhà chung cư, quản lý vận hành và bảo trì nhà chung cư.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Luật Nhà ở 65/2014/QH13 từ 01/08/2024.",
+        "Đổi mới cơ chế nghĩa vụ quỹ đất NOXH trong dự án nhà ở thương mại (Điều 83) và miễn thủ tục tính tiền sử dụng đất cho dự án NOXH.",
+        "Luật hóa chặt chẽ quản lý đầu tư xây dựng nhà ở nhiều tầng nhiều căn hộ của cá nhân (Điều 57) và cải tạo, xây dựng lại chung cư cũ (Chương V)."
+      ],
+      "anh_huong_pmu": "Luật nền tảng cho Ban QLDA khi triển khai dự án nhà ở tái định cư phục vụ GPMB, dự án nhà ở xã hội, nhà ở công vụ, cải tạo chung cư cũ hoặc dự án khu đô thị có cấu phần nhà ở (đồng bộ với Luật Đất đai 31/2024, Luật Xây dựng 135/2025 và NĐ 100/2024 VBHN 24/VBHN-BXD).",
+      "van_ban_lien_quan": [
+        "65/2014/QH13",
+        "43/2024/QH15",
+        "100/2024/NĐ-CP",
+        "95/2024/NĐ-CP",
+        "31/2024/QH15",
+        "29/2023/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf",
+      "ngay_cap_nhat": "2026-12-28",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1o_GrkW0tdY",
+      "articleCount": 199,
       "hasFullText": true
     },
     {

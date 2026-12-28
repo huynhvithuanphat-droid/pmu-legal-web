@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-28 07:59 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-28 15:01 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1485** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1494** | Tạo mới: **0** | Nâng cấp toàn văn: **1483** (11252 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1497** | Tạo mới: **0** | Nâng cấp toàn văn: **1485** (11786 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:39 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp dứt điểm bản tóm tắt 5 điều của Nghị định 140/2025/NĐ-CP (Phân định thẩm quyền chính quyền địa phương 02 cấp lĩnh vực Bộ Xây dựng) lên trọn vẹn 32 Điều nguyên văn + SO-SANH = 33 mục.
-> **Lưu ý PMU:** - Đối soát đợt 10:17 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đấu thầu 22/2023/QH15 (VBHN 74/VBHN-VPQH — 100 mục) và Luật Quy hoạch đô thị & nông thôn 47/2024/QH15 (60 mục) tại dòng 28 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng NĐ 140/2025 ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Các quy định phân định thẩm quyền cấp huyện cũ đã bãi bỏ từ 01/07/2025 theo NĐ 140/2025/NĐ-CP; riêng một số điều khoản xây dựng trong NĐ 140/2025 cần đối chiếu thêm với NĐ 217/2026/NĐ-CP và NĐ 207/2026/NĐ-CP áp dụng từ 01/07/2026.
+> **Nguyên tắc áp dụng:** Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).
+> **Lưu ý PMU:** - Đối soát đợt 10:38 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đất đai 31/2024/QH15 (261 mục) tại dòng 31 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng đợt 11:00 ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Luật Nhà ở 65/2014/QH13 đã hết hiệu lực từ 01/08/2024 (thay bằng Luật 27/2023/QH15); NĐ 100/2015/NĐ-CP đã hết hiệu lực và bản NĐ 100/2024 gốc cần thay bằng VBHN 24/VBHN-BXD (đã cập nhật NĐ 261/2025 & NĐ 54/2026).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

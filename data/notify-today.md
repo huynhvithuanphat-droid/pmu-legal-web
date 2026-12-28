@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-28 09:56 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-28 15:01 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1486** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1495** | Tạo mới: **0** | Nâng cấp toàn văn: **1484** (11525 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1497** | Tạo mới: **0** | Nâng cấp toàn văn: **1485** (11786 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:22 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 bản tóm tắt Luật trọng yếu: (1) Luật PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH — 102 Điều + SO-SANH, thay bản tóm tắt 5 điều, Nhóm 2 Đầu tư công/PPP) và (2) Luật Bảo vệ môi trường 72/2020/QH14 (VBHN 181/VBHN-VPQH ngày 18/12/2026 — 174 Điều + SO-SANH, thay bản tóm tắt 8 điều, Nhóm 4 Môi trường).
-> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.899 văn bản = PMU Web 1.899 văn bản): toàn bộ 5/5 văn bản ngày 27/12 (Luật Đầu tư công 58/2024 — 104 mục, Luật PCCC 55/2024 — 56 mục, VBHN Luật Đấu thầu 22/2023 — 100 mục, Luật Quy hoạch 47/2024 — 60 mục, NĐ 140/2025 — 33 mục) đã tự động đồng bộ ĐỦ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản sửa đổi/hợp nhất (Lớp 4): Thay thế hoàn toàn bản gốc 2020 và bản tóm tắt cũ trên web bằng VBHN 81/VBHN-VPQH (Luật PPP tích hợp 57/2024, 90/2025 & 133/2025) và VBHN 181/VBHN-VPQH (Luật BVMT tích hợp đến 146/2025).
+> **Nguyên tắc áp dụng:** Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).
+> **Lưu ý PMU:** - Đối soát đợt 10:38 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đất đai 31/2024/QH15 (261 mục) tại dòng 31 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng đợt 11:00 ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Luật Nhà ở 65/2014/QH13 đã hết hiệu lực từ 01/08/2024 (thay bằng Luật 27/2023/QH15); NĐ 100/2015/NĐ-CP đã hết hiệu lực và bản NĐ 100/2024 gốc cần thay bằng VBHN 24/VBHN-BXD (đã cập nhật NĐ 261/2025 & NĐ 54/2026).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
