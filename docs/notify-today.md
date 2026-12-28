@@ -1,6 +1,6 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-28 15:01 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-29 01:57 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **2**)
+- Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **1497** | Tạo mới: **0** | Nâng cấp toàn văn: **1485** (11786 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).

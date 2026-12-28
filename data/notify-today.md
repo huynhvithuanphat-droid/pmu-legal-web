@@ -1,4 +1,4 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-28 18:52 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-29 01:57 VN
 
 - Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **1497** | Tạo mới: **0** | Nâng cấp toàn văn: **1485** (11786 Điều/Mục)
