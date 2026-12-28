@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-28 07:59 VN (Gemini V5 Fulltext Auto)",
-  "total": 1494,
+  "updated_vn": "2026-12-28 09:56 VN (Gemini V5 Fulltext Auto)",
+  "total": 1495,
   "by_linh_vuc": {
     "xay-dung": [
       "128/2026/NĐ-CP — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -337,7 +337,6 @@
       "67/2020/QH14 — Luật Đầu tư theo phương thức đối tác công tư",
       "60/2020/QH14 — Luật Đầu tư theo phương thức đối tác công tư",
       "62/2020/QH14 — Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13",
-      "64/2020/QH14 — Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng",
       "61/2020/QH14 — Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
       "TCVN 12824-2:2020 — Tiêu chuẩn quốc gia TCVN 12824-2:2020 về Công trình giao thông - Xây dựng đường sắt - Phần 2: Cầu đường sắt",
       "TCVN 6576:2020 — Cầu đường sắt - Yêu cầu thiết kế",
@@ -1446,7 +1445,8 @@
       "44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)",
       "28/2023/QH15 — Luật Tài nguyên nước",
       "08/2022/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026)",
-      "02/2022/TT-BTNMT — Thông tư quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (VBHN 55/VBHN-BNNMT ngày 01/06/2026 hợp nhất TT 07/2025/TT-BTNMT, TT 07/2025/TT-BNNMT, TT 09/2026/TT-BNNMT & TT 22/2026/TT-BNNMT)"
+      "02/2022/TT-BTNMT — Thông tư quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (VBHN 55/VBHN-BNNMT ngày 01/06/2026 hợp nhất TT 07/2025/TT-BTNMT, TT 07/2025/TT-BNNMT, TT 09/2026/TT-BNNMT & TT 22/2026/TT-BNNMT)",
+      "72/2020/QH14 — Luật Bảo vệ môi trường — VBHN 181/VBHN-VPQH ngày 18/12/2026 tích hợp đến Luật 146/2025/QH15 (nâng cấp thay bản tóm tắt 8 điều)"
     ],
     "tai-chinh": [
       "51/2026/TT-BNNMT — Thông tư quy định phân cấp thẩm quyền của Bộ trưởng Bộ Nông nghiệp và Môi trường trong lĩnh vực quản lý, sử dụng tài sản công"
@@ -1474,7 +1474,8 @@
       "254/2025/NĐ-CP — Nghị định quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công",
       "89/2025/QH15 (89/VBHN-VPQH) — Luật Ngân sách nhà nước số 89/2025/QH15 (Văn bản hợp nhất 89/VBHN-VPQH cập nhật Luật 145/2025/QH15)",
       "85/2025/NĐ-CP — Nghị định quy định chi tiết thi hành một số điều của Luật Đầu tư công",
-      "58/2024/QH15 — Luật Đầu tư công (toàn văn 103 Điều bản Công báo chính thống — thay thế Luật 39/2019/QH14)"
+      "58/2024/QH15 — Luật Đầu tư công (toàn văn 103 Điều bản Công báo chính thống — thay thế Luật 39/2019/QH14)",
+      "64/2020/QH14 — Luật Đầu tư theo phương thức đối tác công tư (PPP) — VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, 90/2025 & 133/2025 (nâng cấp thay bản tóm tắt 5 điều)"
     ],
     "quan-ly-chi-phi": [
       "36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD)",
@@ -13142,6 +13143,40 @@
       "hasFullText": true
     },
     {
+      "id": "72_2020_qh14",
+      "so_hieu": "72/2020/QH14",
+      "ten": "Luật Bảo vệ môi trường — VBHN 181/VBHN-VPQH ngày 18/12/2026 tích hợp đến Luật 146/2025/QH15 (nâng cấp thay bản tóm tắt 8 điều)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-11-17",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN)",
+      "linh_vuc": "moi-truong",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 174 Điều của Luật Bảo vệ môi trường 72/2020/QH14 theo VBHN 181/VBHN-VPQH ngày 18/12/2026 (tích hợp toàn bộ các Luật sửa đổi đến Luật 146/2025/QH15), quy định toàn diện về phân loại dự án đầu tư theo nhóm môi trường, đánh giá sơ bộ tác động môi trường, ĐTM, Giấy phép môi trường, đăng ký môi trường, quản lý chất thải rắn xây dựng/chất thải nguy hại và kinh tế tuần hoàn.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 12/2026 (VBHN 181/VBHN-VPQH tích hợp Luật 146/2025/QH15 hiệu lực 01/01/2026).",
+        "Điều chỉnh thẩm quyền quản lý môi trường phù hợp mô hình chính quyền địa phương 02 cấp và Bộ Nông nghiệp và Môi trường.",
+        "Đồng bộ hóa thủ tục ĐTM, Giấy phép môi trường, quản lý chất thải rắn xây dựng và kinh tế tuần hoàn với Luật Xây dựng 135/2025/QH15."
+      ],
+      "anh_huong_pmu": "Luật gốc bắt buộc cho Ban QLDA khi phân loại dự án đầu tư xây dựng (nhóm I–IV), lập đánh giá sơ bộ tác động môi trường ở bước BCNC tiền khả thi, thẩm định ĐTM ở bước BCNCKT, xin Giấy phép môi trường trước khi vận hành và quản lý chất thải rắn xây dựng theo kinh tế tuần hoàn.",
+      "van_ban_lien_quan": [
+        "146/2025/QH15",
+        "08/2022/NĐ-CP",
+        "05/2025/NĐ-CP",
+        "02/2022/TT-BTNMT",
+        "55/VBHN-BNNMT",
+        "135/2025/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf",
+      "ngay_cap_nhat": "2026-12-28",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=180XwKnPoyp",
+      "articleCount": 175,
+      "hasFullText": true
+    },
+    {
       "id": "68_2020_qh14",
       "so_hieu": "68/2020/QH14",
       "ten": "Luật Cư trú",
@@ -13393,6 +13428,39 @@
       "hasFullText": true
     },
     {
+      "id": "64_2020_qh14",
+      "so_hieu": "64/2020/QH14",
+      "ten": "Luật Đầu tư theo phương thức đối tác công tư (PPP) — VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, 90/2025 & 133/2025 (nâng cấp thay bản tóm tắt 5 điều)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-18",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "dau-tu-cong",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 102 Điều của Luật PPP 64/2020/QH14 theo VBHN 81/VBHN-VPQH tháng 03/2026 (tích hợp Luật 57/2024/QH15, Luật 90/2025/QH15 và Luật 133/2025/QH15), quy định toàn diện về lĩnh vực/quy mô dự án PPP, hợp đồng BOT/BT/BTO/BOO, tỷ lệ vốn nhà nước tham gia dự án (tối đa 70%), lựa chọn nhà đầu tư, ký kết/thực hiện hợp đồng dự án PPP và chia sẻ phần tăng/giảm doanh thu.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ các Luật sửa đổi mới nhất 2024–2026: Luật 57/2024/QH15, Luật 90/2025/QH15 và Luật 133/2025/QH15.",
+        "Khôi phục và hoàn thiện cơ chế hợp đồng BT (thanh toán bằng quỹ đất hoặc ngân sách nhà nước) và bỏ hạn mức quy mô tối thiểu dự án PPP.",
+        "Nâng trần tỷ lệ vốn nhà nước tham gia dự án PPP lên đến 70% tổng mức đầu tư đối với dự án có chi phí GPMB lớn."
+      ],
+      "anh_huong_pmu": "Luật gốc bắt buộc cho Ban QLDA khi lập Báo cáo nghiên cứu tiền khả thi/khả thi dự án PPP (BOT, BT, BOO), xác định cơ cấu vốn nhà nước tham gia dự án (chi phí GPMB, xây dựng công trình phụ trợ), tổ chức lựa chọn nhà đầu tư và quản lý hợp đồng dự án PPP.",
+      "van_ban_lien_quan": [
+        "57/2024/QH15",
+        "90/2025/QH15",
+        "133/2025/QH15",
+        "58/2024/QH15",
+        "22/2023/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/81-vbhn-vpqh.pdf",
+      "muc_do": "hop_nhat",
+      "ngay_cap_nhat": "2026-12-28",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=180XwKnPoyp",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/81-vbhn-vpqh.pdf",
+      "articleCount": 103,
+      "hasFullText": true
+    },
+    {
       "id": "62_2020_qh14",
       "so_hieu": "62/2020/QH14",
       "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13",
@@ -13418,35 +13486,6 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-28",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "64_2020_qh14",
-      "so_hieu": "64/2020/QH14",
-      "ten": "Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng",
-      "loai": "Luật",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2020-06-17",
-      "ngay_hieu_luc": "2021-01-01",
-      "co_quan": "Quốc hội",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực một phần (một số nội dung về quy hoạch, đầu tư đã được điều chỉnh bởi Luật Quy hoạch, Luật Đầu tư, Luật Đấu thầu số 22/2023/QH15 và Luật Nhà ở số 27/2023/QH18). Nội dung cốt lõi sửa đổi, bổ sung các quy định về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng, giấy phép xây dựng và quản lý thi công nhằm cắt giảm thủ tục hành chính, cải thiện môi trường đầu tư kinh doanh.",
-      "diem_moi": [
-        "Miễn giấy phép xây dựng đối với các công trình dự án đầu tư xây dựng quy mô nhỏ, công trình năng lượng, hạ tầng kỹ thuật theo tuyến đi qua nhiều địa phương.",
-        "Sửa đổi quy định về thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng và thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
-        "Bổ sung quy định rõ hơn về trách nhiệm của cơ quan chuyên môn về xây dựng trong việc kiểm tra công tác nghiệm thu công trình xây dựng."
-      ],
-      "anh_huong_pmu": "PMU cần rà soát lại các thủ tục pháp lý về xin cấp phép xây dựng, thẩm định thiết kế bản vẽ thi công và dự toán để áp dụng đúng các trường hợp được miễn giấy phép và phân định rõ thẩm quyền thẩm định của cơ quan chuyên môn về xây dựng tại địa phương và trung ương.",
-      "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Luật Đầu tư số 61/2020/QH14"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=200378",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-28",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },

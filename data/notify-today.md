@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-28 07:59 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-28 09:56 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1485** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1494** | Tạo mới: **0** | Nâng cấp toàn văn: **1483** (11252 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1486** (mới so với khung trước: **1**)
+- Tổng văn bản khung cập nhật: **1495** | Tạo mới: **0** | Nâng cấp toàn văn: **1484** (11525 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:39 ngày 27/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp dứt điểm bản tóm tắt 5 điều của Nghị định 140/2025/NĐ-CP (Phân định thẩm quyền chính quyền địa phương 02 cấp lĩnh vực Bộ Xây dựng) lên trọn vẹn 32 Điều nguyên văn + SO-SANH = 33 mục.
-> **Lưu ý PMU:** - Đối soát đợt 10:17 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đấu thầu 22/2023/QH15 (VBHN 74/VBHN-VPQH — 100 mục) và Luật Quy hoạch đô thị & nông thôn 47/2024/QH15 (60 mục) tại dòng 28 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng NĐ 140/2025 ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Các quy định phân định thẩm quyền cấp huyện cũ đã bãi bỏ từ 01/07/2025 theo NĐ 140/2025/NĐ-CP; riêng một số điều khoản xây dựng trong NĐ 140/2025 cần đối chiếu thêm với NĐ 217/2026/NĐ-CP và NĐ 207/2026/NĐ-CP áp dụng từ 01/07/2026.
+> **Nguyên tắc áp dụng:** Đợt 09:22 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 bản tóm tắt Luật trọng yếu: (1) Luật PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH — 102 Điều + SO-SANH, thay bản tóm tắt 5 điều, Nhóm 2 Đầu tư công/PPP) và (2) Luật Bảo vệ môi trường 72/2020/QH14 (VBHN 181/VBHN-VPQH ngày 18/12/2026 — 174 Điều + SO-SANH, thay bản tóm tắt 8 điều, Nhóm 4 Môi trường).
+> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.899 văn bản = PMU Web 1.899 văn bản): toàn bộ 5/5 văn bản ngày 27/12 (Luật Đầu tư công 58/2024 — 104 mục, Luật PCCC 55/2024 — 56 mục, VBHN Luật Đấu thầu 22/2023 — 100 mục, Luật Quy hoạch 47/2024 — 60 mục, NĐ 140/2025 — 33 mục) đã tự động đồng bộ ĐỦ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản sửa đổi/hợp nhất (Lớp 4): Thay thế hoàn toàn bản gốc 2020 và bản tóm tắt cũ trên web bằng VBHN 81/VBHN-VPQH (Luật PPP tích hợp 57/2024, 90/2025 & 133/2025) và VBHN 181/VBHN-VPQH (Luật BVMT tích hợp đến 146/2025).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
