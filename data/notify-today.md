@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-29 17:50 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-29 20:43 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1491** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **1** | Nâng cấp toàn văn: **1487** (12009 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1491** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **0** | Nâng cấp toàn văn: **1488** (12009 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:56 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản trọng yếu Nhóm 3 Đất đai: (1) NĐ 151/2025/NĐ-CP (VBHN 50/VBHN-BNNMT — 23 Điều + SO-SANH, thay dứt điểm bản tóm tắt 5 điều trên web về chính quyền 02 cấp lĩnh vực đất đai) và (2) TT 10/2024/TT-BTNMT (VBHN 32/VBHN-BNNMT — 45 Điều + SO-SANH, hồ sơ địa chính & mẫu Sổ đỏ mới có mã QR).
 > **Lưu ý PMU:** - Đối soát đợt 09:41 & 10:43 sáng nay (GitHub 1.900 văn bản = PMU Web 1.900 văn bản): cả 4/4 văn bản đẩy sáng nay (Luật Đầu tư mới 143/2025 — 56 mục, VBHN NĐ 102/2024 — 117 mục, VBHN TT 16/2025 — 47 mục, Luật Đường sắt mới 95/2025 — 60 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!

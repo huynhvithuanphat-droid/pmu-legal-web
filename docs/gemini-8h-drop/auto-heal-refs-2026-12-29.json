@@ -8,23 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng, cập nhật các quy định mới phù hợp với Luật Xây dựng sửa đổi.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở, áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Quy định mới về phân cấp thẩm định dự án đầu tư xây dựng",
-        "Hướng dẫn chi tiết về quản lý chi phí trong bối cảnh biến động giá vật liệu",
-        "Đơn giản hóa thủ tục hành chính trong công tác nghiệm thu và bàn giao công trình"
+        "Chuẩn hóa bộ hồ sơ quản lý dự án, nghiệm thu và thanh quyết toán vốn đầu tư công tại các PMU.",
+        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc quản lý chi phí, tiến độ và chất lượng công trình.",
+        "Cập nhật các biểu mẫu báo cáo định kỳ thực hiện dự án đầu tư xây dựng phù hợp với Luật Xây dựng sửa đổi."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập dự toán và hồ sơ trình thẩm định theo mẫu mới, đặc biệt chú trọng các quy định về quản lý chi phí dự phòng.",
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về lập hồ sơ quản lý chất lượng, nghiệm thu và thanh toán; cập nhật các biểu mẫu mới theo quy định tại Thông tư này để áp dụng cho các gói thầu đang triển khai.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng",
+        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, phạm vi điều chỉnh bao gồm quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, quyền và nghĩa vụ của Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực và chủ đầu tư."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế cơ sở và thiết kế bản vẽ thi công; quản lý chi phí đầu tư xây dựng."
+          "body": "Quy định cụ thể về cơ cấu tổ chức của Ban Quản lý dự án, điều kiện năng lực của các cá nhân tham gia quản lý dự án, phương pháp lập và quản lý chi phí đầu tư xây dựng, cũng như trình tự thực hiện bàn giao đưa công trình vào khai thác sử dụng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các Thông tư trước đây của Bộ Xây dựng không còn phù hợp."
+          "body": "Thông tư này thay thế các quy định trước đây không còn phù hợp về quản lý dự án, đồng thời đồng bộ hóa với các Nghị định hướng dẫn thi hành Luật Xây dựng hiện hành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Thông tư có hiệu lực thi hành từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước thời điểm Thông tư có hiệu lực nhưng chưa triển khai bước tiếp theo thì chủ đầu tư, PMU rà soát để áp dụng quy định mới nếu bảo đảm tiến độ và hiệu quả."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các quy định cũ, Thông tư 42/2025/TT-BXD tập trung vào việc số hóa hồ sơ trình thẩm định và rút ngắn thời gian xử lý thủ tục hành chính."
+          "body": "So với các văn bản hướng dẫn cũ, Thông tư 42/2025/TT-BXD cắt giảm các thủ tục hành chính trùng lặp trong công tác thẩm định thiết kế, phân định rõ trách nhiệm giữa chủ đầu tư và PMU, đồng thời số hóa mạnh mẽ công tác báo cáo tiến độ thực hiện dự án."
         }
       ]
     },
@@ -66,16 +67,16 @@
       "ngay_hieu_luc": "2020-10-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quyết định này công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ cho công tác quản lý chất lượng, thiết kế, thi công và nghiệm thu các công trình xây dựng, hạ tầng kỹ thuật.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ cho công tác quản lý chất lượng, tiêu chuẩn kỹ thuật trong các lĩnh vực chuyên ngành khoa học và công nghệ, xây dựng công trình.",
       "diem_moi": [
-        "Công bố danh mục các Tiêu chuẩn quốc gia mới thuộc lĩnh vực xây dựng và vật liệu xây dựng.",
-        "Làm căn cứ pháp lý để áp dụng trong thiết kế, thẩm định và nghiệm thu các dự án đầu tư xây dựng.",
-        "Cập nhật các tiêu chuẩn kỹ thuật phù hợp với sự phát triển của công nghệ và vật liệu mới."
+        "Công bố danh mục các Tiêu chuẩn quốc gia (TCVN) mới ban hành.",
+        "Làm căn cứ pháp lý để áp dụng trong thiết kế, thi công và nghiệm thu các hạng mục công trình liên quan.",
+        "Cập nhật hệ thống tiêu chuẩn kỹ thuật áp dụng cho các dự án đầu tư xây dựng."
       ],
-      "anh_huong_pmu": "Ban QLDA và các nhà thầu cần rà soát cập nhật các TCVN được công bố trong quyết định để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình thuộc dự án do PMU quản lý.",
+      "anh_huong_pmu": "Ban QLDA (PMU) và các nhà thầu tư vấn thiết kế, thi công cần rà soát danh mục TCVN được công bố trong quyết định để áp dụng chính xác vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình thuộc dự án.",
       "van_ban_lien_quan": [
-        "Các TCVN được viện dẫn trong danh mục kèm theo quyết định",
-        "Luật Chất lượng sản phẩm, hàng hóa"
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật năm 2006",
+        "Các TCVN được trích dẫn trong phụ lục quyết định"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -83,27 +84,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Công bố các Tiêu chuẩn quốc gia (TCVN) áp dụng trong lĩnh vực xây dựng và quản lý chất lượng công trình. Văn bản hiện đang còn hiệu lực và là căn cứ kỹ thuật quan trọng cho các chủ đầu tư, ban quản lý dự án."
+          "body": "Quyết định 2682/QĐ-BKHCN hiện đang còn hiệu lực pháp lý, điều chỉnh việc công bố các Tiêu chuẩn quốc gia (TCVN) thuộc thẩm quyền của Bộ Khoa học và Công nghệ nhằm áp dụng trong hoạt động kinh tế - xã hội, kỹ thuật và xây dựng."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Phê duyệt danh mục Tiêu chuẩn quốc gia ban hành kèm theo, quy định cụ thể các chỉ tiêu kỹ thuật, phương pháp thử nghiệm, yêu cầu về vật liệu và quy trình thi công, nghiệm thu."
+          "body": "Phê duyệt và công bố các Tiêu chuẩn quốc gia mới trong danh mục kèm theo Quyết định, làm chuẩn mực kỹ thuật bắt buộc hoặc khuyến khích áp dụng tùy theo tính chất văn bản quy phạm pháp luật viện dẫn."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế hoặc bổ sung cho các tiêu chuẩn cũ đã lạc hậu. Các dự án đang triển khai cần đối chiếu mốc thời gian ký hợp đồng và chỉ dẫn kỹ thuật để áp dụng phiên bản tiêu chuẩn cho phù hợp."
+          "body": "Các TCVN công bố trong quyết định này thay thế hoặc bổ sung cho các phiên bản tiêu chuẩn cũ đã lạc hậu, đảm bảo tính đồng bộ và cập nhật công nghệ mới cho ngành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Quyết định có hiệu lực kể từ ngày ký. Các dự án đầu tư xây dựng đang trong giai đoạn lập thiết kế bản vẽ thi công cần cập nhật kịp thời các TCVN này."
+          "body": "Quyết định có hiệu lực kể từ ngày ký. Các dự án đang triển khai áp dụng tiêu chuẩn theo hợp đồng đã ký kết tiếp tục thực hiện theo các điều khoản chuyển tiếp hoặc thỏa thuận giữa chủ đầu tư và nhà thầu."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các quyết định công bố TCVN trước đây, Quyết định 2682/QĐ-BKHCN cập nhật các tiêu chuẩn mới phù hợp với quy chuẩn kỹ thuật quốc gia (QCVN) hiện hành, siết chặt các yêu cầu về an toàn và bảo vệ môi trường."
+          "body": "Cập nhật các chỉ tiêu kỹ thuật tiên tiến hơn so với các TCVN tiền nhiệm, giúp nâng cao chất lượng, độ bền vững và an toàn cho các công trình xây dựng khi PMU áp dụng."
         }
       ]
     },
@@ -117,13 +118,13 @@
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định chi tiết về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất, định giá đất, và các thủ tục hành chính liên quan đến đất đai, đóng vai trò then chốt trong công tác giải phóng mặt bằng cho các dự án đầu tư công.",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định chi tiết về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất; điều tra, đánh giá đất đai; bảo vệ, cải tạo, phục hồi đất; đăng ký đất đai và các thủ tục hành chính liên quan.",
       "diem_moi": [
-        "Quy định chi tiết về phương pháp định giá đất theo nguyên tắc thị trường",
-        "Cụ thể hóa các trường hợp thu hồi đất và chính sách bồi thường, hỗ trợ, tái định cư",
-        "Đơn giản hóa thủ tục hành chính về giao đất, cho thuê đất, chuyển mục đích sử dụng đất"
+        "Quy định chi tiết về phương pháp định giá đất và bảng giá đất",
+        "Quy định cụ thể về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
+        "Đơn giản hóa thủ tục hành chính về đăng ký đất đai và cấp Giấy chứng nhận quyền sử dụng đất"
       ],
-      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay quy trình lập phương án bồi thường, hỗ trợ, tái định cư theo các tiêu chí mới về giá đất và đối tượng được hỗ trợ để đảm bảo tiến độ giải phóng mặt bằng.",
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình thực hiện công tác giải phóng mặt bằng, bồi thường và tái định cư theo các tiêu chí mới về giá đất và phương án hỗ trợ để đảm bảo tiến độ dự án.",
       "van_ban_lien_quan": [
         "Luật Đất đai 2024"
       ],
@@ -133,50 +134,49 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Nghị định có hiệu lực từ ngày 01/08/2024, quy định chi tiết thi hành Luật Đất đai 2024 về bồi thường, hỗ trợ, tái định cư, định giá đất và các thủ tục quản lý đất đai."
+          "body": "Nghị định có hiệu lực thi hành từ ngày 01/8/2024, quy định chi tiết các điều khoản được giao trong Luật Đất đai 2024 về bồi thường, hỗ trợ, tái định cư và quản lý đất đai."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Tập trung vào quy trình thu hồi đất, phương pháp định giá đất cụ thể, và các chính sách hỗ trợ ổn định đời sống, sản xuất cho người có đất bị thu hồi."
+          "body": "Tập trung vào quy trình thu hồi đất, phương pháp định giá đất theo nguyên tắc thị trường và các chính sách hỗ trợ ổn định đời sống, sản xuất cho người có đất bị thu hồi."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định cũ tại Nghị định 43/2014/NĐ-CP, Nghị định 44/2014/NĐ-CP và các văn bản sửa đổi liên quan để phù hợp với Luật Đất đai 2024."
+          "body": "Thay thế các Nghị định cũ hướng dẫn Luật Đất đai 2013 như Nghị định 47/2014/NĐ-CP, Nghị định 43/2014/NĐ-CP (một phần) để phù hợp với Luật Đất đai 2024."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Áp dụng từ 01/08/2024. Các dự án đã phê duyệt phương án bồi thường trước ngày này tiếp tục thực hiện theo quy định cũ hoặc theo điều khoản chuyển tiếp của Luật Đất đai."
+          "body": "Áp dụng từ 01/8/2024. Các dự án đang thực hiện dở dang được xử lý theo quy định chuyển tiếp tại Luật Đất đai 2024 và các điều khoản cụ thể tại Nghị định này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Thay đổi căn bản về phương pháp định giá đất (bỏ khung giá đất), quy định chặt chẽ hơn về điều kiện tái định cư và phân cấp thẩm quyền thu hồi đất cho địa phương."
+          "body": "Thay đổi căn bản về phương pháp định giá đất (bỏ khung giá đất, chuyển sang bảng giá đất cập nhật hàng năm) và quy trình bồi thường theo hướng bảo đảm quyền lợi sát với giá thị trường."
         }
       ]
     },
     {
       "id": "nghi_dinh_115_2024_nd_cp",
       "so_hieu": "115/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn người đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-09-16",
       "ngay_hieu_luc": "2024-09-16",
       "co_quan": "Chính phủ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết thi hành Luật Đấu thầu số 22/2023/QH15 về lựa chọn người đầu tư thực hiện dự án đầu tư có sử dụng đất, bao gồm các nội dung về điều kiện, trình tự, thủ tục lựa chọn nhà đầu tư.",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định chi tiết về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất, thay thế các quy định trước đây về đấu thầu lựa chọn nhà đầu tư trong Luật Đấu thầu 2013 và các văn bản hướng dẫn cũ.",
       "diem_moi": [
-        "Quy định chi tiết việc xác định danh mục dự án đầu tư có sử dụng đất cần lựa chọn nhà đầu tư",
-        "Hướng dẫn cụ thể về phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu, hồ sơ đề xuất",
-        "Quy trình, thủ tục đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu và chào hàng cạnh tranh đối với dự án có sử dụng đất"
+        "Quy định chi tiết về trình tự, thủ tục lựa chọn nhà đầu tư dự án có sử dụng đất",
+        "Quy định về bảo đảm cạnh tranh trong đấu thầu lựa chọn nhà đầu tư",
+        "Quy định về ưu đãi trong lựa chọn nhà đầu tư"
       ],
-      "anh_huong_pmu": "Ban QLDA khi triển khai các dự án đầu tư có sử dụng đất phải áp dụng nghiêm ngặt các quy định về lập, thẩm định, phê duyệt hồ sơ mời thầu và tổ chức lựa chọn nhà đầu tư theo đúng trình tự của Nghị định này.",
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình lựa chọn nhà đầu tư đối với các dự án có sử dụng đất, đảm bảo tuân thủ các mốc thời gian và hồ sơ mời thầu theo quy định mới.",
       "van_ban_lien_quan": [
-        "Luật Đấu thầu số 22/2023/QH15",
-        "Nghị định số 24/2024/NĐ-CP"
+        "Luật Đấu thầu 2023"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -184,27 +184,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Nghị định số 115/2024/NĐ-CP hiện đang CÒN HIỆU LỰC kể từ ngày ban hành (16/09/2024). Nghị định quy định chi tiết thi hành Luật Đấu thầu về lựa chọn người đầu tư thực hiện dự án đầu tư kinh doanh có sử dụng đất; việc quản lý nhà nước về lựa chọn người đầu tư."
+          "body": "Nghị định có hiệu lực từ ngày 16/09/2024, áp dụng cho việc lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất theo quy định của Luật Đấu thầu 2023."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Nội dung cốt lõi bao gồm: (1) Công bố dự án đầu tư có sử dụng đất; (2) Phương thức và quy trình lựa chọn nhà đầu tư trong nước và quốc tế; (3) Xác định yêu cầu về năng lực, kinh nghiệm, kỹ thuật và tài chính của nhà đầu tư; (4) Giải quyết kiến nghị trong hoạt động đấu thầu lựa chọn nhà đầu tư."
+          "body": "Quy định về công bố dự án, chuẩn bị lựa chọn nhà đầu tư, tổ chức lựa chọn nhà đầu tư, ký kết và thực hiện hợp đồng dự án đầu tư có sử dụng đất."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Nghị định này thay thế các quy định trước đây liên quan đến lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất tại các nghị định hướng dẫn Luật Đấu thầu cũ, đồng thời đồng bộ hóa với Luật Đấu thầu 2023 và Luật Đất đai mới."
+          "body": "Thay thế các quy định về lựa chọn nhà đầu tư tại các Nghị định cũ hướng dẫn Luật Đấu thầu 2013 liên quan đến dự án có sử dụng đất."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Nghị định có hiệu lực thi hành kể từ ngày ký. Các dự án đang trong quá trình lựa chọn nhà đầu tư trước ngày Nghị định này có hiệu lực tiếp tục thực hiện theo quy định tại thời điểm phê duyệt nhưng phải đảm bảo tính thống nhất nếu có điều khoản chuyển tiếp cho phép áp dụng."
+          "body": "Các dự án đã phê duyệt kết quả lựa chọn nhà đầu tư trước ngày Nghị định này có hiệu lực thì tiếp tục thực hiện theo quy định tại thời điểm phê duyệt."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các quy định cũ trước Luật Đấu thầu 2023, Nghị định 115/2024/NĐ-CP làm rõ hơn các tiêu chí đánh giá năng lực nhà đầu tư, đẩy mạnh ứng dụng Hệ thống mạng đấu thầu quốc gia trong việc phát hành hồ sơ mời thầu và nộp hồ sơ dự thầu đối với dự án có sử dụng đất, tăng cường tính công khai, minh bạch."
+          "body": "Đồng bộ hóa hoàn toàn với Luật Đấu thầu 2023, tách biệt rõ ràng quy trình lựa chọn nhà đầu tư dự án có sử dụng đất so với các quy định đấu thầu mua sắm hàng hóa, dịch vụ thông thường."
         }
       ]
     },
@@ -218,16 +218,17 @@
       "ngay_hieu_luc": "2024-06-27",
       "co_quan": "Chính phủ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết thi hành Luật Đất đai năm 2024 về giá đất, bao gồm phương pháp định giá đất; xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất; định giá đất cụ thể; tư vấn xác định giá đất; Hội đồng thẩm định giá đất và xác định giá khởi điểm để đấu giá quyền sử dụng đất.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định quy định chi tiết thi hành Luật Đất đai số 31/2024/QH15 về giá đất, bao gồm phương pháp định giá đất; xây dựng bảng giá đất, định giá đất cụ thể; tư vấn xác định giá đất; hội đồng thẩm định giá đất và xác định giá đất đối với một số trường hợp cụ thể.",
       "diem_moi": [
-        "Quy định chi tiết 4 phương pháp định giá đất: phương pháp so sánh, phương pháp thu nhập, phương pháp thặng dư và phương pháp hệ số điều chỉnh giá đất.",
-        "Bỏ khung giá đất, UBND cấp tỉnh xây dựng và ban hành bảng giá đất hằng năm để áp dụng từ ngày 01 tháng 1 năm các năm tiếp theo.",
-        "Quy định rõ ràng về Hội đồng thẩm định giá đất cụ thể và Hội đồng thẩm định bảng giá đất nhằm tăng cường trách nhiệm của các cơ quan quản lý nhà nước."
+        "Quy định chi tiết 4 phương pháp định giá đất: so sánh, thu nhập, thặng dư và hệ số điều chỉnh giá đất.",
+        "Quy định cụ thể việc xây dựng Bảng giá đất áp dụng từ ngày 01/01/2026.",
+        "Làm rõ thẩm quyền, trình tự, thủ tục xác định giá đất cụ thể phục vụ công tác bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất."
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý cập nhật các quy định mới về phương pháp định giá đất và bảng giá đất khi triển khai công tác bồi thường, hỗ trợ, tái định cư và xác định chi phí giải phóng mặt bằng cho các dự án đầu tư công.",
+      "anh_huong_pmu": "PMU cần cập nhật ngay các quy định về phương pháp định giá đất và quy trình xác định giá đất cụ thể để lập dự toán chi phí bồi thường, hỗ trợ, tái định cư và xác định chi phí giải phóng mặt bằng cho các dự án đầu tư công.",
       "van_ban_lien_quan": [
-        "Luật Đất đai năm 2024",
-        "Nghị định số 12/2024/NĐ-CP"
+        "Luật Đất đai số 31/2024/QH15",
+        "Nghị định số 88/2024/NĐ-CP",
+        "Nghị định số 151/2017/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -235,27 +236,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Nghị định số 71/2024/NĐ-CP hiện đang CÒN HIỆU LỰC thi hành (ban hành ngày 27/06/2024 và có hiệu lực thi hành kể từ ngày ký). Nghị định quy định chi tiết về phương pháp định giá đất; xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất; định giá đất cụ thể; tư vấn xác định giá đất; hoạt động của Hội đồng thẩm định giá đất."
+          "body": "Nghị định này còn hiệu lực thi hành, quy định chi tiết thi hành Luật Đất đai về giá đất bao gồm phương pháp định giá đất; xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất; định giá đất cụ thể; tư vấn xác định giá đất; Hội đồng thẩm định giá đất."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Nội dung chính tập trung vào việc hướng dẫn thi hành Luật Đất đai 2024 về giá đất. Cụ thể hóa các trường hợp áp dụng 4 phương pháp định giá đất (so sánh, thu nhập, thặng dư, hệ số điều chỉnh giá đất); trình tự, thủ tục xây dựng và ban hành bảng giá đất hằng năm tại địa phương; phương pháp xác định giá đất cụ thể để tính tiền sử dụng đất, tiền thuê đất đối với các dự án đầu tư."
+          "body": "Quy định cụ thể về phương pháp so sánh, phương pháp thu nhập, phương pháp thặng dư và phương pháp hệ số điều chỉnh giá đất; trình tự, thủ tục xác định giá đất cụ thể để tính tiền sử dụng đất, tiền thuê đất khi Nhà nước giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Nghị định này thay thế các quy định trước đây về giá đất tại Nghị định số 44/2014/NĐ-CP, Nghị định số 01/2017/NĐ-CP và Nghị định số 12/2024/NĐ-CP (trong phần quy định về giá đất trước đó) để đảm bảo đồng bộ với Luật Đất đai 2024."
+          "body": "Thay thế các nghị định trước đây về giá đất (như Nghị định số 44/2014/NĐ-CP và Nghị định số 01/2017/NĐ-CP, Nghị định số 12/2024/NĐ-CP sửa đổi bổ sung), đồng bộ hóa với Luật Đất đai 2024."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Nghị định có hiệu lực thi hành từ ngày 27 tháng 6 năm 2024. Các trường hợp đã được cơ quan nhà nước có thẩm quyền quyết định giá đất trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định tại thời điểm quyết định, không hồi tố trừ các trường hợp pháp luật đất đai năm 2024 có quy định khác."
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày ký ban hành (27/06/2024). Các trường hợp đã được cơ quan nhà nước có thẩm quyền quyết định giá đất trước thời điểm Nghị định này có hiệu lực thì tiếp tục thực hiện theo quy định pháp luật tại thời điểm đó."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Nghị định 44/2014/NĐ-CP và các văn bản sửa đổi, Nghị định 71/2024/NĐ-CP loại bỏ hoàn toàn khung giá đất của Chính phủ, giao toàn quyền quyết định bảng giá đất hằng năm cho UBND cấp tỉnh. Đồng thời, làm rõ các điều kiện áp dụng phương pháp thặng dư và phương pháp thu nhập, giúp tháo gỡ điểm nghẽn trong việc xác định giá đất cụ thể cho các dự án đầu tư xây dựng hạ tầng."
+          "body": "So với các quy định cũ (Nghị định 44/2014 và Nghị định 12/2024), Nghị định 71/2024/NĐ-CP quy định rõ ràng hơn các điều kiện áp dụng phương pháp thặng dư, phương pháp thu nhập; đồng thời phân cấp triệt để hơn cho cấp tỉnh trong việc quyết định bảng giá đất và định giá đất cụ thể."
         }
       ]
     },
@@ -265,17 +266,17 @@
       "ten": "Văn bản hợp nhất Luật Đấu thầu",
       "loai": "VBHN",
       "categoryId": "luat",
-      "ngay_ban_hanh": "2020-12-25",
-      "ngay_hieu_luc": "2020-12-25",
+      "ngay_ban_hanh": "2020-07-15",
+      "ngay_hieu_luc": "2020-07-15",
       "co_quan": "Văn phòng Quốc hội",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư theo phương thức đối tác công tư và doanh nghiệp. TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC, bị thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.",
+      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 35/2018/QH14, Luật số 40/2019/QH14. TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC toàn bộ từ ngày 01/01/2024, bị thay thế bởi Luật Đấu thầu số 22/2023/QH15.",
       "diem_moi": [
-        "Hợp nhất Luật Đấu thầu số 43/2013/QH13 với Luật Đầu tư công số 39/2019/QH14, Luật Đầu tư theo phương thức đối tác công tư số 64/2020/QH14 và Luật Đầu tư số 61/2020/QH14.",
-        "Quy định về lập kế hoạch lựa chọn nhà thầu, các hình thức lựa chọn nhà thầu (đấu thầu rộng rãi, hạn chế, chỉ định thầu, chào hàng cạnh tranh, mua sắm trực tiếp, tự thực hiện, lựa chọn nhà thầu trong trường hợp đặc biệt).",
-        "Quy định chi tiết về quy trình đấu thầu, hợp đồng thầu và quản lý nhà nước về đấu thầu."
+        "Hợp nhất các quy định về kế hoạch lựa chọn nhà thầu, phương thức đấu thầu.",
+        "Quy định về quy trình đấu thầu rộng rãi, hạn chế, chỉ định thầu, chào hàng cạnh tranh, mua sắm trực tiếp.",
+        "Quy định chi tiết về hợp đồng trong đấu thầu và giải quyết kiến nghị."
       ],
-      "anh_huong_pmu": "Văn bản này đã hết hiệu lực. Các Ban Quản lý dự án (PMU) tuyệt đối không áp dụng các quy định của VBHN số 74/VBHN-VPQH cho các gói thầu mới từ ngày 01/01/2024. Cần chuyển ngay sang áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành hiện hành (Nghị định số 24/2024/NĐ-CP).",
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực. PMU tuyệt đối không áp dụng các quy định của VBHN số 74/VBHN-VPQH cho các gói thầu mới lập, thẩm định và phê duyệt từ ngày 01/01/2024. Cần chuyển đổi sang áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành hiện hành (Nghị định số 24/2024/NĐ-CP).",
       "van_ban_lien_quan": [
         "Luật Đấu thầu số 22/2023/QH15",
         "Nghị định số 24/2024/NĐ-CP"
@@ -286,27 +287,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản hợp nhất 74/VBHN-VPQH hợp nhất các quy định về đấu thầu áp dụng cho việc lựa chọn nhà thầu cung cấp dịch vụ tư vấn, dịch vụ phi tư vấn, hàng hóa, xây lắp đối với các gói thầu thuộc phạm vi điều chỉnh quy định tại Điều 1 của Luật Đấu thầu số 43/2013/QH13. Tình trạng hiện tại: Đã hết hiệu lực toàn bộ kể từ ngày 01/01/2024 theo quy định tại Luật Đấu thầu số 22/2023/QH15."
+          "body": "Văn bản hợp nhất 74/VBHN-VPQH hợp nhất Luật Đấu thầu số 43/2013/QH13 cùng các luật sửa đổi liên quan đến đầu tư, quy hoạch. Tình trạng hiện tại: Đã hết hiệu lực kể từ ngày 01/01/2024 theo quy định tại Luật Đấu thầu mới số 22/2023/QH15."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Bao gồm các chương về: Những quy định chung; Kế hoạch lựa chọn nhà thầu; Quy trình lựa chọn nhà thầu đối với đấu thầu rộng rãi, hạn chế, chào hàng cạnh tranh, chỉ định thầu; Mua sắm thường xuyên; Hợp đồng; Giải quyết kiến nghị trong đấu thầu và vi phạm pháp luật về đấu thầu."
+          "body": "Quy định về hoạt động đấu thầu bao gồm: lập kế hoạch lựa chọn nhà thầu, quy trình đấu thầu, đánh giá hồ sơ dự thầu, thương thảo và ký kết hợp đồng đối với các dự án sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Văn bản này đã bị thay thế hoàn toàn bởi Luật Đấu thầu số 22/2023/QH15. Luật mới có nhiều điểm thay đổi căn bản về quy trình lựa chọn nhà thầu qua mạng, các hành vi bị cấm, ưu đãi trong đấu thầu quốc tế và nội địa, cũng như việc phân cấp thẩm quyền quyết định."
+          "body": "Được thay thế hoàn toàn bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024. Luật mới có nhiều điểm thay đổi căn bản về hình thức lựa chọn nhà thầu trong trường hợp đặc biệt, ưu đãi trong đấu thầu, và quy trình đấu thầu qua mạng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "VBHN 74/VBHN-VPQH có hiệu lực từ thời điểm ban hành (25/12/2020) và chấm dứt hiệu lực từ ngày 01/01/2024. Việc áp dụng điều khoản chuyển tiếp đối với các dự án, gói thầu đang thực hiện dở dang được thực hiện theo quy định tại Điều 96 của Luật Đấu thầu số 22/2023/QH15 và Nghị định số 24/2024/NĐ-CP."
+          "body": "Việc xử lý chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch lựa chọn nhà thầu nhưng chưa phát hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu trước ngày 01/01/2024 được thực hiện theo quy định chuyển tiếp tại Luật Đấu thầu số 22/2023/QH15 và Nghị định số 24/2024/NĐ-CP."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Luật Đấu thầu mới (22/2023/QH15), VBHN 74/VBHN-VPQH thiếu các quy định cập nhật về: (1) Mua sắm tập trung, mua sắm thuốc, vật tư y tế; (2) Đấu thầu qua mạng toàn diện theo lộ trình số hóa mới; (3) Chi tiết hóa các hình thức lựa chọn nhà thầu trong trường hợp đặc biệt, đàm phán giá; (4) Chế tài xử lý vi phạm và quản lý nhà nước về đấu thầu trong kỷ nguyên số."
+          "body": "So với Luật 43/2013 (được hợp nhất tại 74/VBHN-VPQH), Luật Đấu thầu 2022 (22/2023/QH15) bổ sung thêm các quy định về mua sắm tập trung, đàm phán giá đối với thuốc, thiết bị y tế; làm rõ khái niệm về nhà thầu trong nước và quốc tế; đẩy mạnh đấu thầu qua mạng toàn diện và siết chặt các hành vi bị cấm trong đấu thầu."
         }
       ]
     }
