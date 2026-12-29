@@ -1,9 +1,12 @@
 {
   "date": "2026-12-29",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới ban hành trong khoảng thời gian tra cứu từ 22/12/2026 đến 29/12/2026.",
-    "luu_y_pmu": "Tiếp tục áp dụng các văn bản quy phạm pháp luật và hệ thống tiêu chuẩn, quy chuẩn hiện hành; Chủ động cập nhật cơ sở dữ liệu pháp luật khi có thông báo chính thức mới từ các cơ quan quản lý nhà nước."
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố trong khoảng thời gian từ ngày 22/12/2026 đến ngày 29/12/2026 trên các hệ thống cơ sở dữ liệu pháp luật.",
+    "luu_y_pmu": [
+      "- Tiếp tục áp dụng các văn bản QPPL, QCVN, TCVN hiện hành theo các kỳ rà soát trước đó.",
+      "- Thường xuyên theo dõi cập nhật thông tin từ các cổng thông tin chính thức của Chính phủ và Bộ Xây dựng."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
