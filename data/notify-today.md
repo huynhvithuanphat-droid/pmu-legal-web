@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-29 09:22 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-29 11:43 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1488** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1497** | Tạo mới: **0** | Nâng cấp toàn văn: **1485** (11786 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1490** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1499** | Tạo mới: **1** | Nâng cấp toàn văn: **1486** (11944 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).
-> **Lưu ý PMU:** - Đối soát đợt 10:38 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đất đai 31/2024/QH15 (261 mục) tại dòng 31 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng đợt 11:00 ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Luật Nhà ở 65/2014/QH13 đã hết hiệu lực từ 01/08/2024 (thay bằng Luật 27/2023/QH15); NĐ 100/2015/NĐ-CP đã hết hiệu lực và bản NĐ 100/2024 gốc cần thay bằng VBHN 24/VBHN-BXD (đã cập nhật NĐ 261/2025 & NĐ 54/2026).
+> **Nguyên tắc áp dụng:** Đợt 10:43 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản hợp nhất 2026 còn thiếu trên web: (1) VBHN 59/VBHN-BXD ngày 07/07/2026 của Thông tư 16/2025/TT-BXD (46 Điều + SO-SANH, hướng dẫn Luật Quy hoạch đô thị & nông thôn, Nhóm 4) và (2) VBHN 75/VBHN-VPQH của Luật Đường sắt mới 95/2025/QH15 (59 Điều + SO-SANH, tích hợp Luật 112/2025 & 135/2025).
+> **Lưu ý PMU:** - Đối soát đợt 09:41 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đầu tư mới 143/2025/QH15 (56 mục) và VBHN NĐ 102/2024/NĐ-CP (117 mục) tại dòng 33 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 04/2022/TT-BXD đã hết hiệu lực (thay bằng TT 16/2025/TT-BXD — VBHN 59/VBHN-BXD); Luật Đường sắt 06/2017/QH14 đã hết hiệu lực từ 01/01/2026 (thay bằng Luật 95/2025/QH15).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

@@ -59,12 +59,12 @@
             },
             {
               "id": "143_2025_qh15",
-              "docCode": "Luật số 143/2025/QH15",
-              "title": "Luật Đầu tư năm 2025",
+              "docCode": "143/2025/QH15",
+              "title": "Luật Đầu tư mới (VBHN 223/2026/VBHN-LQ-VPQH ngày 23/12/2026 tích hợp Luật 24/2026/QH16 & Luật 34/2026/QH16 — thay thế Luật Đầu tư 61/2020/QH14)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 0
+              "articleCount": 56
             },
             {
               "id": "147_2025_qh15",
@@ -771,11 +771,11 @@
             {
               "id": "95_2025_qh15",
               "docCode": "95/2025/QH15",
-              "title": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+              "title": "Luật Đường sắt mới (VBHN 75/VBHN-VPQH tháng 03/2026 tích hợp Luật Quy hoạch 112/2025 & Luật Xây dựng 135/2025 — thay thế Luật 06/2017/QH14)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 60
             },
             {
               "id": "qcvn_04_2012_bct",
@@ -2470,7 +2470,7 @@
             {
               "id": "102_2024_nd_cp",
               "docCode": "102/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 hợp nhất NĐ 175/2024, 151/2025, 226/2025, 49/2026 và 70/2026)",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025/NĐ-CP chính quyền 02 cấp)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -4613,6 +4613,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 97
+            },
+            {
+              "id": "16_2025_tt_bxd",
+              "docCode": "16/2025/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (VBHN 59/VBHN-BXD ngày 07/07/2026 hợp nhất TT 43/2025/TT-BXD)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 47
             }
           ]
         },

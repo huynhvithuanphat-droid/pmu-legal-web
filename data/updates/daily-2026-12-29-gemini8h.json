@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:00 ngày 28/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản lớn về Nhà ở & NOXH: (1) Luật Nhà ở 27/2023/QH15 (198 Điều + SO-SANH = 199 mục, bản Công báo chính thống) và (2) VBHN 24/VBHN-BXD tháng 05/2026 của NĐ 100/2024/NĐ-CP (78 Điều + SO-SANH, tích hợp NĐ 261/2025 & NĐ 54/2026).",
-    "luu_y_pmu": "- Đối soát đợt 10:38 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đất đai 31/2024/QH15 (261 mục) tại dòng 31 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt cùng đợt 11:00 ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực/sửa đổi (Lớp 4): Luật Nhà ở 65/2014/QH13 đã hết hiệu lực từ 01/08/2024 (thay bằng Luật 27/2023/QH15); NĐ 100/2015/NĐ-CP đã hết hiệu lực và bản NĐ 100/2024 gốc cần thay bằng VBHN 24/VBHN-BXD (đã cập nhật NĐ 261/2025 & NĐ 54/2026)."
+    "nguyen_tac_ap_dung": "Đợt 10:43 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản hợp nhất 2026 còn thiếu trên web: (1) VBHN 59/VBHN-BXD ngày 07/07/2026 của Thông tư 16/2025/TT-BXD (46 Điều + SO-SANH, hướng dẫn Luật Quy hoạch đô thị & nông thôn, Nhóm 4) và (2) VBHN 75/VBHN-VPQH của Luật Đường sắt mới 95/2025/QH15 (59 Điều + SO-SANH, tích hợp Luật 112/2025 & 135/2025).",
+    "luu_y_pmu": "- Đối soát đợt 09:41 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đầu tư mới 143/2025/QH15 (56 mục) và VBHN NĐ 102/2024/NĐ-CP (117 mục) tại dòng 33 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 04/2022/TT-BXD đã hết hiệu lực (thay bằng TT 16/2025/TT-BXD — VBHN 59/VBHN-BXD); Luật Đường sắt 06/2017/QH14 đã hết hiệu lực từ 01/01/2026 (thay bằng Luật 95/2025/QH15)."
   },
   "items": [
     {
@@ -2423,6 +2423,40 @@
       "hasFullText": true
     },
     {
+      "id": "143_2025_qh15",
+      "so_hieu": "143/2025/QH15",
+      "ten": "Luật Đầu tư mới (VBHN 223/2026/VBHN-LQ-VPQH ngày 23/12/2026 tích hợp Luật 24/2026/QH16 & Luật 34/2026/QH16 — thay thế Luật Đầu tư 61/2020/QH14)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-12-11",
+      "ngay_hieu_luc": "2026-03-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN 28/12/2026)",
+      "linh_vuc": "dau-tu-cong",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 55 Điều của Luật Đầu tư mới 143/2025/QH15 (hiệu lực 01/03/2026, thay thế Luật 61/2020/QH14) theo VBHN 223/2026/VBHN-LQ-VPQH ký ngày 28/12/2026 (tích hợp Luật 24/2026/QH16 và Luật 34/2026/QH16), quy định toàn diện về ngành nghề đầu tư kinh doanh có điều kiện, ưu đãi/hỗ trợ đầu tư đặc biệt, chấp thuận chủ trương đầu tư, triển khai/điều chỉnh/chấm dứt dự án đầu tư và thủ tục đầu tư luồng xanh.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Luật Đầu tư 61/2020/QH14 từ 01/03/2026 với bố cục tinh gọn 52 Điều.",
+        "Hợp nhất đầy đủ 02 Luật sửa đổi mới nhất của Quốc hội khóa XVI: Luật 24/2026/QH16 và Luật 34/2026/QH16 (VBHN ký ngày 28/12/2026).",
+        "Mở rộng cơ chế ưu đãi đầu tư đặc biệt, khấu hao nhanh cho hạ tầng khu công nghiệp sinh thái, chuyển đổi xanh và thủ tục đầu tư đặc biệt."
+      ],
+      "anh_huong_pmu": "Luật gốc mới nhất áp dụng từ 01/03/2026 cho Ban QLDA và Chủ đầu tư dự án vốn ngoài ngân sách/hỗn hợp/PPP khi xin chấp thuận chủ trương đầu tư, điều chỉnh tiến độ dự án, ký quỹ bảo đảm thực hiện dự án và áp dụng ưu đãi đầu tư đặc biệt.",
+      "van_ban_lien_quan": [
+        "61/2020/QH14",
+        "24/2026/QH16",
+        "34/2026/QH16",
+        "135/2025/QH15",
+        "31/2024/QH15",
+        "64/2020/QH14"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/223-vbhn-vpqh.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/223-vbhn-vpqh.signed.pdf",
+      "ngay_cap_nhat": "2026-12-29",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1iL3Ca7phGb",
+      "articleCount": 56,
+      "hasFullText": true
+    },
+    {
       "id": "42_2025_tt_bxd",
       "so_hieu": "42/2025/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
@@ -2723,6 +2757,72 @@
       "ngay_cap_nhat": "2026-12-29",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1X9CaoL7SN4",
       "articleCount": 30,
+      "hasFullText": true
+    },
+    {
+      "id": "16_2025_tt_bxd",
+      "so_hieu": "16/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (VBHN 59/VBHN-BXD ngày 07/07/2026 hợp nhất TT 43/2025/TT-BXD)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-06-30",
+      "ngay_hieu_luc": "2026-07-07",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN 59/VBHN-BXD)",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 46 Điều của Thông tư 16/2025/TT-BXD theo VBHN 59/VBHN-BXD ngày 07/07/2026 (hợp nhất TT 43/2025/TT-BXD), quy định chi tiết thành phần hồ sơ nhiệm vụ và đồ án quy hoạch đô thị và nông thôn, hồ sơ điện tử quy hoạch, quy hoạch không gian ngầm/hạ tầng kỹ thuật và quy hoạch chi tiết rút gọn.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ Thông tư 16/2025/TT-BXD và Thông tư sửa đổi 43/2025/TT-BXD (VBHN 59/VBHN-BXD ngày 07/07/2026).",
+        "Quy định chi tiết hồ sơ giấy và hồ sơ điện tử cho quy hoạch chung, phân khu, chi tiết và quy hoạch tổng mặt bằng.",
+        "Chuẩn hóa nội dung quy hoạch không gian ngầm, giao thông đô thị, đường sắt đô thị, cấp thoát nước và hào/tuy-nen kỹ thuật."
+      ],
+      "anh_huong_pmu": "Thông tư kỹ thuật trực tiếp cho Ban QLDA và tư vấn khi lập, nghiệm thu, trình thẩm định/phê duyệt hồ sơ nhiệm vụ và đồ án quy hoạch chi tiết 1/500, quy hoạch tổng mặt bằng và quy hoạch hạ tầng kỹ thuật (đồng bộ với Luật 47/2024 & NĐ 178/2025).",
+      "van_ban_lien_quan": [
+        "47/2024/QH15",
+        "178/2025/NĐ-CP",
+        "43/2025/TT-BXD",
+        "04/2022/TT-BXD",
+        "135/2025/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/59-vbhn-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/59-vbhn-bxd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-29",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1NOGldTE-E5",
+      "articleCount": 47,
+      "hasFullText": true
+    },
+    {
+      "id": "95_2025_qh15",
+      "so_hieu": "95/2025/QH15",
+      "ten": "Luật Đường sắt mới (VBHN 75/VBHN-VPQH tháng 03/2026 tích hợp Luật Quy hoạch 112/2025 & Luật Xây dựng 135/2025 — thay thế Luật 06/2017/QH14)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-06-27",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "giao-thong",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 59 Điều của Luật Đường sắt mới 95/2025/QH15 (hiệu lực 01/01/2026, thay thế Luật 06/2017/QH14) theo VBHN 75/VBHN-VPQH tháng 03/2026 (đã tích hợp Luật Quy hoạch 112/2025/QH15 và Luật Xây dựng 135/2025/QH15), quy định toàn diện về đầu tư phát triển kết cấu hạ tầng đường sắt quốc gia, đường sắt tốc độ cao, đường sắt đô thị (Metro/TOD), hành lang an toàn và quản lý vận hành.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Luật Đường sắt 06/2017/QH14 từ ngày 01/01/2026.",
+        "Tích hợp đầy đủ sửa đổi từ Luật Quy hoạch 112/2025/QH15 và Luật Xây dựng 135/2025/QH15 trong VBHN 75/VBHN-VPQH.",
+        "Bổ sung cơ chế phát triển đường sắt đô thị (Metro), mô hình TOD và phân cấp đầu tư đường sắt địa phương cho UBND cấp tỉnh."
+      ],
+      "anh_huong_pmu": "Luật chuyên ngành thiết yếu cho Ban QLDA hạ tầng giao thông, đường sắt đô thị (Metro) và công trình giao cắt đường sắt - đường bộ khi lập dự án, giải phóng mặt bằng vùng phụ cận nhà ga (TOD) và bảo vệ hành lang an toàn đường sắt.",
+      "van_ban_lien_quan": [
+        "06/2017/QH14",
+        "112/2025/QH15",
+        "135/2025/QH15",
+        "47/2024/QH15",
+        "58/2024/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/75-vbhn-vpqh.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-29",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1NOGldTE-E5",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN 75/VBHN-VPQH)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/75-vbhn-vpqh.pdf",
+      "articleCount": 60,
       "hasFullText": true
     },
     {
@@ -3413,35 +3513,6 @@
         "Luật Xây dựng số 50/2014/QH13",
         "Luật số 62/2020/QH14",
         "Nghị định số 15/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-29",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "95_2025_qh15",
-      "so_hieu": "95/2025/QH15",
-      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
-      "loai": "Luật",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
-      "co_quan": "Quốc hội",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Luật tập trung tháo gỡ các điểm nghẽn về thủ tục đầu tư, rút ngắn thời gian chuẩn bị dự án, đồng bộ hóa quy định giữa Luật Đầu tư và Luật Đấu thầu nhằm đẩy nhanh tiến độ giải ngân vốn đầu tư công.",
-      "diem_moi": [
-        "Đơn giản hóa thủ tục chấp thuận chủ trương đầu tư đối với các dự án hạ tầng kỹ thuật.",
-        "Điều chỉnh quy định về chỉ định thầu và đấu thầu qua mạng trong các tình huống cấp bách.",
-        "Bổ sung cơ chế đặc thù cho các dự án PPP trong lĩnh vực hạ tầng giao thông."
-      ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập hồ sơ mời thầu và phê duyệt dự án đầu tư để đảm bảo tuân thủ các quy định mới về rút ngắn thời gian thẩm định.",
-      "van_ban_lien_quan": [
-        "Luật Quy hoạch 2017",
-        "Luật Đầu tư 2020",
-        "Luật Đấu thầu 2023"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -5180,41 +5251,33 @@
     {
       "id": "102_2024_nd_cp",
       "so_hieu": "102/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 hợp nhất NĐ 175/2024, 151/2025, 226/2025, 49/2026 và 70/2026)",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025/NĐ-CP chính quyền 02 cấp)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-30",
-      "ngay_hieu_luc": "2024-08-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "dat-dai-gpmb",
-      "tom_tat": "Toàn văn nguyên văn 116 Điều (Điều 1–113 cùng Điều 44a, 63a, 72a) của Nghị định 102/2024/NĐ-CP — Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 tích hợp đủ 05 Nghị định sửa đổi 2024–2026 (175/2024, 151/2025, 226/2025, 49/2026, 70/2026); quy định chi tiết thi hành Luật Đất đai 31/2024/QH15 về phân loại đất, quy hoạch sử dụng đất, thu hồi đất, giao đất, cho thuê đất, chuyển mục đích sử dụng đất và tổ chức phát triển quỹ đất.",
+      "ngay_hieu_luc": "2026-04-01",
+      "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 116 Điều của Nghị định 102/2024/NĐ-CP theo VBHN 46/VBHN-BNNMT tháng 04/2026 (tích hợp NĐ 175/2024/NĐ-CP, NĐ 151/2025/NĐ-CP về phân định thẩm quyền chính quyền 02 cấp và Luật Quy hoạch 112/2025/QH15), hướng dẫn chi tiết phân loại đất, quy hoạch/kế hoạch sử dụng đất, thu hồi đất, giao đất/cho thuê đất, đấu giá QSDĐ và xử lý đất đai chuyển tiếp.",
       "diem_moi": [
-        "Hợp nhất đầy đủ 05 Nghị định sửa đổi mới nhất (175/2024/NĐ-CP, 151/2025/NĐ-CP, 226/2025/NĐ-CP, 49/2026/NĐ-CP và 70/2026/NĐ-CP) xác thực ngày 03/04/2026.",
-        "Bổ sung 03 điều mới (Điều 44a, Điều 63a, Điều 72a) và phân định thẩm quyền chính quyền địa phương 02 cấp trong giao đất, cho thuê đất, thu hồi đất.",
-        "Thay thế toàn bộ NĐ 43/2014/NĐ-CP, NĐ 01/2017/NĐ-CP, NĐ 148/2020/NĐ-CP và NĐ 10/2023/NĐ-CP từ 01/08/2024 (Điều 111).",
-        "Quy định chuyển tiếp rõ ràng cho dự án đã được chấp thuận chuyển mục đích đất lúa/đất rừng trước 01/08/2024 (tối đa 03 năm không phải trình lại HĐND — Điều 112)."
+        "Hợp nhất đầy đủ NĐ 151/2025/NĐ-CP (phân định thẩm quyền đất đai theo mô hình chính quyền địa phương 02 cấp) và NĐ 175/2024/NĐ-CP.",
+        "Cập nhật thống nhất thẩm quyền quản lý nhà nước thuộc Bộ Nông nghiệp và Môi trường và UBND cấp tỉnh/cấp xã.",
+        "Quy định chi tiết phân loại đất công trình công cộng (giao thông, thủy lợi, xử lý chất thải) và trình tự giao/thuê đất không đấu giá."
       ],
-      "anh_huong_pmu": "Văn bản xương sống số 1 cho Ban QLDA khi triển khai thủ tục đất đai dự án đầu tư xây dựng: xác định loại đất công trình hạ tầng, trình tự thu hồi đất/GPMB, giao đất, cho thuê đất, chuyển mục đích sử dụng đất lúa/đất rừng, phối hợp Trung tâm phát triển quỹ đất và áp dụng thẩm quyền chính quyền 02 cấp 2025–2026.",
+      "anh_huong_pmu": "Nghị định hướng dẫn trung tâm của Nhóm 3 cho Ban QLDA khi thực hiện thủ tục giao đất, cho thuê đất, chuyển mục đích sử dụng đất, thu hồi đất thực hiện dự án hạ tầng kỹ thuật/đầu tư công theo đúng thẩm quyền chính quyền 02 cấp năm 2026.",
       "van_ban_lien_quan": [
         "31/2024/QH15",
-        "254/2025/QH15",
-        "112/2025/QH15",
-        "175/2024/NĐ-CP",
         "151/2025/NĐ-CP",
-        "226/2025/NĐ-CP",
-        "49/2026/NĐ-CP",
-        "70/2026/NĐ-CP",
-        "46/VBHN-BNNMT",
         "88/2024/NĐ-CP",
         "71/2024/NĐ-CP",
-        "101/2024/NĐ-CP",
-        "103/2024/NĐ-CP"
+        "103/2024/NĐ-CP",
+        "43/2014/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210795&classid=1&typegroupid=4",
-      "muc_do": "thay_the",
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
+      "muc_do": "hop_nhat",
       "ngay_cap_nhat": "2026-12-29",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1yyIouGenFJ",
-      "nguoi_ky": "Nguyễn Thị Phương Hoa (Xác thực VBHN)",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1iL3Ca7phGb",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 46/VBHN-BNNMT)",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
       "articleCount": 117,
       "hasFullText": true
