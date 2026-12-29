@@ -1,12 +1,9 @@
 {
   "date": "2026-12-29",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố trên các cổng thông tin chính thức trong khoảng thời gian từ 2026-12-22 đến 2026-12-29.",
-    "luu_y_pmu": [
-      "- Duy trì hệ thống pháp lý và các tiêu chuẩn hiện hành đang áp dụng cho dự án.",
-      "- Tiếp tục theo dõi cập nhật từ các cổng thông tin pháp luật chính thức trong kỳ tiếp theo."
-    ]
+    "nguyen_tac_ap_dung": "Không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới ban hành trong khoảng thời gian tra cứu từ 22/12/2026 đến 29/12/2026.",
+    "luu_y_pmu": "Tiếp tục áp dụng các văn bản quy phạm pháp luật và hệ thống tiêu chuẩn, quy chuẩn hiện hành; Chủ động cập nhật cơ sở dữ liệu pháp luật khi có thông báo chính thức mới từ các cơ quan quản lý nhà nước."
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-flash-latest"
 }
