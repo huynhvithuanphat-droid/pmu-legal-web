@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-29 11:43 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-29 17:50 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1490** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **1499** | Tạo mới: **1** | Nâng cấp toàn văn: **1486** (11944 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1491** (mới so với khung trước: **1**)
+- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **1** | Nâng cấp toàn văn: **1487** (12009 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 10:43 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản hợp nhất 2026 còn thiếu trên web: (1) VBHN 59/VBHN-BXD ngày 07/07/2026 của Thông tư 16/2025/TT-BXD (46 Điều + SO-SANH, hướng dẫn Luật Quy hoạch đô thị & nông thôn, Nhóm 4) và (2) VBHN 75/VBHN-VPQH của Luật Đường sắt mới 95/2025/QH15 (59 Điều + SO-SANH, tích hợp Luật 112/2025 & 135/2025).
-> **Lưu ý PMU:** - Đối soát đợt 09:41 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đầu tư mới 143/2025/QH15 (56 mục) và VBHN NĐ 102/2024/NĐ-CP (117 mục) tại dòng 33 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 04/2022/TT-BXD đã hết hiệu lực (thay bằng TT 16/2025/TT-BXD — VBHN 59/VBHN-BXD); Luật Đường sắt 06/2017/QH14 đã hết hiệu lực từ 01/01/2026 (thay bằng Luật 95/2025/QH15).
+> **Nguyên tắc áp dụng:** Đợt 11:56 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản trọng yếu Nhóm 3 Đất đai: (1) NĐ 151/2025/NĐ-CP (VBHN 50/VBHN-BNNMT — 23 Điều + SO-SANH, thay dứt điểm bản tóm tắt 5 điều trên web về chính quyền 02 cấp lĩnh vực đất đai) và (2) TT 10/2024/TT-BTNMT (VBHN 32/VBHN-BNNMT — 45 Điều + SO-SANH, hồ sơ địa chính & mẫu Sổ đỏ mới có mã QR).
+> **Lưu ý PMU:** - Đối soát đợt 09:41 & 10:43 sáng nay (GitHub 1.900 văn bản = PMU Web 1.900 văn bản): cả 4/4 văn bản đẩy sáng nay (Luật Đầu tư mới 143/2025 — 56 mục, VBHN NĐ 102/2024 — 117 mục, VBHN TT 16/2025 — 47 mục, Luật Đường sắt mới 95/2025 — 60 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 23/2014/TT-BTNMT và Thông tư 24/2014/TT-BTNMT đã hết hiệu lực hoàn toàn từ 01/08/2024 (thay thế bằng TT 10/2024/TT-BTNMT — VBHN 32/VBHN-BNNMT).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

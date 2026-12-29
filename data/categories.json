@@ -2875,11 +2875,11 @@
             {
               "id": "151_2025_nd_cp",
               "docCode": "151/2025/NĐ-CP",
-              "title": "Nghị định số 151/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+              "title": "Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai (VBHN 50/VBHN-BNNMT — nâng cấp thay bản tóm tắt 5 điều)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 24
             },
             {
               "id": "226_2025_nd_cp",
@@ -4622,6 +4622,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 47
+            },
+            {
+              "id": "10_2024_tt_btnmt",
+              "docCode": "10/2024/TT-BTNMT",
+              "title": "Thông tư quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (VBHN 32/VBHN-BNNMT tháng 08/2025)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 46
             }
           ]
         },

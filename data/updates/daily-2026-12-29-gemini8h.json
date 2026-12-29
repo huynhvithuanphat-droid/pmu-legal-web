@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:43 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản hợp nhất 2026 còn thiếu trên web: (1) VBHN 59/VBHN-BXD ngày 07/07/2026 của Thông tư 16/2025/TT-BXD (46 Điều + SO-SANH, hướng dẫn Luật Quy hoạch đô thị & nông thôn, Nhóm 4) và (2) VBHN 75/VBHN-VPQH của Luật Đường sắt mới 95/2025/QH15 (59 Điều + SO-SANH, tích hợp Luật 112/2025 & 135/2025).",
-    "luu_y_pmu": "- Đối soát đợt 09:41 sáng nay (GitHub 1.899 = PMU Web 1.899): Luật Đầu tư mới 143/2025/QH15 (56 mục) và VBHN NĐ 102/2024/NĐ-CP (117 mục) tại dòng 33 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 04/2022/TT-BXD đã hết hiệu lực (thay bằng TT 16/2025/TT-BXD — VBHN 59/VBHN-BXD); Luật Đường sắt 06/2017/QH14 đã hết hiệu lực từ 01/01/2026 (thay bằng Luật 95/2025/QH15)."
+    "nguyen_tac_ap_dung": "Đợt 11:56 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản trọng yếu Nhóm 3 Đất đai: (1) NĐ 151/2025/NĐ-CP (VBHN 50/VBHN-BNNMT — 23 Điều + SO-SANH, thay dứt điểm bản tóm tắt 5 điều trên web về chính quyền 02 cấp lĩnh vực đất đai) và (2) TT 10/2024/TT-BTNMT (VBHN 32/VBHN-BNNMT — 45 Điều + SO-SANH, hồ sơ địa chính & mẫu Sổ đỏ mới có mã QR).",
+    "luu_y_pmu": "- Đối soát đợt 09:41 & 10:43 sáng nay (GitHub 1.900 văn bản = PMU Web 1.900 văn bản): cả 4/4 văn bản đẩy sáng nay (Luật Đầu tư mới 143/2025 — 56 mục, VBHN NĐ 102/2024 — 117 mục, VBHN TT 16/2025 — 47 mục, Luật Đường sắt mới 95/2025 — 60 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 23/2014/TT-BTNMT và Thông tư 24/2014/TT-BTNMT đã hết hiệu lực hoàn toàn từ 01/08/2024 (thay thế bằng TT 10/2024/TT-BTNMT — VBHN 32/VBHN-BNNMT)."
   },
   "items": [
     {
@@ -3006,6 +3006,39 @@
       "hasFullText": true
     },
     {
+      "id": "151_2025_nd_cp",
+      "so_hieu": "151/2025/NĐ-CP",
+      "ten": "Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai (VBHN 50/VBHN-BNNMT — nâng cấp thay bản tóm tắt 5 điều)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-06-12",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 23 Điều của Nghị định 151/2025/NĐ-CP (hiệu lực 01/07/2025) theo VBHN 50/VBHN-BNNMT tháng 09/2025, quy định chi tiết việc phân định thẩm quyền từ UBND cấp huyện cũ về UBND cấp tỉnh/Chủ tịch UBND cấp xã trong công tác thu hồi đất, phê duyệt phương án bồi thường/GPMB, quyết định giá đất cụ thể, giao đất/cho thuê đất và cấp Giấy chứng nhận.",
+      "diem_moi": [
+        "Xóa bỏ cấp huyện trong toàn bộ thủ tục thu hồi đất, GPMB, giá đất cụ thể và giao/cho thuê đất từ 01/07/2025.",
+        "Trao thẩm quyền cho Chủ tịch UBND cấp xã phê duyệt phương án bồi thường, thu hồi đất và cấp GCN lần đầu theo phân định mới.",
+        "Cho phép tiếp nhận hồ sơ đăng ký đất đai phi địa giới hành chính trong phạm vi cấp tỉnh (Điều 18)."
+      ],
+      "anh_huong_pmu": "Nghị định bắt buộc cho Ban QLDA khi trình thẩm định/phê duyệt phương án bồi thường GPMB, quyết định thu hồi đất, giá đất cụ thể và bàn giao mặt bằng kể từ 01/07/2025 (cặp đôi với NĐ 140/2025/NĐ-CP về xây dựng).",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "102/2024/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "140/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/50-vbhn-bnnmt.pdf",
+      "muc_do": "hop_nhat",
+      "ngay_cap_nhat": "2026-12-29",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1OvHkCZ52Ym",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 50/VBHN-BNNMT)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/50-vbhn-bnnmt.pdf",
+      "articleCount": 24,
+      "hasFullText": true
+    },
+    {
       "id": "35_2025_nd-cp",
       "so_hieu": "35/2025/NĐ-CP",
       "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng",
@@ -4329,35 +4362,6 @@
       "hasFullText": true
     },
     {
-      "id": "151_2025_nd-cp",
-      "so_hieu": "151/2025/NĐ-CP",
-      "ten": "Nghị định số 151/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-01-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang Còn hiệu lực (giả định theo hệ thống cập nhật mới nhất cho năm 2025). Nghị định quy định chi tiết về lập, thẩm định, phê duyệt dự án, thiết kế xây dựng, lựa chọn nhà thầu, quản lý chi phí đầu tư xây dựng và nghiệm thu công trình áp dụng cho các Ban QLDA (PMU).",
-      "diem_moi": [
-        "Đẩy mạnh phân cấp, phân quyền cho cấp quyết định đầu tư và Ban QLDA.",
-        "Đơn giản hóa trình tự, thủ tục thẩm định Báo cáo nghiên cứu khả thi và thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Quy định rõ ràng hơn trách nhiệm của chủ đầu tư, Ban QLDA trong việc quản lý tiến độ, chất lượng và chi phí."
-      ],
-      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về lập hồ sơ trình thẩm định dự án, thiết kế bản vẽ thi công và dự toán; tuân thủ chặt chẽ các mốc thời gian giải quyết thủ tục hành chính theo quy định mới.",
-      "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng",
-        "Nghị định số 15/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-29",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "226_2025_nd-cp",
       "so_hieu": "226/2025/NĐ-CP",
       "ten": "Nghị định số 226/2025/NĐ-CP quy định về quản lý dự án đầu tư xây dựng",
@@ -5246,6 +5250,39 @@
       "ngay_cap_nhat": "2026-12-29",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "10_2024_tt_btnmt",
+      "so_hieu": "10/2024/TT-BTNMT",
+      "ten": "Thông tư quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (VBHN 32/VBHN-BNNMT tháng 08/2025)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-07-31",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Bộ Nông nghiệp và Môi trường (trước là Bộ TN&MT)",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 32/VBHN-BNNMT)",
+      "linh_vuc": "dat-dai",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 45 Điều của Thông tư 10/2024/TT-BTNMT theo VBHN 32/VBHN-BNNMT tháng 08/2025 (thay thế TT 23/2014 & TT 24/2014/TT-BTNMT), quy định toàn diện về lập/cập nhật/chỉnh lý hồ sơ địa chính điện tử, mẫu Giấy chứng nhận 01 tờ 02 trang có mã QR và cách thể hiện thông tin thửa đất, tài sản gắn liền với đất.",
+      "diem_moi": [
+        "Thay thế hoàn toàn TT 23/2014/TT-BTNMT và TT 24/2014/TT-BTNMT từ 01/08/2024.",
+        "Ban hành mẫu Giấy chứng nhận mới gọn 01 tờ 02 trang tích hợp mã QR tra cứu biến động và quy hoạch.",
+        "Cập nhật đồng bộ thẩm quyền cơ quan quản lý đất đai 02 cấp trong VBHN 32/VBHN-BNNMT tháng 08/2025."
+      ],
+      "anh_huong_pmu": "Thông tư nghiệp vụ thiết yếu cho Ban QLDA khi chỉnh lý biến động hồ sơ địa chính sau thu hồi đất/GPMB, thu hồi/cấp đổi Giấy chứng nhận cho các hộ bị thu hồi một phần đất và hoàn thiện hồ sơ pháp lý đất dự án sau khi bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "101/2024/NĐ-CP",
+        "151/2025/NĐ-CP",
+        "23/2014/TT-BTNMT",
+        "24/2014/TT-BTNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/32-vbhn-bnnmt.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/32-vbhn-bnnmt.pdf",
+      "ngay_cap_nhat": "2026-12-29",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1OvHkCZ52Ym",
+      "articleCount": 46,
       "hasFullText": true
     },
     {
