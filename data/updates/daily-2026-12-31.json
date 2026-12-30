@@ -1,13 +1,9 @@
 {
   "date": "2026-12-31",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Hiện tại chưa có văn bản quy phạm pháp luật mới được ban hành hoặc công bố trong giai đoạn tương lai từ 24/12/2026 đến 31/12/2026.",
-    "luu_y_pmu": [
-      "Theo dõi sát các dự thảo Luật và Nghị định dự kiến có hiệu lực trong giai đoạn 2026-2027.",
-      "Rà soát các quy định chuyển tiếp của Luật Đất đai 2024 và Luật Nhà ở 2023 cho giai đoạn vận hành dự án năm 2026.",
-      "Cập nhật các tiêu chuẩn kỹ thuật (TCVN) mới thường được công bố vào dịp cuối năm."
-    ]
+    "nguyen_tac_ap_dung": "Giai đoạn từ ngày 24/12/2026 đến 31/12/2026 thuộc thời gian trong tương lai, chưa có văn bản quy phạm pháp luật hoặc quy chuẩn, tiêu chuẩn kỹ thuật nào được ban hành chính thức.",
+    "luu_y_pmu": "Tiếp tục áp dụng các văn bản quy phạm pháp luật và tiêu chuẩn, quy chuẩn xây dựng hiện hành đang có hiệu lực; duy trì theo dõi và cập nhật văn bản mới theo thời gian thực tại các cổng thông tin pháp luật chính thức."
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-latest"
 }
