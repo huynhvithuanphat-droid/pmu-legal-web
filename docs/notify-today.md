@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-30 07:32 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-30 14:52 VN
 
 - Tổng văn bản trong đợt gộp Gemini: **1491** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **0** | Nâng cấp toàn văn: **1488** (12009 Điều/Mục)
+- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **0** | Nâng cấp toàn văn: **1488** (12222 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:56 ngày 29/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản trọng yếu Nhóm 3 Đất đai: (1) NĐ 151/2025/NĐ-CP (VBHN 50/VBHN-BNNMT — 23 Điều + SO-SANH, thay dứt điểm bản tóm tắt 5 điều trên web về chính quyền 02 cấp lĩnh vực đất đai) và (2) TT 10/2024/TT-BTNMT (VBHN 32/VBHN-BNNMT — 45 Điều + SO-SANH, hồ sơ địa chính & mẫu Sổ đỏ mới có mã QR).
-> **Lưu ý PMU:** - Đối soát đợt 09:41 & 10:43 sáng nay (GitHub 1.900 văn bản = PMU Web 1.900 văn bản): cả 4/4 văn bản đẩy sáng nay (Luật Đầu tư mới 143/2025 — 56 mục, VBHN NĐ 102/2024 — 117 mục, VBHN TT 16/2025 — 47 mục, Luật Đường sắt mới 95/2025 — 60 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 23/2014/TT-BTNMT và Thông tư 24/2014/TT-BTNMT đã hết hiệu lực hoàn toàn từ 01/08/2024 (thay thế bằng TT 10/2024/TT-BTNMT — VBHN 32/VBHN-BNNMT).
+> **Nguyên tắc áp dụng:** Đợt 11:31 ngày 30/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản hợp nhất cuối năm 2026: (1) VBHN 124/2026/VBHN-TT-BXD của NĐ 96/2024/NĐ-CP (42 Điều + SO-SANH, kinh doanh bất động sản) và (2) VBHN 150/2026/VBHN-LQ-VPQH của Luật Tài nguyên nước 28/2023/QH15 (86 Điều + SO-SANH, Nhóm 4 Môi trường).
+> **Lưu ý PMU:** - Đối soát đợt 09:38 & 10:09 sáng nay (GitHub 1.901 = PMU Web 1.901): các văn bản đợt 09:38 (35/2024 & 15/2017 tại dòng 36) và đợt 10:09 (10/2021/TT-BXD & 98/2024/NĐ-CP tại dòng 37) đã sẵn sàng trên PMU-Sync-Manifest và sẽ được tổng đối soát ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP đã hết hiệu lực (thay bằng NĐ 96/2024 — VBHN 124/2026/VBHN-TT-BXD); Luật Tài nguyên nước 17/2012/QH13 đã hết hiệu lực (thay bằng Luật 28/2023 — VBHN 150/2026/VBHN-LQ-VPQH).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
