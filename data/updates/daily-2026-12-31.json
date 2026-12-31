@@ -1,13 +1,13 @@
 {
   "date": "2026-12-31",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành trong giai đoạn từ 24/12/2026 đến 31/12/2026 tính đến thời điểm hiện tại.",
+    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành của văn bản quy phạm pháp luật mới ban hành trong lĩnh vực xây dựng và đầu tư công.",
     "luu_y_pmu": [
-      "Tiếp tục thực hiện rà soát các văn bản quy phạm pháp luật có hiệu lực từ ngày 01/01/2026 để chuẩn bị cho kỳ kế hoạch mới.",
-      "Theo dõi các thông báo về việc công bố Tiêu chuẩn quốc gia (TCVN) mới từ Bộ Xây dựng và Bộ Khoa học Công nghệ.",
-      "Kiểm tra các quy định chuyển tiếp đối với các dự án đầu tư công đang trong giai đoạn quyết toán hoặc chuyển tiếp sang năm 2027."
+      "- Rà soát toàn bộ các gói thầu đang chuẩn bị đấu thầu hoặc đang thực hiện để cập nhật các quy định mới về định mức, đơn giá, hợp đồng xây dựng.",
+      "- Cập nhật các tiêu chuẩn, quy chuẩn kỹ thuật quốc gia mới ban hành vào hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu công trình.",
+      "- Tổ chức phổ biến, quán triệt các văn bản mới cho toàn bộ cán bộ, kỹ sư thuộc Ban QLDA và các nhà thầu tư vấn, thi công."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
