@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-31 09:36 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-31 17:41 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1491** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1500** | Tạo mới: **0** | Nâng cấp toàn văn: **1488** (12292 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1492** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1501** | Tạo mới: **0** | Nâng cấp toàn văn: **1489** (12399 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:06 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản cực kỳ quan trọng về quản lý chi phí xây dựng & giá: (1) Thông tư mới 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 — hướng dẫn Luật Xây dựng 135/2025/QH15 & bãi bỏ TT 11/2021/TT-BXD — 16 Điều + Phụ lục + SO-SANH) và (2) Luật Giá 16/2023/QH15 (VBHN 25/VBHN-VPQH — 74 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web).
-> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.901 văn bản = PMU Web 1.901 văn bản): toàn bộ 6/6 văn bản ngày 30/12 (Luật Đường bộ 35/2024 — 86 mục, Luật Tài sản công 15/2017 — 137 mục/index 120, VBHN TT 10/2021 — 22 mục, VBHN NĐ 98/2024 — 49 mục, VBHN NĐ 96/2024 — 43 mục, VBHN Luật TNN 28/2023 — 87 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 11/2021/TT-BXD (đang là bản tóm tắt 5 điều trên web) đã BỊ BÃI BỎ hoàn toàn, thay thế bằng Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD); Luật Giá 11/2012/QH13 đã hết hiệu lực (thay bằng Luật Giá 16/2023/QH15).
+> **Nguyên tắc áp dụng:** Đợt 11:55 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 đạo Luật lớn: (1) Luật Điện lực 61/2024/QH15 (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 — 81 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web) và (2) Luật Đầu tư theo phương thức PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 90/2025 — 102 Điều + SO-SANH).
+> **Lưu ý PMU:** - Đối soát đợt 09:06 & 10:36 sáng nay (GitHub 1.901 = PMU Web 1.901): đợt 09:06 (TT 36/2026/TT-BXD — 17 mục & Luật Giá 16/2023 — 75 mục) đã lên đủ 100%; đợt 10:36 (NĐ 172/2024 & NĐ 95/2024 tại dòng 40) đang chờ nhịp kéo kế tiếp cùng đợt 11:55 và sẽ tổng đối soát lúc 12:30.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Điện lực 28/2004/QH11 đã hết hiệu lực hoàn toàn từ 01/02/2025 (thay bằng Luật Điện lực 61/2024/QH15 — VBHN 210/2026/VBHN-LQ-VPQH).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

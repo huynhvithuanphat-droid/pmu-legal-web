@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-31 13:50 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-31 17:41 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1492** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1501** | Tạo mới: **1** | Nâng cấp toàn văn: **1488** (12399 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1492** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1501** | Tạo mới: **0** | Nâng cấp toàn văn: **1489** (12399 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:55 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 đạo Luật lớn: (1) Luật Điện lực 61/2024/QH15 (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 — 81 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web) và (2) Luật Đầu tư theo phương thức PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 90/2025 — 102 Điều + SO-SANH).
 > **Lưu ý PMU:** - Đối soát đợt 09:06 & 10:36 sáng nay (GitHub 1.901 = PMU Web 1.901): đợt 09:06 (TT 36/2026/TT-BXD — 17 mục & Luật Giá 16/2023 — 75 mục) đã lên đủ 100%; đợt 10:36 (NĐ 172/2024 & NĐ 95/2024 tại dòng 40) đang chờ nhịp kéo kế tiếp cùng đợt 11:55 và sẽ tổng đối soát lúc 12:30.
