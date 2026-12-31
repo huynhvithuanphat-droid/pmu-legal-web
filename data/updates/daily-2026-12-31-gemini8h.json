@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:06 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (0 lỗi OCR) 02 văn bản cực kỳ quan trọng về quản lý chi phí xây dựng & giá: (1) Thông tư mới 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 — hướng dẫn Luật Xây dựng 135/2025/QH15 & bãi bỏ TT 11/2021/TT-BXD — 16 Điều + Phụ lục + SO-SANH) và (2) Luật Giá 16/2023/QH15 (VBHN 25/VBHN-VPQH — 74 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web).",
-    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.901 văn bản = PMU Web 1.901 văn bản): toàn bộ 6/6 văn bản ngày 30/12 (Luật Đường bộ 35/2024 — 86 mục, Luật Tài sản công 15/2017 — 137 mục/index 120, VBHN TT 10/2021 — 22 mục, VBHN NĐ 98/2024 — 49 mục, VBHN NĐ 96/2024 — 43 mục, VBHN Luật TNN 28/2023 — 87 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Thông tư 11/2021/TT-BXD (đang là bản tóm tắt 5 điều trên web) đã BỊ BÃI BỎ hoàn toàn, thay thế bằng Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD); Luật Giá 11/2012/QH13 đã hết hiệu lực (thay bằng Luật Giá 16/2023/QH15)."
+    "nguyen_tac_ap_dung": "Đợt 11:55 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 đạo Luật lớn: (1) Luật Điện lực 61/2024/QH15 (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 — 81 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web) và (2) Luật Đầu tư theo phương thức PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 90/2025 — 102 Điều + SO-SANH).",
+    "luu_y_pmu": "- Đối soát đợt 09:06 & 10:36 sáng nay (GitHub 1.901 = PMU Web 1.901): đợt 09:06 (TT 36/2026/TT-BXD — 17 mục & Luật Giá 16/2023 — 75 mục) đã lên đủ 100%; đợt 10:36 (NĐ 172/2024 & NĐ 95/2024 tại dòng 40) đang chờ nhịp kéo kế tiếp cùng đợt 11:55 và sẽ tổng đối soát lúc 12:30.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Điện lực 28/2004/QH11 đã hết hiệu lực hoàn toàn từ 01/02/2025 (thay bằng Luật Điện lực 61/2024/QH15 — VBHN 210/2026/VBHN-LQ-VPQH)."
   },
   "items": [
     {
@@ -4815,6 +4815,72 @@
       "hasFullText": true
     },
     {
+      "id": "172_2024_nd_cp",
+      "so_hieu": "172/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Đấu giá tài sản 01/2016/QH14 sửa đổi theo Luật 37/2024/QH15 (VBHN 09/2026/VBHN-NĐ-BTP ngày 26/10/2026 tích hợp NĐ 18/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-12-27",
+      "ngay_hieu_luc": "2026-10-26",
+      "co_quan": "Chính phủ (Bộ Tư pháp xác thực VBHN)",
+      "nguoi_ky": "Bộ Tư pháp (Xác thực VBHN 09/2026/VBHN-NĐ-BTP)",
+      "linh_vuc": "dat-dai",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 29 Điều của Nghị định 172/2024/NĐ-CP theo VBHN 09/2026/VBHN-NĐ-BTP ngày 26/10/2026 (tích hợp NĐ 18/2026/NĐ-CP), quy định chi tiết tổ chức đấu giá trực tuyến, Cổng Đấu giá tài sản quốc gia và xử lý vi phạm người trúng đấu giá quyền sử dụng đất thực hiện dự án đầu tư, khai thác khoáng sản.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 10/2026 (VBHN 09/2026/VBHN-NĐ-BTP tích hợp NĐ 18/2026/NĐ-CP).",
+        "Quy định chế tài xử lý nghiêm người trúng đấu giá quyền sử dụng đất thực hiện dự án đầu tư vi phạm nghĩa vụ nộp tiền (bỏ cọc).",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026 (thay thế NĐ 62/2017/NĐ-CP)."
+      ],
+      "anh_huong_pmu": "Nghị định thiết yếu cho Ban QLDA và Trung tâm Phát triển quỹ đất khi tổ chức đấu giá quyền sử dụng đất thực hiện dự án đầu tư, đấu giá vật tư/tài sản công thu hồi thanh lý và xử lý vi phạm người trúng đấu giá.",
+      "van_ban_lien_quan": [
+        "01/2016/QH14",
+        "37/2024/QH15",
+        "18/2026/NĐ-CP",
+        "31/2024/QH15",
+        "62/2017/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/09-vbhn-btp.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/09-vbhn-btp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-31",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1l_zv3WP2kj",
+      "articleCount": 30,
+      "hasFullText": true
+    },
+    {
+      "id": "61_2024_qh15",
+      "so_hieu": "61/2024/QH15",
+      "ten": "Luật Điện lực (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 tích hợp Luật Xây dựng 135/2025 & Luật 44/2026/QH16 — nâng cấp thay bản tóm tắt 5 điều)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-11-30",
+      "ngay_hieu_luc": "2026-12-23",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 81 Điều của Luật Điện lực 61/2024/QH15 (thay thế Luật Điện lực 28/2004/QH11) theo VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 (tích hợp Luật 94/2025, Luật 116/2025, Luật Xây dựng 135/2025 & Luật 44/2026/QH16), quy định toàn diện về đầu tư xây dựng công trình điện, năng lượng tái tạo, đấu nối lưới điện, hành lang bảo vệ an toàn điện và di dời lưới điện.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 12/2026 (VBHN 210/2026/VBHN-LQ-VPQH ký số ngày 23/12/2026, tích hợp Luật 44/2026/QH16).",
+        "Đồng bộ trực tiếp với Luật Xây dựng mới 135/2025/QH15 về đầu tư xây dựng, đấu nối và hành lang an toàn công trình điện.",
+        "Xóa sổ bản tóm tắt 5 điều cũ trên hệ thống PMU LEGAL 2026 bằng toàn văn 81 Điều."
+      ],
+      "anh_huong_pmu": "Luật chuyên ngành thiết yếu cho Ban QLDA khi thi công hạ tầng kỹ thuật điện, đấu nối nguồn điện công trường/công trình, đảm bảo hành lang an toàn lưới điện cao áp và tổ chức di dời đường dây/trạm biến áp trong công tác GPMB.",
+      "van_ban_lien_quan": [
+        "28/2004/QH11",
+        "135/2025/QH15",
+        "44/2026/QH16",
+        "31/2024/QH15",
+        "58/2024/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf",
+      "muc_do": "hop_nhat",
+      "ngay_cap_nhat": "2026-12-31",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1BVT3zmgYH0",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN 210/2026/VBHN-LQ-VPQH)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf",
+      "articleCount": 82,
+      "hasFullText": true
+    },
+    {
       "id": "158_2024_nd-cp",
       "so_hieu": "158/2024/NĐ-CP",
       "ten": "Nghị định quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính và tổ chức hành chính khác thuộc cơ cấu tổ chức của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ",
@@ -5488,36 +5554,32 @@
     {
       "id": "95_2024_nd_cp",
       "so_hieu": "95/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở (Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở (VBHN 21/VBHN-BXD tháng 03/2026)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-24",
-      "ngay_hieu_luc": "2024-08-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "nha-o-xay-dung",
-      "tom_tat": "Toàn văn nguyên văn 98 Điều (Điều 1–95 cùng các điều bổ sung) của Nghị định 95/2024/NĐ-CP — Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất Nghị định 54/2026/NĐ-CP (hiệu lực 09/02/2026); quy định chi tiết Luật Nhà ở 27/2023/QH15 về sở hữu nhà ở, phát triển dự án đầu tư xây dựng nhà ở, nhà ở tái định cư, nhà ở công vụ, quản lý vận hành nhà chung cư và bàn giao hạ tầng kỹ thuật.",
+      "ngay_hieu_luc": "2026-03-28",
+      "co_quan": "Chính phủ (Bộ Xây dựng xác thực VBHN)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 98 Điều của Nghị định 95/2024/NĐ-CP (thay thế NĐ 99/2015/NĐ-CP) theo VBHN 21/VBHN-BXD tháng 03/2026, quy định chi tiết chương trình/kế hoạch phát triển nhà ở, giai đoạn dự án đầu tư xây dựng nhà ở, nhà ở phục vụ tái định cư, nhà ở công vụ, quản lý sử dụng nhà chung cư và huy động vốn.",
       "diem_moi": [
-        "Hợp nhất đầy đủ sửa đổi mới nhất từ Nghị định 54/2026/NĐ-CP (hiệu lực 09/02/2026) xác thực tại 21/VBHN-BXD ngày 30/03/2026.",
-        "Thay thế hoàn toàn NĐ 99/2015/NĐ-CP, NĐ 30/2019/NĐ-CP, NĐ 30/2021/NĐ-CP và Điều 5, khoản 3 Điều 16 NĐ 35/2023/NĐ-CP từ 01/08/2024 (Điều 94).",
-        "Quy định chi tiết các giai đoạn thực hiện dự án đầu tư xây dựng nhà ở, nhà ở phục vụ tái định cư, nhà ở công vụ và điều kiện huy động vốn.",
-        "Quy định rõ lộ trình 60–30–30 ngày bàn giao công trình hạ tầng kỹ thuật khu vực có nhà chung cư về địa phương quản lý (Điều 95 khoản 10)."
+        "Hợp nhất đầy đủ các sửa đổi 2025–2026 theo mô hình chính quyền địa phương 02 cấp (VBHN 21/VBHN-BXD tháng 03/2026).",
+        "Quy định rõ 03 giai đoạn của dự án đầu tư xây dựng nhà ở, điều kiện chuyển đổi công năng nhà ở tái định cư và quản lý vận hành chung cư.",
+        "Khép kín trọn bộ 03 Nghị định hợp nhất 2026 hướng dẫn Luật Nhà ở 27/2023/QH15 (NĐ 95/2024, NĐ 98/2024, NĐ 100/2024)."
       ],
-      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư áp dụng trực tiếp khi triển khai dự án đầu tư xây dựng nhà ở, nhà ở tái định cư phục vụ GPMB, nhà ở công vụ, nghiệm thu bàn giao công trình hạ tầng kỹ thuật khu đô thị/chung cư và quản lý kinh phí bảo trì.",
+      "anh_huong_pmu": "Nghị định hướng dẫn trung tâm cho Ban QLDA đầu tư xây dựng dự án nhà ở thương mại, nhà ở phục vụ tái định cư GPMB và nhà ở công vụ từ khâu chuẩn bị đầu tư, bàn giao hạ tầng kỹ thuật đến quản lý vận hành.",
       "van_ban_lien_quan": [
         "27/2023/QH15",
-        "54/2026/NĐ-CP",
-        "21/VBHN-BXD",
-        "100/2024/NĐ-CP",
-        "98/2024/NĐ-CP",
         "99/2015/NĐ-CP",
-        "30/2019/NĐ-CP",
-        "30/2021/NĐ-CP"
+        "98/2024/NĐ-CP",
+        "100/2024/NĐ-CP",
+        "135/2025/QH15"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210726",
-      "muc_do": "thay_the",
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/21-vbhn-bxd.pdf",
+      "muc_do": "hop_nhat",
       "ngay_cap_nhat": "2026-12-31",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1iRpPxwFrxC",
-      "nguoi_ky": "Nguyễn Văn Sinh (Xác thực VBHN)",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1l_zv3WP2kj",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN 21/VBHN-BXD)",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/21-vbhn-bxd.pdf",
       "articleCount": 99,
       "hasFullText": true
@@ -5955,33 +6017,6 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-31",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "61_2024_qh15",
-      "so_hieu": "61/2024/QH15",
-      "ten": "Luật Thủ đô",
-      "loai": "Luật",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2024-06-28",
-      "ngay_hieu_luc": "2025-01-01",
-      "co_quan": "Quốc hội",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản CÒN HIỆU LỰC. Luật Thủ đô số 61/2024/QH15 quy định về vị trí, vai trò, nguyên tắc, tổ chức và hoạt động của chính quyền đô thị tại thành phố Hà Nội; các cơ chế, chính sách đặc thù và vượt trội nhằm xây dựng, phát triển, quản lý và bảo vệ Thủ đô.",
-      "diem_moi": [
-        "Phân quyền mạnh mẽ cho chính quyền thành phố Hà Nội trong quản lý đầu tư công, quy hoạch đô thị và xây dựng cơ sở hạ tầng.",
-        "Quy định các cơ chế đặc thù về phát triển đô thị theo định hướng giao thông công cộng (TOD) và thử nghiệm có kiểm soát (sandbox) công nghệ mới.",
-        "Bổ sung các biện pháp tài chính, ngân sách và thu hút đầu tư chiến lược phục vụ phát triển hạ tầng giao thông, bảo vệ môi trường."
-      ],
-      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) triển khai dự án tại Hà Nội, cần lưu ý áp dụng các thủ tục đầu tư, quy chuẩn, tiêu chuẩn kỹ thuật đặc thù theo Luật Thủ đô mới, đặc biệt là các dự án áp dụng mô hình TOD và cải tạo hạ tầng kỹ thuật đô thị.",
-      "van_ban_lien_quan": [
-        "Luật Thủ đô số 39/2013/QH13 (đã hết hiệu lực)"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-31",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
@@ -11768,32 +11803,32 @@
     {
       "id": "64_2020_qh14",
       "so_hieu": "64/2020/QH14",
-      "ten": "Luật Đầu tư theo phương thức đối tác công tư (PPP) — VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, 90/2025 & 133/2025 (nâng cấp thay bản tóm tắt 5 điều)",
+      "ten": "Luật Đầu tư theo phương thức đối tác công tư — PPP (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, Luật 90/2025 & Luật 133/2025)",
       "loai": "Luật",
       "categoryId": "luat",
       "ngay_ban_hanh": "2020-06-18",
       "ngay_hieu_luc": "2026-07-01",
       "co_quan": "Quốc hội",
       "linh_vuc": "dau-tu-cong",
-      "tom_tat": "Toàn văn hợp nhất nguyên văn 102 Điều của Luật PPP 64/2020/QH14 theo VBHN 81/VBHN-VPQH tháng 03/2026 (tích hợp Luật 57/2024/QH15, Luật 90/2025/QH15 và Luật 133/2025/QH15), quy định toàn diện về lĩnh vực/quy mô dự án PPP, hợp đồng BOT/BT/BTO/BOO, tỷ lệ vốn nhà nước tham gia dự án (tối đa 70%), lựa chọn nhà đầu tư, ký kết/thực hiện hợp đồng dự án PPP và chia sẻ phần tăng/giảm doanh thu.",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 102 Điều của Luật Đầu tư theo phương thức đối tác công tư (PPP) 64/2020/QH14 theo VBHN 81/VBHN-VPQH tháng 03/2026 (tích hợp Luật 57/2024/QH15, Luật 90/2025/QH15 & Luật 133/2025/QH15), quy định toàn diện về lĩnh vực đầu tư PPP, tỷ lệ vốn nhà nước lên đến 70%, hợp đồng BOT/BT/BTO/BOO, lựa chọn nhà đầu tư và cơ chế chia sẻ rủi ro doanh thu.",
       "diem_moi": [
-        "Hợp nhất đầy đủ các Luật sửa đổi mới nhất 2024–2026: Luật 57/2024/QH15, Luật 90/2025/QH15 và Luật 133/2025/QH15.",
-        "Khôi phục và hoàn thiện cơ chế hợp đồng BT (thanh toán bằng quỹ đất hoặc ngân sách nhà nước) và bỏ hạn mức quy mô tối thiểu dự án PPP.",
-        "Nâng trần tỷ lệ vốn nhà nước tham gia dự án PPP lên đến 70% tổng mức đầu tư đối với dự án có chi phí GPMB lớn."
+        "Hợp nhất đầy đủ các cải cách lớn của Luật 57/2024/QH15, Luật 90/2025/QH15 và Luật 133/2025/QH15 (VBHN 81/VBHN-VPQH).",
+        "Tái áp dụng hình thức hợp đồng BT và cho phép tỷ lệ vốn nhà nước tham gia dự án PPP lên đến 70% đối với dự án có chi phí GPMB cao.",
+        "Phân cấp mạnh thẩm quyền quyết định chủ trương đầu tư và rút gọn quy trình lựa chọn nhà đầu tư PPP."
       ],
-      "anh_huong_pmu": "Luật gốc bắt buộc cho Ban QLDA khi lập Báo cáo nghiên cứu tiền khả thi/khả thi dự án PPP (BOT, BT, BOO), xác định cơ cấu vốn nhà nước tham gia dự án (chi phí GPMB, xây dựng công trình phụ trợ), tổ chức lựa chọn nhà đầu tư và quản lý hợp đồng dự án PPP.",
+      "anh_huong_pmu": "Luật trụ cột Nhóm 2 cho Ban QLDA hạ tầng giao thông, đường sắt và đô thị khi lập báo cáo nghiên cứu tiền khả thi/khả thi dự án PPP, tách tiểu dự án GPMB bằng vốn nhà nước, tổ chức đấu thầu chọn nhà đầu tư và quản lý hợp đồng BOT/BT.",
       "van_ban_lien_quan": [
         "57/2024/QH15",
         "90/2025/QH15",
         "133/2025/QH15",
-        "58/2024/QH15",
-        "22/2023/QH15"
+        "22/2023/QH15",
+        "58/2024/QH15"
       ],
       "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/81-vbhn-vpqh.pdf",
       "muc_do": "hop_nhat",
       "ngay_cap_nhat": "2026-12-31",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=180XwKnPoyp",
-      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN)",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1BVT3zmgYH0",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN 81/VBHN-VPQH)",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/81-vbhn-vpqh.pdf",
       "articleCount": 103,
       "hasFullText": true

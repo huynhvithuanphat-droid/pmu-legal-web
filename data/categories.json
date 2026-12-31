@@ -429,7 +429,7 @@
             {
               "id": "64_2020_qh14",
               "docCode": "64/2020/QH14",
-              "title": "Luật Đầu tư theo phương thức đối tác công tư (PPP) — VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, 90/2025 & 133/2025 (nâng cấp thay bản tóm tắt 5 điều)",
+              "title": "Luật Đầu tư theo phương thức đối tác công tư — PPP (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, Luật 90/2025 & Luật 133/2025)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
@@ -1086,11 +1086,11 @@
             {
               "id": "61_2024_qh15",
               "docCode": "61/2024/QH15",
-              "title": "Luật Thủ đô",
+              "title": "Luật Điện lực (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 tích hợp Luật Xây dựng 135/2025 & Luật 44/2026/QH16 — nâng cấp thay bản tóm tắt 5 điều)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 82
             },
             {
               "id": "68_2020_qh14",
@@ -1750,7 +1750,7 @@
             {
               "id": "95_2024_nd_cp",
               "docCode": "95/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều của Luật Nhà ở (Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Nhà ở (VBHN 21/VBHN-BXD tháng 03/2026)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3231,6 +3231,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "172_2024_nd_cp",
+              "docCode": "172/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Đấu giá tài sản 01/2016/QH14 sửa đổi theo Luật 37/2024/QH15 (VBHN 09/2026/VBHN-NĐ-BTP ngày 26/10/2026 tích hợp NĐ 18/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 30
             }
           ]
         },
