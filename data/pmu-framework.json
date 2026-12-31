@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-31 06:55 VN",
+  "updated_vn": "2026-12-31 09:36 VN (Gemini V5 Fulltext Auto)",
   "total": 1500,
   "by_linh_vuc": {
     "xay-dung": [
@@ -19,6 +19,7 @@
       "73/2026/TT-BXD — Thông tư quy định về phân cấp và quy trình kiểm tra chuyên ngành trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
       "356/2026/NĐ-CP — Nghị định bãi bỏ một số nghị định của Chính phủ",
       "63/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư hướng dẫn một số điều về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (cập nhật sửa đổi theo TT 33/2026/TT-BXD)",
+      "36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 — bãi bỏ TT 11/2021/TT-BXD)",
       "34/2026/TT-BXD — Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng",
       "33/2026/TT-BXD — Thông tư quy định chi tiết một số nội dung về đánh giá an toàn công trình trong quá trình khai thác, sử dụng đối với các công trình thuộc thẩm quyền quản lý của Bộ Xây dựng",
       "31/2026/TT-BXD — Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
@@ -204,7 +205,6 @@
       "QCVN 05:2023/BTNMT — Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
       "QCVN 06:2023/BXD — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình (Sửa đổi 1:2023)",
-      "16/2023/QH15 — Luật Nhà ở",
       "26/2023/QH15 — Luật Căn cước",
       "23/2023/QH15 — Luật Nhà ở",
       "27/2023/QH15 — Luật Nhà ở (toàn văn 198 Điều bản Công báo chính thống — thay thế Luật Nhà ở 65/2014/QH13)",
@@ -1482,12 +1482,9 @@
       "89/2025/QH15 (89/VBHN-VPQH) — Luật Ngân sách nhà nước số 89/2025/QH15 (Văn bản hợp nhất 89/VBHN-VPQH cập nhật Luật 145/2025/QH15)",
       "85/2025/NĐ-CP — Nghị định quy định chi tiết thi hành một số điều của Luật Đầu tư công",
       "58/2024/QH15 — Luật Đầu tư công (toàn văn 103 Điều bản Công báo chính thống — thay thế Luật 39/2019/QH14)",
+      "16/2023/QH15 — Luật Giá (VBHN 25/VBHN-VPQH tháng 03/2026 tích hợp Luật sửa đổi hiệu lực 01/01/2026 — nâng cấp thay bản tóm tắt 5 điều)",
       "64/2020/QH14 — Luật Đầu tư theo phương thức đối tác công tư (PPP) — VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 57/2024, 90/2025 & 133/2025 (nâng cấp thay bản tóm tắt 5 điều)",
       "15/2017/QH14 — Luật Quản lý, sử dụng tài sản công (VBHN 227/2026/VBHN-LQ-VPQH ký ngày 28/12/2026 — nâng cấp thay bản tóm tắt 5 điều)"
-    ],
-    "quan-ly-chi-phi": [
-      "36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD)",
-      "206/2026/NĐ-CP — Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)"
     ],
     "quan-ly-chat-luong": [
       "32/2026/TT-BXD — Thông tư quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
@@ -1499,6 +1496,9 @@
     ],
     "nang-luc-xay-dung": [
       "212/2026/NĐ-CP — Nghị định quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 111/2024/NĐ-CP)"
+    ],
+    "quan-ly-chi-phi": [
+      "206/2026/NĐ-CP — Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)"
     ],
     "hop-dong-xay-dung": [
       "210/2026/NĐ-CP — Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 37/2015/NĐ-CP & NĐ 50/2021/NĐ-CP)"
@@ -2545,35 +2545,33 @@
     {
       "id": "36_2026_tt_bxd",
       "so_hieu": "36/2026/TT-BXD",
-      "ten": "Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD)",
+      "ten": "Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 — bãi bỏ TT 11/2021/TT-BXD)",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2026-06-26",
       "ngay_hieu_luc": "2026-07-01",
       "co_quan": "Bộ Xây dựng",
-      "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
-      "linh_vuc": "quan-ly-chi-phi",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN 89/2026/VBHN-TT-BXD)",
+      "linh_vuc": "xay-dung",
       "muc_do": "thay_the",
-      "tom_tat": "Toàn văn nguyên văn 16 Điều cùng hệ thống Phụ lục của Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD), văn bản mới thay thế hoàn toàn Thông tư 11/2021/TT-BXD và Thông tư 14/2023/TT-BXD từ 01/07/2026 theo Luật Xây dựng 135/2025/QH15 và Nghị định 206/2026/NĐ-CP.",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 16 Điều cùng toàn bộ Phụ lục hướng dẫn của Thông tư 36/2026/TT-BXD ngày 26/06/2026 theo VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 (hướng dẫn Luật Xây dựng mới 135/2025/QH15 và bãi bỏ hoàn toàn TT 11/2021/TT-BXD), quy định phương pháp xác định tổng mức đầu tư, dự toán xây dựng, dự toán gói thầu, chi phí gián tiếp, giá vật liệu/nhân công/ca máy và quản lý chi phí đầu tư xây dựng.",
       "diem_moi": [
-        "Bãi bỏ hoàn toàn Thông tư 11/2021/TT-BXD, Thông tư 14/2023/TT-BXD và Điều 1, Phụ lục III, V Thông tư 60/2025/TT-BXD từ 01/07/2026 (Điều 16).",
-        "Hướng dẫn trực tiếp Luật Xây dựng mới 135/2025/QH15 và Nghị định 206/2026/NĐ-CP về quản lý chi phí đầu tư xây dựng.",
-        "Hợp nhất đầy đủ Quyết định đính chính 1538/QĐ-BXD ngày 28/08/2026 trong toàn văn và hệ thống Phụ lục tính TMĐT, Dự toán, Giá gói thầu."
+        "Bãi bỏ và thay thế hoàn toàn Thông tư 11/2021/TT-BXD để hướng dẫn trực tiếp Luật Xây dựng mới 135/2025/QH15.",
+        "Hợp nhất đầy đủ mới nhất đến ngày 25/09/2026 (VBHN 89/2026/VBHN-TT-BXD ký số ngày 01/10/2026).",
+        "Bao gồm nguyên văn toàn bộ 16 Điều cùng các Phụ lục phương pháp lập TMĐT, dự toán xây dựng và giá xây dựng công trình."
       ],
-      "anh_huong_pmu": "Văn bản trọng yếu số 1 cho kỹ sư QS, Tổ dự toán và Ban QLDA từ 01/07/2026 khi lập/thẩm định Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng công trình, Dự toán gói thầu, điều chỉnh giá hợp đồng và chỉ số giá xây dựng.",
+      "anh_huong_pmu": "Văn bản Nhóm 1 quan trọng bậc nhất cho kỹ sư QS, dự toán và Ban QLDA từ 01/07/2026 khi lập/thẩm định Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, xác định chi phí gián tiếp và điều chỉnh giá hợp đồng theo Luật Xây dựng 135/2025/QH15.",
       "van_ban_lien_quan": [
         "135/2025/QH15",
-        "206/2026/NĐ-CP",
-        "89/2026/VBHN-TT-BXD",
-        "1538/QĐ-BXD",
         "11/2021/TT-BXD",
-        "14/2023/TT-BXD",
-        "60/2025/TT-BXD"
+        "10/2021/NĐ-CP",
+        "12/2021/TT-BXD",
+        "13/2021/TT-BXD"
       ],
       "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/89-vbhn-bxd.signed.pdf",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/89-vbhn-bxd.signed.pdf",
       "ngay_cap_nhat": "2026-12-31",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1cuHaZErFj6",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1M9iy84cCgc",
       "articleCount": 17,
       "hasFullText": true
     },
@@ -9680,36 +9678,6 @@
       "hasFullText": true
     },
     {
-      "id": "16_2023_qh15",
-      "so_hieu": "16/2023/QH15",
-      "ten": "Luật Nhà ở",
-      "loai": "Luật",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2023-11-27",
-      "ngay_hieu_luc": "2025-01-01",
-      "co_quan": "Quốc hội",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản CÒN HIỆU LỰC (thi hành từ 01/01/2025, thay thế Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung bởi một số luật). Luật quy định về sở hữu, phát triển, quản lý, sử dụng nhà ở; giao dịch về nhà ở và quản lý nhà nước về nhà ở tại Việt Nam.",
-      "diem_moi": [
-        "Bổ sung quy định chi tiết về phát triển nhà ở lưu trú công nhân, nhà ở cho lực lượng vũ trang.",
-        "Sửa đổi quy định về thời hạn sở hữu nhà chung cư gắn liền với quyền sử dụng đất theo pháp luật đất đai và tình trạng công trình.",
-        "Đẩy mạnh phân cấp, phân quyền cho địa phương trong việc phê duyệt và triển khai các dự án đầu tư xây dựng nhà ở xã hội."
-      ],
-      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng nhà ở, đặc biệt là nhà ở xã hội, nhà ở công vụ phải tuân thủ nghiêm ngặt các quy định mới về lựa chọn chủ đầu tư, hình thức đầu tư, thủ tục giao đất, cấp phép và bàn giao công trình theo Luật Nhà ở 2023 và các Nghị định hướng dẫn thi hành.",
-      "van_ban_lien_quan": [
-        "Luật Đất đai số 31/2024/QH15",
-        "Luật Kinh doanh bất động sản số 29/2023/QH15",
-        "Nghị định số 95/2024/NĐ-CP",
-        "Nghị định số 100/2024/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-31",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "26_2023_qh15",
       "so_hieu": "26/2023/QH15",
       "ten": "Luật Căn cước",
@@ -10257,6 +10225,39 @@
       "ngay_cap_nhat": "2026-12-31",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "16_2023_qh15",
+      "so_hieu": "16/2023/QH15",
+      "ten": "Luật Giá (VBHN 25/VBHN-VPQH tháng 03/2026 tích hợp Luật sửa đổi hiệu lực 01/01/2026 — nâng cấp thay bản tóm tắt 5 điều)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-06-19",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "dau-tu-cong",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 74 Điều của Luật Giá 16/2023/QH15 (thay thế Luật Giá 11/2012/QH13) theo VBHN 25/VBHN-VPQH tháng 03/2026 (tích hợp Luật sửa đổi Luật Giá có hiệu lực từ 01/01/2026, Luật Điện lực 61/2024 và Luật Đường sắt 95/2025), quy định toàn diện về định giá nhà nước, hiệp thương giá, kê khai/niêm yết giá và hoạt động thẩm định giá.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 03/2026 (VBHN 25/VBHN-VPQH, tích hợp Luật sửa đổi hiệu lực 01/01/2026).",
+        "Quy định chặt chẽ điều kiện hoạt động thẩm định giá, chứng thư thẩm định giá và Hội đồng thẩm định giá của Nhà nước.",
+        "Xóa sổ bản tóm tắt 5 điều cũ trên hệ thống PMU LEGAL 2026 bằng toàn văn 74 Điều."
+      ],
+      "anh_huong_pmu": "Luật gốc thiết yếu cho Ban QLDA và kỹ sư QS khi thuê đơn vị tư vấn thẩm định giá thiết bị/vật tư đặc thù, thành lập Hội đồng thẩm định giá xác định giá gói thầu dự toán và kiểm tra tính hợp pháp của chứng thư thẩm định giá.",
+      "van_ban_lien_quan": [
+        "11/2012/QH13",
+        "22/2023/QH15",
+        "31/2024/QH15",
+        "135/2025/QH15",
+        "36/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/25-vbhn-vpqh.pdf",
+      "muc_do": "hop_nhat",
+      "ngay_cap_nhat": "2026-12-31",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1M9iy84cCgc",
+      "nguoi_ky": "Văn phòng Quốc hội (Xác thực VBHN 25/VBHN-VPQH)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/25-vbhn-vpqh.pdf",
+      "articleCount": 75,
       "hasFullText": true
     },
     {
