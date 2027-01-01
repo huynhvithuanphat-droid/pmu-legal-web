@@ -1,13 +1,12 @@
 {
   "date": "2027-01-01",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không tìm thấy văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố trong giai đoạn từ 25/12/2026 đến 01/01/2027.",
+    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và văn bản mới nhất thay thế, sửa đổi các quy định cũ trong lĩnh vực đầu tư công, xây dựng, đấu thầu.",
     "luu_y_pmu": [
-      "Rà soát các quy định chuyển tiếp của các Luật đã ban hành trong giai đoạn 2024-2025 có hiệu lực bắt đầu từ 01/01/2027.",
-      "Kiểm tra các thông báo về việc hết hiệu lực của văn bản cũ theo lộ trình cải cách pháp luật.",
-      "Cập nhật hệ thống định mức và đơn giá nhân công, máy thi công cho kỳ kế hoạch năm 2027."
+      "Rà soát toàn bộ danh mục văn bản pháp luật mới ban hành có hiệu lực từ đầu năm 2027 để cập nhật vào hồ sơ pháp lý dự án.",
+      "Cập nhật các biểu mẫu đấu thầu, chi phí đầu tư xây dựng và tiêu chuẩn kỹ thuật mới vào các gói thầu đang chuẩn bị lựa chọn nhà thầu."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
