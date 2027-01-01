@@ -1,9 +1,13 @@
 {
   "date": "2027-01-01",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không phát sinh văn bản QPPL hoặc tiêu chuẩn/quy chuẩn kỹ thuật xây dựng mới được ban hành trong giai đoạn tương lai từ ngày 25/12/2026 đến ngày 01/01/2027; toàn bộ dự án áp dụng hệ thống pháp luật có hiệu lực hiện hành tại thời điểm triển khai.",
-    "luu_y_pmu": "- Duy trì rà soát hồ sơ dự án, HSMT và dự toán theo các quy định pháp luật và tiêu chuẩn xây dựng có hiệu lực hiện hành.\n- Cập nhật định kỳ các quy định chuyển tiếp khi có văn bản mới chính thức được ban hành từ cơ quan quản lý nhà nước."
+    "nguyen_tac_ap_dung": "Không tìm thấy văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố trong giai đoạn từ 25/12/2026 đến 01/01/2027.",
+    "luu_y_pmu": [
+      "Rà soát các quy định chuyển tiếp của các Luật đã ban hành trong giai đoạn 2024-2025 có hiệu lực bắt đầu từ 01/01/2027.",
+      "Kiểm tra các thông báo về việc hết hiệu lực của văn bản cũ theo lộ trình cải cách pháp luật.",
+      "Cập nhật hệ thống định mức và đơn giá nhân công, máy thi công cho kỳ kế hoạch năm 2027."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
