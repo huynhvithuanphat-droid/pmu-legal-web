@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2027-01-01 15:09 VN
+# 📚 PMU cập nhật pháp luật XD — 2027-01-01 18:26 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1495** (mới so với khung trước: **3**)
-- Tổng văn bản khung cập nhật: **1504** | Tạo mới: **3** | Nâng cấp toàn văn: **1489** (12463 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1495** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1504** | Tạo mới: **0** | Nâng cấp toàn văn: **1492** (12463 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:49 ngày 01/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Thông tư Nhóm 1 cốt lõi hướng dẫn Luật Xây dựng 135/2025/QH15: (1) Thông tư 38/2026/TT-BXD kèm trọn văn Phụ lục VIII Định mức chi phí QLDA & Tư vấn xây dựng (6 mục + SO-SANH, xóa sổ bản 3 điều & thay TT 12/2021) và (2) Thông tư 32/2026/TT-BXD hướng dẫn NĐ 207/2026 về quản lý chất lượng & bảo trì (8 Điều + SO-SANH).
 > **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.902 = PMU Web 1.902): 04 văn bản đẩy lúc 09:53 & 10:04 (TT 39/2026, NĐ 67/2026, TT 40/2026, TT 37/2026 tại dòng 42–43) đang chờ nhịp kéo kế tiếp cùng đợt 11:49 (dòng 44) và sẽ tổng đối soát lúc 12:30 trưa nay.

@@ -418,8 +418,8 @@
     "date": "2027-01-01-gemini8h",
     "file": "data/updates/daily-2027-01-01-gemini8h.json",
     "count": 1495,
-    "count_moi_thuc": 3,
-    "updated_at_vn": "15:13:07 1/1/2027",
+    "count_moi_thuc": 0,
+    "updated_at_vn": "18:26:54 1/1/2027",
     "nguon": "gemini-v5-fulltext-auto"
   }
 ]
