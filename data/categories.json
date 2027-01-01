@@ -1903,11 +1903,11 @@
             {
               "id": "67_2026_nd_cp",
               "docCode": "67/2026/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (giả định theo mốc thời gian tương lai 2026)",
+              "title": "Nghị định quy định chi tiết và biện pháp thi hành về thiết kế kỹ thuật tổng thể (FEED) của dự án đầu tư xây dựng tuyến đường sắt quốc gia, tuyến đường sắt địa phương (VBHN 85/2026/VBHN-NĐ-BXD ngày 18/09/2026)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 32
             },
             {
               "id": "55_2024_nd_cp",
@@ -4005,11 +4005,11 @@
             {
               "id": "38_2026_tt_bxd",
               "docCode": "38/2026/TT-BXD",
-              "title": "Thông tư ban hành định mức xây dựng",
+              "title": "Thông tư ban hành định mức xây dựng — kèm toàn văn Phụ lục VIII Định mức chi phí Quản lý dự án & Tư vấn xây dựng (thay thế TT 12/2021/TT-BXD — nâng cấp thay bản 3 điều)",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 7
             },
             {
               "id": "33_2026_tt_bxd",
@@ -4608,7 +4608,7 @@
             {
               "id": "32_2026_tt_bxd",
               "docCode": "32/2026/TT-BXD",
-              "title": "Thông tư quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+              "title": "Thông tư hướng dẫn một số điều của Nghị định 207/2026/NĐ-CP về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -4640,6 +4640,33 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 46
+            },
+            {
+              "id": "39_2026_tt_bxd",
+              "docCode": "39/2026/TT-BXD",
+              "title": "Thông tư hướng dẫn một số nội dung chi tiết trong Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 212/2026 — thay thế TT 24/2025/TT-BXD)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 17
+            },
+            {
+              "id": "40_2026_tt_bxd",
+              "docCode": "40/2026/TT-BXD",
+              "title": "Thông tư hướng dẫn xác định chi phí bảo trì công trình xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 207/2026 — bãi bỏ TT 14/2021/TT-BXD)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 9
+            },
+            {
+              "id": "37_2026_tt_bxd",
+              "docCode": "37/2026/TT-BXD",
+              "title": "Thông tư hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật (hướng dẫn Luật Xây dựng 135/2025 & NĐ 206/2026 — thay thế TT 13/2021/TT-BXD)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 7
             }
           ]
         },

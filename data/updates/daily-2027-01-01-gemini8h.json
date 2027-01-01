@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:55 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 đạo Luật lớn: (1) Luật Điện lực 61/2024/QH15 (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 — 81 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web) và (2) Luật Đầu tư theo phương thức PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 90/2025 — 102 Điều + SO-SANH).",
-    "luu_y_pmu": "- Đối soát đợt 09:06 & 10:36 sáng nay (GitHub 1.901 = PMU Web 1.901): đợt 09:06 (TT 36/2026/TT-BXD — 17 mục & Luật Giá 16/2023 — 75 mục) đã lên đủ 100%; đợt 10:36 (NĐ 172/2024 & NĐ 95/2024 tại dòng 40) đang chờ nhịp kéo kế tiếp cùng đợt 11:55 và sẽ tổng đối soát lúc 12:30.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Điện lực 28/2004/QH11 đã hết hiệu lực hoàn toàn từ 01/02/2025 (thay bằng Luật Điện lực 61/2024/QH15 — VBHN 210/2026/VBHN-LQ-VPQH)."
+    "nguyen_tac_ap_dung": "Đợt 11:49 ngày 01/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Thông tư Nhóm 1 cốt lõi hướng dẫn Luật Xây dựng 135/2025/QH15: (1) Thông tư 38/2026/TT-BXD kèm trọn văn Phụ lục VIII Định mức chi phí QLDA & Tư vấn xây dựng (6 mục + SO-SANH, xóa sổ bản 3 điều & thay TT 12/2021) và (2) Thông tư 32/2026/TT-BXD hướng dẫn NĐ 207/2026 về quản lý chất lượng & bảo trì (8 Điều + SO-SANH).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.902 = PMU Web 1.902): 04 văn bản đẩy lúc 09:53 & 10:04 (TT 39/2026, NĐ 67/2026, TT 40/2026, TT 37/2026 tại dòng 42–43) đang chờ nhịp kéo kế tiếp cùng đợt 11:49 (dòng 44) và sẽ tổng đối soát lúc 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Bộ Thông tư 12/2021/TT-BXD, 09/2024/TT-BXD, 08/2025/TT-BXD đã bị thay thế hoàn toàn bởi Thông tư 38/2026/TT-BXD từ 01/07/2026."
   },
   "items": [
     {
@@ -883,35 +883,34 @@
     {
       "id": "38_2026_tt_bxd",
       "so_hieu": "38/2026/TT-BXD",
-      "ten": "Thông tư ban hành định mức xây dựng",
+      "ten": "Thông tư ban hành định mức xây dựng — kèm toàn văn Phụ lục VIII Định mức chi phí Quản lý dự án & Tư vấn xây dựng (thay thế TT 12/2021/TT-BXD — nâng cấp thay bản 3 điều)",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2026-06-26",
       "ngay_hieu_luc": "2026-07-01",
       "co_quan": "Bộ Xây dựng",
-      "nguoi_ky": "Bùi Xuân Dũng",
-      "linh_vuc": "chi-phi",
-      "muc_do": "cao",
-      "tom_tat": "Ban hành hệ thống 08 Phụ lục định mức xây dựng mới (khảo sát, xây dựng, lắp đặt HTKT, lắp đặt thiết bị, thí nghiệm, sửa chữa, sử dụng vật liệu và định mức chi phí QLDA & tư vấn xây dựng) hướng dẫn Luật Xây dựng 135/2025/QH15 và NĐ 206/2026/NĐ-CP; thay thế hoàn toàn TT 12/2021/TT-BXD, TT 09/2024/TT-BXD, TT 08/2025/TT-BXD và Điều 2 TT 60/2025/TT-BXD.",
+      "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn Thông tư 38/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế hoàn toàn TT 12/2021/TT-BXD, TT 09/2024/TT-BXD và TT 08/2025/TT-BXD) kèm trọn văn Phụ lục VIII (Định mức chi phí quản lý dự án và tư vấn xây dựng), hướng dẫn NĐ 206/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.",
       "diem_moi": [
-        "Thay thế hoàn toàn hệ thống định mức cũ (TT 12/2021/TT-BXD, TT 09/2024/TT-BXD, TT 08/2025/TT-BXD) từ 01/07/2026.",
-        "Đồng bộ 08 bộ Phụ lục định mức xây dựng và định mức chi phí QLDA, tư vấn đầu tư xây dựng theo Luật Xây dựng 135/2025/QH15 và NĐ 206/2026/NĐ-CP.",
-        "Được tiếp tục sửa đổi, bổ sung một số định mức tại Thông tư 85/2026/TT-BXD (hiệu lực 15/01/2027)."
+        "Thay thế hoàn toàn Thông tư 12/2021/TT-BXD, TT 09/2024/TT-BXD và TT 08/2025/TT-BXD từ ngày 01/07/2026.",
+        "Bao gồm nguyên văn trọn bộ Phụ lục VIII — Định mức tỷ lệ % chi phí quản lý dự án và tư vấn đầu tư xây dựng (nâng ngưỡng BCKTKT lên 40 tỷ đồng).",
+        "Nâng cấp xóa sổ bản tóm tắt 3 điều cũ trên hệ thống PMU LEGAL 2026."
       ],
-      "anh_huong_pmu": "Mọi Ban QLDA bắt buộc áp dụng hệ thống định mức tại Thông tư 38/2026/TT-BXD (kèm sửa đổi tại TT 85/2026/TT-BXD từ 15/01/2027) khi lập, thẩm tra, thẩm định dự toán xây dựng công trình, chi phí QLDA và chi phí tư vấn đầu tư xây dựng.",
+      "anh_huong_pmu": "Cẩm nang tra cứu hàng ngày số 1 cho Ban QLDA và kỹ sư QS khi nội suy định mức tỷ lệ % chi phí quản lý dự án, chi phí tư vấn lập BCNCKT/BCKTKT, thiết kế, thẩm tra và giám sát thi công theo Luật Xây dựng 135/2025/QH15.",
       "van_ban_lien_quan": [
         "135/2025/QH15",
         "206/2026/NĐ-CP",
-        "85/2026/TT-BXD",
         "12/2021/TT-BXD",
-        "09/2024/TT-BXD",
-        "08/2025/TT-BXD"
+        "36/2026/TT-BXD",
+        "37/2026/TT-BXD"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218632",
-      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/38-bxd.signed.pdf",
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/38-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/38.2026.tt-bxd-pl8dmqldavatvxd_signed1.pdf",
       "ngay_cap_nhat": "2027-01-01",
-      "nguon": "gemini-drop:daily-2026-12-17-0935.json",
-      "articleCount": 3,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1QqMRu8Bz_1",
+      "articleCount": 7,
       "hasFullText": true
     },
     {
@@ -945,6 +944,104 @@
       "ngay_cap_nhat": "2027-01-01",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1M9iy84cCgc",
       "articleCount": 17,
+      "hasFullText": true
+    },
+    {
+      "id": "39_2026_tt_bxd",
+      "so_hieu": "39/2026/TT-BXD",
+      "ten": "Thông tư hướng dẫn một số nội dung chi tiết trong Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 212/2026 — thay thế TT 24/2025/TT-BXD)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-26",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 16 Điều cùng các Phụ lục trường dữ liệu của Thông tư 39/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế TT 24/2025/TT-BXD), hướng dẫn NĐ 212/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về xây dựng, cập nhật, khai thác Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng, định mức và giá xây dựng.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Thông tư 24/2025/TT-BXD từ 01/07/2026 để hướng dẫn trực tiếp NĐ 212/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.",
+        "Quy định chi tiết bộ trường dữ liệu bắt buộc (Phụ lục I–II) từ thẩm định BCNCKT, GPXD, khởi công, nghiệm thu đến định mức/giá xây dựng.",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026 (trước đây chưa có trên web)."
+      ],
+      "anh_huong_pmu": "Thông tư Nhóm 1 bắt buộc cho Ban QLDA và kỹ sư QS khi lập mã số dự án/công trình, cập nhật hồ sơ thẩm định/nghiệm thu và khai thác dữ liệu định mức, giá xây dựng, chỉ số giá trên Cơ sở dữ liệu quốc gia về hoạt động xây dựng.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "212/2026/NĐ-CP",
+        "24/2025/TT-BXD",
+        "36/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/39-bxd.signed.pdf",
+      "ngay_cap_nhat": "2027-01-01",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=11p3DQZS7Iz",
+      "articleCount": 17,
+      "hasFullText": true
+    },
+    {
+      "id": "40_2026_tt_bxd",
+      "so_hieu": "40/2026/TT-BXD",
+      "ten": "Thông tư hướng dẫn xác định chi phí bảo trì công trình xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 207/2026 — bãi bỏ TT 14/2021/TT-BXD)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-26",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 8 Điều cùng toàn bộ 03 Phụ lục của Thông tư 40/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, bãi bỏ TT 14/2021/TT-BXD), hướng dẫn NĐ 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về lập tổng hợp chi phí bảo trì, dự toán chi phí bảo dưỡng định kỳ và dự toán sửa chữa công trình xây dựng.",
+      "diem_moi": [
+        "Bãi bỏ hoàn toàn Thông tư 14/2021/TT-BXD từ 01/07/2026 để đồng bộ với NĐ 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.",
+        "Bao gồm nguyên văn 08 Điều cùng toàn bộ 03 Phụ lục hướng dẫn lập dự toán bảo dưỡng và sửa chữa công trình.",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026 (trước đây chưa có trên web)."
+      ],
+      "anh_huong_pmu": "Thông tư Nhóm 1 trực tiếp cho Ban QLDA, kỹ sư QS và đơn vị quản lý khai thác khi lập/thẩm định dự toán chi phí bảo trì, bảo dưỡng và sửa chữa công trình hạ tầng kỹ thuật, giao thông, dân dụng.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "207/2026/NĐ-CP",
+        "14/2021/TT-BXD",
+        "36/2026/TT-BXD",
+        "38/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/40-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/40-bxd.signed.pdf",
+      "ngay_cap_nhat": "2027-01-01",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1QO3kQOAcDY",
+      "articleCount": 9,
+      "hasFullText": true
+    },
+    {
+      "id": "37_2026_tt_bxd",
+      "so_hieu": "37/2026/TT-BXD",
+      "ten": "Thông tư hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật (hướng dẫn Luật Xây dựng 135/2025 & NĐ 206/2026 — thay thế TT 13/2021/TT-BXD)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-26",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn các Điều cùng Phụ lục I (phương pháp xây dựng định mức dự toán mới/điều chỉnh) và Phụ lục IV (phương pháp xác định giá ca máy & thiết bị thi công) của Thông tư 37/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế TT 13/2021/TT-BXD), hướng dẫn NĐ 206/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.",
+      "diem_moi": [
+        "Thay thế Thông tư 13/2021/TT-BXD từ 01/07/2026 để hướng dẫn trực tiếp NĐ 206/2026/NĐ-CP về quản lý chi phí đầu tư xây dựng.",
+        "Chuẩn hóa phương pháp xây dựng định mức mới, vận dụng định mức nước ngoài, khảo sát giá vật liệu, nhân công, giá ca máy và chỉ số giá.",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026 kèm trọn văn Phụ lục I & Phụ lục IV."
+      ],
+      "anh_huong_pmu": "Cẩm nang kỹ thuật số 1 cho kỹ sư QS, dự toán và Ban QLDA khi xây dựng/điều chỉnh định mức dự toán công trình mới, tính giá ca máy thi công (gồm máy chờ đợi/thuê ngoài) và thẩm tra đơn giá xây dựng từ 01/07/2026.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "206/2026/NĐ-CP",
+        "13/2021/TT-BXD",
+        "36/2026/TT-BXD",
+        "38/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bxd.signed.pdf",
+      "ngay_cap_nhat": "2027-01-01",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1QO3kQOAcDY",
+      "articleCount": 7,
       "hasFullText": true
     },
     {
@@ -1012,32 +1109,32 @@
     {
       "id": "32_2026_tt_bxd",
       "so_hieu": "32/2026/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "ten": "Thông tư hướng dẫn một số điều của Nghị định 207/2026/NĐ-CP về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2026-06-22",
       "ngay_hieu_luc": "2026-07-01",
       "co_quan": "Bộ Xây dựng",
       "nguoi_ky": "Bộ trưởng Bộ Xây dựng",
-      "linh_vuc": "quan-ly-chat-luong",
-      "muc_do": "thay_the",
-      "tom_tat": "Toàn văn nguyên văn 8 Điều của Thông tư 32/2026/TT-BXD (hiệu lực 01/07/2026), văn bản mới hướng dẫn trực tiếp Nghị định 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về kế hoạch thí nghiệm, quan trắc công trình khi thi công và bảo trì, kiểm định xây dựng và giám định xây dựng; bãi bỏ 09 điều QLCL của Thông tư 10/2021/TT-BXD.",
+      "linh_vuc": "xay-dung",
+      "muc_do": "moi",
+      "tom_tat": "Toàn văn nguyên văn 8 Điều cùng Phụ lục hướng dẫn của Thông tư 32/2026/TT-BXD ngày 22/06/2026 (hiệu lực 01/07/2026), hướng dẫn chi tiết NĐ 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về quản lý chất lượng, kiểm tra công tác nghiệm thu, thí nghiệm đối chứng và bảo trì công trình xây dựng.",
       "diem_moi": [
-        "Hướng dẫn trực tiếp Luật Xây dựng mới 135/2025/QH15 và Nghị định 207/2026/NĐ-CP từ 01/07/2026.",
-        "Bãi bỏ các Điều 2, 3, 4, 5, 6, 7, 8, 9 và 19 của Thông tư 10/2021/TT-BXD (Điều 8).",
-        "Chuẩn hóa kế hoạch thí nghiệm, quan trắc thi công, quan trắc bảo trì, kiểm định và giám định xây dựng."
+        "Hướng dẫn trực tiếp Nghị định mới 207/2026/NĐ-CP và Luật Xây dựng mới 135/2025/QH15 từ 01/07/2026.",
+        "Chuẩn hóa danh mục hồ sơ hoàn thành công trình, kiểm tra công tác nghiệm thu và bảo trì theo mô hình chính quyền 02 cấp.",
+        "Bổ sung đầy đủ toàn văn nguyên gốc và mục phân tích so sánh SO-SANH trên PMU LEGAL 2026."
       ],
-      "anh_huong_pmu": "Văn bản bắt buộc mới nhất cho Ban QLDA và Tư vấn giám sát từ 01/07/2026 khi phê duyệt kế hoạch thí nghiệm vật liệu, kế hoạch quan trắc công trình, tổ chức kiểm định chất lượng và lập quy trình quan trắc bảo trì.",
+      "anh_huong_pmu": "Thông tư Nhóm 1 thiết yếu cho Ban QLDA, Tư vấn giám sát và Nhà thầu khi lập hồ sơ quản lý chất lượng, hoàn công, thí nghiệm vật liệu và trình cơ quan chuyên môn kiểm tra công tác nghiệm thu hoàn thành công trình.",
       "van_ban_lien_quan": [
         "135/2025/QH15",
         "207/2026/NĐ-CP",
         "10/2021/TT-BXD",
-        "06/2021/NĐ-CP"
+        "40/2026/TT-BXD"
       ],
       "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/32-bxd.pdf",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/32-bxd.pdf",
       "ngay_cap_nhat": "2027-01-01",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1cuHaZErFj6",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1QqMRu8Bz_1",
       "articleCount": 9,
       "hasFullText": true
     },
@@ -1603,6 +1700,39 @@
       "hasFullText": true
     },
     {
+      "id": "67_2026_nd_cp",
+      "so_hieu": "67/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và biện pháp thi hành về thiết kế kỹ thuật tổng thể (FEED) của dự án đầu tư xây dựng tuyến đường sắt quốc gia, tuyến đường sắt địa phương (VBHN 85/2026/VBHN-NĐ-BXD ngày 18/09/2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-03-04",
+      "ngay_hieu_luc": "2026-09-18",
+      "co_quan": "Chính phủ (Bộ Xây dựng xác thực VBHN)",
+      "linh_vuc": "giao-thong",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 31 Điều của Nghị định 67/2026/NĐ-CP theo VBHN 85/2026/VBHN-NĐ-BXD ngày 18/09/2026 (đồng bộ Luật Xây dựng 135/2025/QH15, Luật Đường sắt 95/2025/QH15 & Luật Đầu tư 143/2025/QH15), quy định chi tiết lập, thẩm định, phê duyệt thiết kế kỹ thuật tổng thể (FEED) và triển khai hợp đồng EPC dự án đường sắt quốc gia và đường sắt đô thị/địa phương.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 09/2026 (VBHN 85/2026/VBHN-NĐ-BXD ký số ngày 01/10/2026).",
+        "Chuẩn hóa toàn bộ quy trình lập, thẩm định thiết kế FEED và tổ chức đấu thầu EPC cho dự án đường sắt quốc gia & Metro/đường sắt đô thị.",
+        "Đồng bộ trực tiếp với Luật Xây dựng mới 135/2025/QH15 và Luật Đường sắt mới 95/2025/QH15."
+      ],
+      "anh_huong_pmu": "Nghị định chuyên sâu cực kỳ giá trị cho Ban QLDA đường sắt đô thị (Metro) và hạ tầng giao thông lớn khi áp dụng thiết kế kỹ thuật tổng thể (FEED), quản lý tổng mức đầu tư và lựa chọn tổng thầu EPC.",
+      "van_ban_lien_quan": [
+        "95/2025/QH15",
+        "135/2025/QH15",
+        "143/2025/QH15",
+        "206/2026/NĐ-CP",
+        "210/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/85-vbhn-bxd.signed.pdf",
+      "muc_do": "hop_nhat",
+      "ngay_cap_nhat": "2027-01-01",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=11p3DQZS7Iz",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN 85/2026/VBHN-NĐ-BXD)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/85-vbhn-bxd.signed.pdf",
+      "articleCount": 32,
+      "hasFullText": true
+    },
+    {
       "id": "33_2026_vbhn_vpqh",
       "so_hieu": "33/VBHN-VPQH",
       "ten": "Văn bản hợp nhất Luật Quy hoạch đô thị và nông thôn (hợp nhất Luật 47/2024/QH15, Luật 71/2025/QH15 và Luật 144/2025/QH15)",
@@ -2142,33 +2272,6 @@
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2027-01-01",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "67_2026_nd-cp",
-      "so_hieu": "67/2026/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (giả định theo mốc thời gian tương lai 2026)",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2026-01-01",
-      "ngay_hieu_luc": "2026-01-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản giả định (chưa có thực trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại năm 2024). Theo hệ thống pháp luật hiện hành, các quy định chi tiết về quản lý dự án đầu tư xây dựng đang được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP.",
-      "diem_moi": [
-        "Chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật hiện hành.",
-        "Cần kiểm tra lại số hiệu văn bản hoặc tra cứu các nghị định mới nhất thay thế Nghị định 15/2021/NĐ-CP."
-      ],
-      "anh_huong_pmu": "PMU Việt Nam lưu ý không áp dụng số hiệu này trong các hồ sơ pháp lý, đấu thầu và quản lý dự án thực tế cho đến khi Chính phủ chính thức ban hành.",
-      "van_ban_lien_quan": [
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",

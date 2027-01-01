@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2027-01-01 07:25 VN
+# 📚 PMU cập nhật pháp luật XD — 2027-01-01 15:09 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1492** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1501** | Tạo mới: **0** | Nâng cấp toàn văn: **1489** (12399 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1495** (mới so với khung trước: **3**)
+- Tổng văn bản khung cập nhật: **1504** | Tạo mới: **3** | Nâng cấp toàn văn: **1489** (12463 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:55 ngày 31/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/cập nhật hợp nhất toàn văn dạng text gốc (0 lỗi OCR) 02 đạo Luật lớn: (1) Luật Điện lực 61/2024/QH15 (VBHN 210/2026/VBHN-LQ-VPQH ký ngày 23/12/2026 — 81 Điều + SO-SANH, xóa sổ bản tóm tắt 5 điều trên web) và (2) Luật Đầu tư theo phương thức PPP 64/2020/QH14 (VBHN 81/VBHN-VPQH tháng 03/2026 tích hợp Luật 90/2025 — 102 Điều + SO-SANH).
-> **Lưu ý PMU:** - Đối soát đợt 09:06 & 10:36 sáng nay (GitHub 1.901 = PMU Web 1.901): đợt 09:06 (TT 36/2026/TT-BXD — 17 mục & Luật Giá 16/2023 — 75 mục) đã lên đủ 100%; đợt 10:36 (NĐ 172/2024 & NĐ 95/2024 tại dòng 40) đang chờ nhịp kéo kế tiếp cùng đợt 11:55 và sẽ tổng đối soát lúc 12:30.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Luật Điện lực 28/2004/QH11 đã hết hiệu lực hoàn toàn từ 01/02/2025 (thay bằng Luật Điện lực 61/2024/QH15 — VBHN 210/2026/VBHN-LQ-VPQH).
+> **Nguyên tắc áp dụng:** Đợt 11:49 ngày 01/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Thông tư Nhóm 1 cốt lõi hướng dẫn Luật Xây dựng 135/2025/QH15: (1) Thông tư 38/2026/TT-BXD kèm trọn văn Phụ lục VIII Định mức chi phí QLDA & Tư vấn xây dựng (6 mục + SO-SANH, xóa sổ bản 3 điều & thay TT 12/2021) và (2) Thông tư 32/2026/TT-BXD hướng dẫn NĐ 207/2026 về quản lý chất lượng & bảo trì (8 Điều + SO-SANH).
+> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.902 = PMU Web 1.902): 04 văn bản đẩy lúc 09:53 & 10:04 (TT 39/2026, NĐ 67/2026, TT 40/2026, TT 37/2026 tại dòng 42–43) đang chờ nhịp kéo kế tiếp cùng đợt 11:49 (dòng 44) và sẽ tổng đối soát lúc 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Bộ Thông tư 12/2021/TT-BXD, 09/2024/TT-BXD, 08/2025/TT-BXD đã bị thay thế hoàn toàn bởi Thông tư 38/2026/TT-BXD từ 01/07/2026.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
@@ -165,50 +165,50 @@
 - Tóm tắt: Toàn văn Quy chuẩn kỹ thuật quốc gia về Quy hoạch đô thị và nông thôn QCVN 01:2026/BXD ban hành kèm Thông tư 46/2026/TT-BXD ngày 30/06/2026, thay thế hoàn toàn QCVN 01:2021/BXD.
 - PMU làm gì: PMU dừng viện dẫn QCVN 01:2021/BXD và áp dụng bắt buộc QCVN 01:2026/BXD khi thẩm định, rà soát quy hoạch chi tiết, tổng mặt bằng và chỉ tiêu kiến trúc công trình.
 
-### 32. 38/2026/TT-BXD — Thông tư ban hành định mức xây dựng
-- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (3 Điều/Mục) | Hiệu lực: 2026-07-01
-- Tóm tắt: Ban hành hệ thống 08 Phụ lục định mức xây dựng mới (khảo sát, xây dựng, lắp đặt HTKT, lắp đặt thiết bị, thí nghiệm, sửa chữa, sử dụng vật liệu và định mức chi phí QLDA & tư vấn xây dựng) hướng dẫn Luật Xây dựng 135/2025/QH15 và NĐ 206/2026/NĐ-CP; thay thế hoàn toàn TT 12/2021/TT-BXD, TT 09/2024/TT-BXD, TT 08/2025/TT-BXD và Điều 2 TT 60/2025/TT-BXD.
-- PMU làm gì: Mọi Ban QLDA bắt buộc áp dụng hệ thống định mức tại Thông tư 38/2026/TT-BXD (kèm sửa đổi tại TT 85/2026/TT-BXD từ 15/01/2027) khi lập, thẩm tra, thẩm định dự toán xây dựng công trình, chi phí QLDA và chi phí tư vấn đầu tư xây dựng.
+### 32. 38/2026/TT-BXD — Thông tư ban hành định mức xây dựng — kèm toàn văn Phụ lục VIII Định mức chi phí Quản lý dự án & Tư vấn xây dựng (thay thế TT 12/2021/TT-BXD — nâng cấp thay bản 3 điều)
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (7 Điều/Mục) | Hiệu lực: 2026-07-01
+- Tóm tắt: Toàn văn Thông tư 38/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế hoàn toàn TT 12/2021/TT-BXD, TT 09/2024/TT-BXD và TT 08/2025/TT-BXD) kèm trọn văn Phụ lục VIII (Định mức chi phí quản lý dự án và tư vấn xây dựng), hướng dẫn NĐ 206/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.
+- PMU làm gì: Cẩm nang tra cứu hàng ngày số 1 cho Ban QLDA và kỹ sư QS khi nội suy định mức tỷ lệ % chi phí quản lý dự án, chi phí tư vấn lập BCNCKT/BCKTKT, thiết kế, thẩm tra và giám sát thi công theo Luật Xây dựng 135/2025/QH15.
 
 ### 33. 36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 — bãi bỏ TT 11/2021/TT-BXD)
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (17 Điều/Mục) | Hiệu lực: 2026-07-01
 - Tóm tắt: Toàn văn hợp nhất nguyên văn 16 Điều cùng toàn bộ Phụ lục hướng dẫn của Thông tư 36/2026/TT-BXD ngày 26/06/2026 theo VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 (hướng dẫn Luật Xây dựng mới 135/2025/QH15 và bãi bỏ hoàn toàn TT 11/2021/TT-BXD), quy định phương pháp xác định tổng mức đầu tư, dự toán xây dựng, dự toán gói thầu, chi phí gián tiếp, giá vật liệu/nhân công/ca máy và quản lý chi phí đầu tư xây dựng.
 - PMU làm gì: Văn bản Nhóm 1 quan trọng bậc nhất cho kỹ sư QS, dự toán và Ban QLDA từ 01/07/2026 khi lập/thẩm định Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, xác định chi phí gián tiếp và điều chỉnh giá hợp đồng theo Luật Xây dựng 135/2025/QH15.
 
-### 34. 33/2026/TT-BXD — Thông tư quy định chi tiết một số nội dung về đánh giá an toàn công trình trong quá trình khai thác, sử dụng đối với các công trình thuộc thẩm quyền quản lý của Bộ Xây dựng
+### 34. 39/2026/TT-BXD — Thông tư hướng dẫn một số nội dung chi tiết trong Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 212/2026 — thay thế TT 24/2025/TT-BXD)
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (17 Điều/Mục) | Hiệu lực: 2026-07-01
+- Tóm tắt: Toàn văn nguyên văn 16 Điều cùng các Phụ lục trường dữ liệu của Thông tư 39/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế TT 24/2025/TT-BXD), hướng dẫn NĐ 212/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về xây dựng, cập nhật, khai thác Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng, định mức và giá xây dựng.
+- PMU làm gì: Thông tư Nhóm 1 bắt buộc cho Ban QLDA và kỹ sư QS khi lập mã số dự án/công trình, cập nhật hồ sơ thẩm định/nghiệm thu và khai thác dữ liệu định mức, giá xây dựng, chỉ số giá trên Cơ sở dữ liệu quốc gia về hoạt động xây dựng.
+
+### 35. 40/2026/TT-BXD — Thông tư hướng dẫn xác định chi phí bảo trì công trình xây dựng (hướng dẫn Luật Xây dựng 135/2025 & NĐ 207/2026 — bãi bỏ TT 14/2021/TT-BXD)
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (9 Điều/Mục) | Hiệu lực: 2026-07-01
+- Tóm tắt: Toàn văn nguyên văn 8 Điều cùng toàn bộ 03 Phụ lục của Thông tư 40/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, bãi bỏ TT 14/2021/TT-BXD), hướng dẫn NĐ 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về lập tổng hợp chi phí bảo trì, dự toán chi phí bảo dưỡng định kỳ và dự toán sửa chữa công trình xây dựng.
+- PMU làm gì: Thông tư Nhóm 1 trực tiếp cho Ban QLDA, kỹ sư QS và đơn vị quản lý khai thác khi lập/thẩm định dự toán chi phí bảo trì, bảo dưỡng và sửa chữa công trình hạ tầng kỹ thuật, giao thông, dân dụng.
+
+### 36. 37/2026/TT-BXD — Thông tư hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật (hướng dẫn Luật Xây dựng 135/2025 & NĐ 206/2026 — thay thế TT 13/2021/TT-BXD)
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (7 Điều/Mục) | Hiệu lực: 2026-07-01
+- Tóm tắt: Toàn văn nguyên văn các Điều cùng Phụ lục I (phương pháp xây dựng định mức dự toán mới/điều chỉnh) và Phụ lục IV (phương pháp xác định giá ca máy & thiết bị thi công) của Thông tư 37/2026/TT-BXD ngày 26/06/2026 (hiệu lực 01/07/2026, thay thế TT 13/2021/TT-BXD), hướng dẫn NĐ 206/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15.
+- PMU làm gì: Cẩm nang kỹ thuật số 1 cho kỹ sư QS, dự toán và Ban QLDA khi xây dựng/điều chỉnh định mức dự toán công trình mới, tính giá ca máy thi công (gồm máy chờ đợi/thuê ngoài) và thẩm tra đơn giá xây dựng từ 01/07/2026.
+
+### 37. 33/2026/TT-BXD — Thông tư quy định chi tiết một số nội dung về đánh giá an toàn công trình trong quá trình khai thác, sử dụng đối với các công trình thuộc thẩm quyền quản lý của Bộ Xây dựng
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (13 Điều/Mục) | Hiệu lực: 2026-07-01
 - Tóm tắt: Quy định chi tiết trình tự, nội dung, tần suất và trách nhiệm đánh giá an toàn công trình trong quá trình khai thác, sử dụng đối với các công trình thuộc thẩm quyền quản lý của Bộ Xây dựng theo Luật Xây dựng 135/2025/QH15 và NĐ 207/2026/NĐ-CP.
 - PMU làm gì: PMU cập nhật yêu cầu đánh giá an toàn công trình định kỳ theo TT 33/2026/TT-BXD vào hồ sơ quy trình bảo trì trước khi nghiệm thu bàn giao công trình đưa vào sử dụng.
 
-### 35. 34/2026/TT-BXD — Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng
+### 38. 34/2026/TT-BXD — Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (13 Điều/Mục) | Hiệu lực: 2026-07-01
 - Tóm tắt: Quy định chi tiết nguyên tắc xác định và bảng phân cấp công trình xây dựng theo quy mô công suất và quy mô kết cấu phục vụ quản lý hoạt động xây dựng theo Luật Xây dựng 135/2025/QH15, hiệu lực từ 01/07/2026.
 - PMU làm gì: PMU áp dụng Thông tư 34/2026/TT-BXD để xác định đúng cấp công trình cho mọi dự án từ 01/07/2026 làm căn cứ phân thẩm quyền thẩm định, nghiệm thu và yêu cầu năng lực nhà thầu.
 
-### 36. 32/2026/TT-BXD — Thông tư quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng
+### 39. 32/2026/TT-BXD — Thông tư hướng dẫn một số điều của Nghị định 207/2026/NĐ-CP về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (9 Điều/Mục) | Hiệu lực: 2026-07-01
-- Tóm tắt: Toàn văn nguyên văn 8 Điều của Thông tư 32/2026/TT-BXD (hiệu lực 01/07/2026), văn bản mới hướng dẫn trực tiếp Nghị định 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về kế hoạch thí nghiệm, quan trắc công trình khi thi công và bảo trì, kiểm định xây dựng và giám định xây dựng; bãi bỏ 09 điều QLCL của Thông tư 10/2021/TT-BXD.
-- PMU làm gì: Văn bản bắt buộc mới nhất cho Ban QLDA và Tư vấn giám sát từ 01/07/2026 khi phê duyệt kế hoạch thí nghiệm vật liệu, kế hoạch quan trắc công trình, tổ chức kiểm định chất lượng và lập quy trình quan trắc bảo trì.
+- Tóm tắt: Toàn văn nguyên văn 8 Điều cùng Phụ lục hướng dẫn của Thông tư 32/2026/TT-BXD ngày 22/06/2026 (hiệu lực 01/07/2026), hướng dẫn chi tiết NĐ 207/2026/NĐ-CP và Luật Xây dựng 135/2025/QH15 về quản lý chất lượng, kiểm tra công tác nghiệm thu, thí nghiệm đối chứng và bảo trì công trình xây dựng.
+- PMU làm gì: Thông tư Nhóm 1 thiết yếu cho Ban QLDA, Tư vấn giám sát và Nhà thầu khi lập hồ sơ quản lý chất lượng, hoàn công, thí nghiệm vật liệu và trình cơ quan chuyên môn kiểm tra công tác nghiệm thu hoàn thành công trình.
 
-### 37. 217/2026/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Xây dựng về quản lý hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 175/2024/NĐ-CP)
+### 40. 217/2026/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Xây dựng về quản lý hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 175/2024/NĐ-CP)
 - Loại: Nghị định | Trạng thái: ✅ Nguyên văn (77 Điều/Mục) | Hiệu lực: 2026-07-01
 - Tóm tắt: Toàn văn nguyên văn 76 Điều của Nghị định 217/2026/NĐ-CP ngày 19/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng triển khai sau khi dự án được phê duyệt, cấp giấy phép xây dựng và tổ chức quản lý dự án; thay thế hoàn toàn Nghị định 175/2024/NĐ-CP và lồng ghép thẩm định PCCC (sửa NĐ 105/2025/NĐ-CP).
 - PMU làm gì: Văn bản pháp lý xương sống số 1 cho Ban QLDA từ 01/07/2026 khi lập và trình thẩm định Báo cáo nghiên cứu khả thi (tích hợp PCCC), Báo cáo KT-KT, thiết kế triển khai sau khi dự án được phê duyệt, xin cấp/điều chỉnh giấy phép xây dựng và áp dụng điều khoản chuyển tiếp.
-
-### 38. 212/2026/NĐ-CP — Nghị định quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 111/2024/NĐ-CP)
-- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (59 Điều/Mục) | Hiệu lực: 2026-07-01
-- Tóm tắt: Toàn văn nguyên văn 58 Điều của Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột thứ 5 hướng dẫn Luật Xây dựng 135/2025/QH15 về chứng chỉ hành nghề cá nhân, chứng chỉ năng lực tổ chức hoạt động xây dựng, giấy phép hoạt động xây dựng nhà thầu nước ngoài và Hệ thống thông tin, CSDL quốc gia về hoạt động xây dựng; thay thế hoàn toàn Nghị định 111/2024/NĐ-CP.
-- PMU làm gì: Văn bản bắt buộc cho Ban QLDA khi kiểm tra chứng chỉ năng lực nhà thầu tư vấn/thi công, chứng chỉ hành nghề chủ nhiệm/chủ trì/giám đốc QLDA/TVGS, cấp phép nhà thầu nước ngoài và cập nhật mã định danh dự án trên Hệ thống thông tin hoạt động xây dựng từ 01/07/2026.
-
-### 39. 31/2026/TT-BXD — Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư
-- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (4 Điều/Mục) | Hiệu lực: 2026-12-15
-- Tóm tắt: Toàn văn nguyên bản Thông tư 31/2026/TT-BXD + Sửa đổi 01:2026 QCVN 04:2021/BXD (nguồn datafiles.chinhphu.vn, hiệu lực 15/12/2026), ghi đè bản lỗi 3 điều giả trên web.
-- PMU làm gì: Thay thế bản tóm tắt 3 điều cũ trên web bằng nguyên văn đầy đủ; áp dụng thẩm định thiết kế chung cư từ 15/12/2026.
-
-### 40. 206/2026/NĐ-CP — Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)
-- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (39 Điều/Mục) | Hiệu lực: 2026-07-01
-- Tóm tắt: Toàn văn nguyên văn 38 Điều của Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về quản lý chi phí đầu tư xây dựng (Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, Định mức, Giá xây dựng, Chi phí QLDA & Tư vấn), thay thế hoàn toàn Nghị định 10/2021/NĐ-CP.
-- PMU làm gì: Văn bản pháp lý gốc số 1 về quản lý chi phí cho mọi Ban QLDA và kỹ sư QS từ 01/07/2026: áp dụng trực tiếp khi lập, thẩm định, phê duyệt và điều chỉnh Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng công trình, Dự toán gói thầu, định mức, đơn giá và chi phí QLDA.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
