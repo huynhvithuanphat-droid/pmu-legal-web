@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:15 ngày 02/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Nghị định mới còn thiếu trên web: (1) VBHN 21/VBHN-BNNMT của NĐ 193/2025/NĐ-CP hướng dẫn Luật Địa chất và Khoáng sản (168 Điều + SO-SANH — vật liệu xây dựng san lấp, cát sỏi, đá xây dựng) và (2) NĐ 326/2026/NĐ-CP ngày 19/08/2026 về định danh địa điểm (18 Điều + SO-SANH).",
-    "luu_y_pmu": "- Đối soát đợt 09:40 sáng nay (GitHub 1.905 = PMU Web 1.905): VBHN NĐ 123/2024 (38 mục) và VBHN NĐ 102/2024 (117 mục) tại dòng 45 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp cùng đợt 10:15 và sẽ tổng đối soát lúc 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 158/2016/NĐ-CP hướng dẫn Luật Khoáng sản cũ đã hết hiệu lực, thay thế hoàn toàn bởi Nghị định 193/2025/NĐ-CP (VBHN 21/VBHN-BNNMT)."
+    "nguyen_tac_ap_dung": "Đợt 11:33 ngày 02/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Nghị định Nhóm 4 (Môi trường & PCCC 2026): (1) VBHN 49/VBHN-BNNMT của NĐ 08/2022/NĐ-CP hướng dẫn Luật Bảo vệ môi trường tích hợp NĐ 05/2025 & NĐ 48/2026 (160 Điều + SO-SANH) và (2) NĐ 347/2026/NĐ-CP ngày 08/09/2026 sửa đổi NĐ 105/2025 & NĐ 106/2025 về PCCC & CNCH (42 Điều + SO-SANH).",
+    "luu_y_pmu": "- Đối soát đợt 09:40 & 10:15 sáng nay (GitHub 1.908 = PMU Web 1.908): toàn bộ 4/4 văn bản (NĐ 123/2024 — 38 mục, NĐ 102/2024 — 117 mục, NĐ 193/2025 — 169 mục, NĐ 326/2026 — 19 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 08/2022/NĐ-CP bản gốc 2022 đã được sửa đổi lớn bởi NĐ 05/2025 & NĐ 48/2026 (áp dụng theo VBHN 49/VBHN-BNNMT); NĐ 105/2025 & NĐ 106/2025 cần đối chiếu cùng NĐ 347/2026/NĐ-CP."
   },
   "items": [
     {
@@ -792,6 +792,38 @@
       "ngay_cap_nhat": "2027-01-02",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
       "articleCount": 13,
+      "hasFullText": true
+    },
+    {
+      "id": "347_2026_nd_cp",
+      "so_hieu": "347/2026/NĐ-CP",
+      "ten": "Nghị định Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 106/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 282/2025/NĐ-CP ngày 30 tháng 10 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng, chống bạo lực gia đình (sửa đổi NĐ 105/2025 & NĐ 106/2025 hướng dẫn Luật PCCC & CNCH 55/2024)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-09-08",
+      "ngay_hieu_luc": "2026-09-08",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Thủ tướng Chính phủ",
+      "linh_vuc": "pccc",
+      "muc_do": "sua_doi",
+      "tom_tat": "Toàn văn nguyên văn 42 Điều của Nghị định 347/2026/NĐ-CP ngày 08/09/2026 sửa đổi, bổ sung các Nghị định lĩnh vực an ninh, trật tự và phòng cháy, chữa cháy — trong đó sửa đổi trực tiếp NĐ 105/2025/NĐ-CP (hướng dẫn Luật PCCC & CNCH 55/2024/QH15) và NĐ 106/2025/NĐ-CP (xử phạt VPHC PCCC).",
+      "diem_moi": [
+        "Sửa đổi trực tiếp Nghị định 105/2025/NĐ-CP và Nghị định 106/2025/NĐ-CP hướng dẫn Luật PCCC & CNCH 55/2024/QH15.",
+        "Cập nhật thẩm quyền thẩm định thiết kế, kiểm tra nghiệm thu và xử phạt PCCC theo tổ chức bộ máy mới năm 2026.",
+        "Bổ sung lần đầu toàn văn 42 Điều trên hệ thống PMU LEGAL 2026."
+      ],
+      "anh_huong_pmu": "Nghị định mới Nhóm 4 bắt buộc đối chiếu song song với NĐ 105/2025/NĐ-CP khi Ban QLDA lập hồ sơ thẩm định thiết kế PCCC và tổ chức nghiệm thu PCCC công trình xây dựng từ tháng 09/2026.",
+      "van_ban_lien_quan": [
+        "55/2024/QH15",
+        "105/2025/NĐ-CP",
+        "106/2025/NĐ-CP",
+        "135/2025/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/347_2026_nd-cp_08092026_7-signed.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/347_2026_nd-cp_08092026_7-signed.signed.pdf",
+      "ngay_cap_nhat": "2027-01-02",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=15H0-IpaST_",
+      "articleCount": 43,
       "hasFullText": true
     },
     {
@@ -9767,37 +9799,32 @@
     {
       "id": "08_2022_nd_cp",
       "so_hieu": "08/2022/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026)",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (VBHN 49/VBHN-BNNMT ngày 01/04/2026 tích hợp NĐ 05/2025/NĐ-CP & NĐ 48/2026/NĐ-CP)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2022-01-10",
-      "ngay_hieu_luc": "2022-01-10",
-      "co_quan": "Chính phủ",
-      "nguoi_ky": "Lê Công Thành (Xác thực VBHN)",
+      "ngay_hieu_luc": "2026-01-29",
+      "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 49/VBHN-BNNMT)",
       "linh_vuc": "moi-truong",
-      "muc_do": "thay_the",
-      "tom_tat": "Toàn văn nguyên văn 160 Điều hiện hành (Điều 1–169, đã tách Điều 77–88 EPR sang NĐ 110/2026/NĐ-CP và bổ sung Điều 26a, 27a, 27b) của Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 tích hợp đủ NĐ 05/2025/NĐ-CP, NĐ 48/2026/NĐ-CP và NĐ 110/2026/NĐ-CP hướng dẫn Luật Bảo vệ môi trường 72/2020/QH14.",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 160 Điều của Nghị định 08/2022/NĐ-CP theo VBHN 49/VBHN-BNNMT ngày 01/04/2026 (tích hợp đầy đủ NĐ 05/2025/NĐ-CP và NĐ 48/2026/NĐ-CP hiệu lực 29/01/2026), quy định chi tiết thi hành Luật Bảo vệ môi trường về ĐTM, Giấy phép môi trường, quản lý chất thải rắn xây dựng/nguy hại, kinh tế tuần hoàn và quan trắc môi trường.",
       "diem_moi": [
-        "Hợp nhất đầy đủ 03 Nghị định sửa đổi mới nhất (05/2025/NĐ-CP, 48/2026/NĐ-CP và 110/2026/NĐ-CP) xác thực ngày 17/04/2026.",
-        "Cập nhật phân cấp thẩm quyền ĐTM và Giấy phép môi trường theo chính quyền địa phương 02 cấp và Bộ/Sở Nông nghiệp và Môi trường (NĐ 48/2026/NĐ-CP).",
-        "Bổ sung Điều 26a, 27a, 27b rút gọn thủ tục tham vấn, thẩm định ĐTM và vận hành thử nghiệm công trình xử lý chất thải (NĐ 05/2025/NĐ-CP).",
-        "Tách nhóm quy định EPR (Điều 77–88) sang Nghị định chuyên ngành 110/2026/NĐ-CP (hiệu lực 25/05/2026)."
+        "Hợp nhất đầy đủ mới nhất đến năm 2026 (VBHN 49/VBHN-BNNMT tích hợp cả NĐ 05/2025/NĐ-CP và NĐ 48/2026/NĐ-CP ngày 29/01/2026).",
+        "Phân cấp mạnh thẩm quyền thẩm định ĐTM, cấp Giấy phép môi trường và quy chuẩn quản lý chất thải rắn xây dựng.",
+        "Nâng cấp bản 08/2022/NĐ-CP trên hệ thống PMU LEGAL 2026 lên bản hợp nhất 2026 đầy đủ nhất."
       ],
-      "anh_huong_pmu": "Văn bản nền tảng bắt buộc cho Ban QLDA khi phân loại dự án nhóm I/II/III/IV, lập và thẩm định Báo cáo ĐTM song song giai đoạn chuẩn bị dự án, xin Giấy phép môi trường, vận hành thử nghiệm công trình xử lý nước thải/khí thải và quản lý chất thải xây dựng.",
+      "anh_huong_pmu": "Nghị định Nhóm 4 cốt lõi cho Ban QLDA và Chủ đầu tư trong suốt vòng đời dự án: đánh giá sơ bộ tác động môi trường, lập/thẩm định ĐTM, xin Giấy phép môi trường và quản lý chất thải rắn xây dựng theo mô hình kinh tế tuần hoàn.",
       "van_ban_lien_quan": [
         "72/2020/QH14",
         "05/2025/NĐ-CP",
         "48/2026/NĐ-CP",
-        "110/2026/NĐ-CP",
-        "49/VBHN-BNNMT",
-        "02/2022/TT-BTNMT",
-        "18/2015/NĐ-CP",
-        "40/2019/NĐ-CP"
+        "02/2022/TT-BTNMT"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=205092",
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/49-vbhn-bnnmt.pdf",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/49-vbhn-bnnmt.pdf",
       "ngay_cap_nhat": "2027-01-02",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=185pDr7IzX7",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=15H0-IpaST_",
       "articleCount": 161,
       "hasFullText": true
     },

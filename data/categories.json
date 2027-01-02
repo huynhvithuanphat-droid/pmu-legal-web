@@ -3109,7 +3109,7 @@
             {
               "id": "08_2022_nd_cp",
               "docCode": "08/2022/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026)",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (VBHN 49/VBHN-BNNMT ngày 01/04/2026 tích hợp NĐ 05/2025/NĐ-CP & NĐ 48/2026/NĐ-CP)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3267,6 +3267,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 38
+            },
+            {
+              "id": "347_2026_nd_cp",
+              "docCode": "347/2026/NĐ-CP",
+              "title": "Nghị định Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 106/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 282/2025/NĐ-CP ngày 30 tháng 10 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng, chống bạo lực gia đình (sửa đổi NĐ 105/2025 & NĐ 106/2025 hướng dẫn Luật PCCC & CNCH 55/2024)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 43
             }
           ]
         },
