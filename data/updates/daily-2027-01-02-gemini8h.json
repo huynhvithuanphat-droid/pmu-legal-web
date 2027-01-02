@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:49 ngày 01/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Thông tư Nhóm 1 cốt lõi hướng dẫn Luật Xây dựng 135/2025/QH15: (1) Thông tư 38/2026/TT-BXD kèm trọn văn Phụ lục VIII Định mức chi phí QLDA & Tư vấn xây dựng (6 mục + SO-SANH, xóa sổ bản 3 điều & thay TT 12/2021) và (2) Thông tư 32/2026/TT-BXD hướng dẫn NĐ 207/2026 về quản lý chất lượng & bảo trì (8 Điều + SO-SANH).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.902 = PMU Web 1.902): 04 văn bản đẩy lúc 09:53 & 10:04 (TT 39/2026, NĐ 67/2026, TT 40/2026, TT 37/2026 tại dòng 42–43) đang chờ nhịp kéo kế tiếp cùng đợt 11:49 (dòng 44) và sẽ tổng đối soát lúc 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Bộ Thông tư 12/2021/TT-BXD, 09/2024/TT-BXD, 08/2025/TT-BXD đã bị thay thế hoàn toàn bởi Thông tư 38/2026/TT-BXD từ 01/07/2026."
+    "nguyen_tac_ap_dung": "Đợt 10:15 ngày 02/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Nghị định mới còn thiếu trên web: (1) VBHN 21/VBHN-BNNMT của NĐ 193/2025/NĐ-CP hướng dẫn Luật Địa chất và Khoáng sản (168 Điều + SO-SANH — vật liệu xây dựng san lấp, cát sỏi, đá xây dựng) và (2) NĐ 326/2026/NĐ-CP ngày 19/08/2026 về định danh địa điểm (18 Điều + SO-SANH).",
+    "luu_y_pmu": "- Đối soát đợt 09:40 sáng nay (GitHub 1.905 = PMU Web 1.905): VBHN NĐ 123/2024 (38 mục) và VBHN NĐ 102/2024 (117 mục) tại dòng 45 PMU-Sync-Manifest đang chờ nhịp kéo kế tiếp cùng đợt 10:15 và sẽ tổng đối soát lúc 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 158/2016/NĐ-CP hướng dẫn Luật Khoáng sản cũ đã hết hiệu lực, thay thế hoàn toàn bởi Nghị định 193/2025/NĐ-CP (VBHN 21/VBHN-BNNMT)."
   },
   "items": [
     {
@@ -792,6 +792,38 @@
       "ngay_cap_nhat": "2027-01-02",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
       "articleCount": 13,
+      "hasFullText": true
+    },
+    {
+      "id": "326_2026_nd_cp",
+      "so_hieu": "326/2026/NĐ-CP",
+      "ten": "Nghị định quy định về định danh địa điểm (đồng bộ Luật Đất đai 31/2024 & Luật Đo đạc và Bản đồ)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-08-19",
+      "ngay_hieu_luc": "2026-08-19",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Thủ tướng Chính phủ",
+      "linh_vuc": "dat-dai",
+      "muc_do": "moi",
+      "tom_tat": "Toàn văn nguyên văn 18 Điều của Nghị định 326/2026/NĐ-CP ngày 19/08/2026 quy định về tạo lập, cấp, cập nhật, quản lý và khai thác Mã định danh địa điểm quốc gia gắn với dữ liệu không gian địa lý, thửa đất và công trình xây dựng.",
+      "diem_moi": [
+        "Văn bản mới ban hành tháng 08/2026 thiết lập hệ thống Mã định danh địa điểm thống nhất toàn quốc.",
+        "Kết nối liên thông với Cơ sở dữ liệu quốc gia về đất đai (Luật Đất đai 31/2024) và Cơ sở dữ liệu hoạt động xây dựng.",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026."
+      ],
+      "anh_huong_pmu": "Nghị định mới Nhóm 3 giúp Ban QLDA chuẩn hóa mã định danh địa điểm dự án, ranh giới thửa đất thu hồi GPMB và tọa độ công trình khi nộp hồ sơ số về đất đai và cấp giấy phép xây dựng.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "27/2018/QH14",
+        "102/2024/NĐ-CP",
+        "39/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/326_2026_nd-cp_19082026_3-signed.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/326_2026_nd-cp_19082026_3-signed.signed.pdf",
+      "ngay_cap_nhat": "2027-01-02",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Wh0mJhCN9y",
+      "articleCount": 19,
       "hasFullText": true
     },
     {
@@ -2825,6 +2857,39 @@
       "ngay_cap_nhat": "2027-01-02",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
       "articleCount": 30,
+      "hasFullText": true
+    },
+    {
+      "id": "193_2025_nd_cp",
+      "so_hieu": "193/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản (VBHN 21/VBHN-BNNMT tháng 02/2026 — thay thế NĐ 158/2016/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-07-02",
+      "ngay_hieu_luc": "2026-01-16",
+      "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 21/VBHN-BNNMT)",
+      "linh_vuc": "moi-truong",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 168 Điều của Nghị định 193/2025/NĐ-CP ngày 02/07/2025 (thay thế NĐ 158/2016/NĐ-CP) theo VBHN 21/VBHN-BNNMT tháng 02/2026 (hiệu lực 16/01/2026), quy định chi tiết Luật Địa chất và Khoáng sản 54/2024/QH15 về phân nhóm khoáng sản, khai thác mỏ vật liệu xây dựng/đất san lấp, tận dụng đất đá thải mỏ, đấu giá quyền khai thác và đóng góp hạ tầng.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 02/2026 (VBHN 21/VBHN-BNNMT, hiệu lực 16/01/2026 theo Luật 147/2025/QH15).",
+        "Rút gọn mạnh thủ tục khai thác khoáng sản nhóm IV (đất san lấp, cát sỏi) và tái sử dụng đất đá thải mỏ cho dự án đầu tư công.",
+        "Bổ sung lần đầu toàn văn 155+ Điều trên hệ thống PMU LEGAL 2026 (trước đây chưa có trên web)."
+      ],
+      "anh_huong_pmu": "Nghị định Nhóm 4 đặc biệt thiết yếu cho Ban QLDA hạ tầng giao thông, cao tốc, sân bay và san nền khi tìm nguồn mỏ vật liệu đắp, tận thu khoáng sản trong phạm vi thi công dự án và tính toán chi phí đóng góp duy tu hạ tầng địa phương.",
+      "van_ban_lien_quan": [
+        "54/2024/QH15",
+        "147/2025/QH15",
+        "158/2016/NĐ-CP",
+        "31/2024/QH15",
+        "172/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/21-vbhn-bnnmt.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/21-vbhn-bnnmt.pdf",
+      "ngay_cap_nhat": "2027-01-02",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Wh0mJhCN9y",
+      "articleCount": 169,
       "hasFullText": true
     },
     {
@@ -5277,6 +5342,39 @@
       "hasFullText": true
     },
     {
+      "id": "123_2024_nd_cp",
+      "so_hieu": "123/2024/NĐ-CP",
+      "ten": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai (VBHN 73/2026/VBHN-NĐ-BNNMT ngày 27/07/2026 — thay thế NĐ 91/2019/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-10-04",
+      "ngay_hieu_luc": "2026-08-31",
+      "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
+      "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 73/2026/VBHN-NĐ-BNNMT)",
+      "linh_vuc": "dat-dai",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 37 Điều của Nghị định 123/2024/NĐ-CP (thay thế NĐ 91/2019/NĐ-CP) theo VBHN 73/2026/VBHN-NĐ-BNNMT ngày 27/07/2026, quy định hành vi vi phạm hành chính, mức phạt tiền, biện pháp khắc phục hậu quả và thẩm quyền xử phạt trong lĩnh vực đất đai theo Luật Đất đai 31/2024/QH15.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ mới nhất đến tháng 07/2026 (VBHN 73/2026/VBHN-NĐ-BNNMT hiệu lực 31/08/2026).",
+        "Cập nhật chế tài xử phạt hành vi lấn/chiếm đất, chậm đưa đất dự án vào sử dụng và cản trở bàn giao mặt bằng GPMB.",
+        "Bổ sung lần đầu toàn văn trên hệ thống PMU LEGAL 2026 (trước đây chưa có trên web)."
+      ],
+      "anh_huong_pmu": "Nghị định Nhóm 3 quan trọng giúp Ban QLDA và Chủ đầu tư kiểm soát rủi ro pháp lý về ranh giới đất dự án, tránh bị xử phạt khi thi công lấn ranh/tập kết vật liệu tạm ngoài phạm vi giao đất và xử lý các trường hợp tái lấn chiếm mặt bằng GPMB.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "91/2019/NĐ-CP",
+        "102/2024/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "151/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/73-vbhn-bnnmt.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/73-vbhn-bnnmt.signed.pdf",
+      "ngay_cap_nhat": "2027-01-02",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1kF6lpljB6w",
+      "articleCount": 38,
+      "hasFullText": true
+    },
+    {
       "id": "115_2024_nd_cp",
       "so_hieu": "115/2024/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
@@ -5455,32 +5553,31 @@
     {
       "id": "102_2024_nd_cp",
       "so_hieu": "102/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025/NĐ-CP chính quyền 02 cấp)",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025, NĐ 226/2025 & NĐ 49/2026/NĐ-CP)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-30",
-      "ngay_hieu_luc": "2026-04-01",
+      "ngay_hieu_luc": "2026-01-31",
       "co_quan": "Chính phủ (Bộ Nông nghiệp và Môi trường xác thực VBHN)",
       "linh_vuc": "dat-dai",
-      "tom_tat": "Toàn văn hợp nhất nguyên văn 116 Điều của Nghị định 102/2024/NĐ-CP theo VBHN 46/VBHN-BNNMT tháng 04/2026 (tích hợp NĐ 175/2024/NĐ-CP, NĐ 151/2025/NĐ-CP về phân định thẩm quyền chính quyền 02 cấp và Luật Quy hoạch 112/2025/QH15), hướng dẫn chi tiết phân loại đất, quy hoạch/kế hoạch sử dụng đất, thu hồi đất, giao đất/cho thuê đất, đấu giá QSDĐ và xử lý đất đai chuyển tiếp.",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 116 Điều của Nghị định 102/2024/NĐ-CP (thay thế NĐ 43/2014/NĐ-CP) theo VBHN 46/VBHN-BNNMT tháng 04/2026 (tích hợp NĐ 175/2024, NĐ 151/2025, NĐ 226/2025 và NĐ 49/2026/NĐ-CP hướng dẫn NQ 254/2025/QH15), quy định chi tiết phân loại đất, quy hoạch sử dụng đất, thu hồi đất, giao đất, cho thuê đất và chuyển mục đích sử dụng đất.",
       "diem_moi": [
-        "Hợp nhất đầy đủ NĐ 151/2025/NĐ-CP (phân định thẩm quyền đất đai theo mô hình chính quyền địa phương 02 cấp) và NĐ 175/2024/NĐ-CP.",
-        "Cập nhật thống nhất thẩm quyền quản lý nhà nước thuộc Bộ Nông nghiệp và Môi trường và UBND cấp tỉnh/cấp xã.",
-        "Quy định chi tiết phân loại đất công trình công cộng (giao thông, thủy lợi, xử lý chất thải) và trình tự giao/thuê đất không đấu giá."
+        "Hợp nhất đầy đủ mới nhất đến tháng 04/2026 (VBHN 46/VBHN-BNNMT tích hợp cả NĐ 151/2025 phân cấp 02 cấp & NĐ 49/2026 hướng dẫn NQ 254/2025/QH15).",
+        "Cập nhật trọn vẹn trình tự giao đất, cho thuê đất, chuyển mục đích sử dụng đất và thu hồi đất thực hiện dự án đầu tư.",
+        "Nâng cấp bản 102/2024 trên hệ thống PMU LEGAL 2026 lên bản hợp nhất 2026 mới nhất."
       ],
-      "anh_huong_pmu": "Nghị định hướng dẫn trung tâm của Nhóm 3 cho Ban QLDA khi thực hiện thủ tục giao đất, cho thuê đất, chuyển mục đích sử dụng đất, thu hồi đất thực hiện dự án hạ tầng kỹ thuật/đầu tư công theo đúng thẩm quyền chính quyền 02 cấp năm 2026.",
+      "anh_huong_pmu": "Nghị định Nhóm 3 trụ cột cho Ban QLDA khi lập hồ sơ thu hồi đất, giao đất, cho thuê đất, chuyển mục đích sử dụng đất trồng lúa/đất rừng và áp dụng cơ chế tháo gỡ vướng mắc đất đai theo NQ 254/2025/QH15 và NĐ 49/2026/NĐ-CP.",
       "van_ban_lien_quan": [
         "31/2024/QH15",
+        "43/2014/NĐ-CP",
         "151/2025/NĐ-CP",
-        "88/2024/NĐ-CP",
-        "71/2024/NĐ-CP",
-        "103/2024/NĐ-CP",
-        "43/2014/NĐ-CP"
+        "226/2025/NĐ-CP",
+        "49/2026/NĐ-CP"
       ],
       "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
       "muc_do": "hop_nhat",
       "ngay_cap_nhat": "2027-01-02",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1iL3Ca7phGb",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1kF6lpljB6w",
       "nguoi_ky": "Bộ Nông nghiệp và Môi trường (Xác thực VBHN 46/VBHN-BNNMT)",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
       "articleCount": 117,

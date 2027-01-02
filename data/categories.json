@@ -2470,7 +2470,7 @@
             {
               "id": "102_2024_nd_cp",
               "docCode": "102/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025/NĐ-CP chính quyền 02 cấp)",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (VBHN 46/VBHN-BNNMT tháng 04/2026 tích hợp NĐ 151/2025, NĐ 226/2025 & NĐ 49/2026/NĐ-CP)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3240,6 +3240,33 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 30
+            },
+            {
+              "id": "326_2026_nd_cp",
+              "docCode": "326/2026/NĐ-CP",
+              "title": "Nghị định quy định về định danh địa điểm (đồng bộ Luật Đất đai 31/2024 & Luật Đo đạc và Bản đồ)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 19
+            },
+            {
+              "id": "193_2025_nd_cp",
+              "docCode": "193/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản (VBHN 21/VBHN-BNNMT tháng 02/2026 — thay thế NĐ 158/2016/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 169
+            },
+            {
+              "id": "123_2024_nd_cp",
+              "docCode": "123/2024/NĐ-CP",
+              "title": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai (VBHN 73/2026/VBHN-NĐ-BNNMT ngày 27/07/2026 — thay thế NĐ 91/2019/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 38
             }
           ]
         },
