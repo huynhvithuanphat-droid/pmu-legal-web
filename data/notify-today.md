@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2027-01-02 14:51 VN
+# 📚 PMU cập nhật pháp luật XD — 2027-01-02 18:24 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1499** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1508** | Tạo mới: **1** | Nâng cấp toàn văn: **1495** (12732 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1499** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1508** | Tạo mới: **0** | Nâng cấp toàn văn: **1496** (12732 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:33 ngày 02/01/2027 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp/bổ sung toàn văn dạng text gốc (0 lỗi OCR) 02 Nghị định Nhóm 4 (Môi trường & PCCC 2026): (1) VBHN 49/VBHN-BNNMT của NĐ 08/2022/NĐ-CP hướng dẫn Luật Bảo vệ môi trường tích hợp NĐ 05/2025 & NĐ 48/2026 (160 Điều + SO-SANH) và (2) NĐ 347/2026/NĐ-CP ngày 08/09/2026 sửa đổi NĐ 105/2025 & NĐ 106/2025 về PCCC & CNCH (42 Điều + SO-SANH).
 > **Lưu ý PMU:** - Đối soát đợt 09:40 & 10:15 sáng nay (GitHub 1.908 = PMU Web 1.908): toàn bộ 4/4 văn bản (NĐ 123/2024 — 38 mục, NĐ 102/2024 — 117 mục, NĐ 193/2025 — 169 mục, NĐ 326/2026 — 19 mục) ĐÃ TỰ ĐỘNG ĐỒNG BỘ ĐỦ 100% trên cả GitHub lẫn PMU Web!
